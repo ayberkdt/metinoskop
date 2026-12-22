@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metinoskop sözlüğü</title>
+<meta name="claude:search" content="Türkçe sözlük ve köken gezgini. Bir sözcük yazılır, anlamı, ek alışı, Ana Türkçeden Osmanlıcaya tarihsel biçimleri, Dîvânu Lugâti't-Türk maddesi ve 32 Türk dilindeki karşılığı görülür. Anlamdan sözcüğe arama, Dîvân dizini ve metinde ek uyumu denetimi vardır. Turkuaz zemin üzerinde büyük madde başı ve zaman çizgisi. Turkish etymological dictionary.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@400;600&family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Old+Turkic&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#071b1f);--ink:light-dark(#0e2329,#e4f1f0);--soluk:light-dark(#4d6469,#9fbabb);--firuze:light-dark(#0a6b72,#0a4b51);--acik:light-dark(#e3f2f1,#0d2b30);--cizgi:light-dark(#c9dfde,#1e4349);--surh:light-dark(#c9331f,#ff8b74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,44px) max(5vw,16px)}.ic{max-width:1180px;margin:auto}
+h1,h2,h3,p,ol,ul,dl{margin:0}ol,ul{padding:0;list-style:none}
+h3{font-size:18px;margin-bottom:10px}a{color:inherit;text-underline-offset:3px}
+.b,.bicim{font-family:"Gentium Plus","Noto Naskh Arabic","Noto Sans Old Turkic",Georgia,serif}
+.yazi{font-family:"Noto Naskh Arabic","Noto Sans Old Turkic","Gentium Plus",serif}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--surh);outline-offset:2px}.scroll{overflow-x:auto}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.ust{background:var(--firuze);color:#fff;padding-bottom:18px}
+.ust .ic{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+h1{font:700 20px/1.2 "Noto Sans",sans-serif}
+.mod{display:flex;gap:4px;overflow-x:auto}.mod button{flex:none;border:0;background:none;color:#fff;padding:0 14px;border-radius:22px}
+.mod [aria-pressed=true]{background:#fff;color:#0a4b51;font-weight:600}
+.ara{flex:1 1 100%;display:flex;background:#fff;border-radius:12px;overflow:hidden;margin-top:4px}
+.ara input{flex:1;border:0;padding:14px 18px;font-size:20px;color:#0e2329;background:none;outline-offset:-3px}
+.ara button{border:0;background:var(--surh);color:#fff;padding:0 24px;font-weight:600}:root[data-theme=dark] .ara button{color:#2a0b05}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ara button{color:#2a0b05}}
+.ornek{flex:1 1 100%;display:flex;gap:4px 14px;flex-wrap:wrap;font-size:15px;color:#d5eeed}.ornek button{border:0;background:none;padding:0;color:#fff;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#7fc3c4}
+</style>
+<header class="ust band"><div class="ic">
+<h1>Metinoskop sözlüğü</h1>
+<nav class="mod" id="mod" aria-label="Arama türü">
+<button data-m="sozcuk" aria-pressed="true">Sözcük</button><button data-m="anlam" aria-pressed="false">Anlamdan bul</button><button data-m="divan" aria-pressed="false">Dîvân dizini</button><button data-m="metin" aria-pressed="false">Metin denetimi</button>
+</nav>
+<form class="ara" id="form" role="search"><input id="q" name="q" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Aranacak sözcük" placeholder="Bir sözcük yaz: gönlümüz, ağaç, kontrol" value="ağaç"><button>Ara</button></form>
+<p class="ornek" id="ornek"></p>
+</div></header>
+
+<style>
+.bas{background:var(--firuze);color:#fff;padding-top:clamp(4px,1.6vw,20px)}
+.madde{font-size:clamp(64px,13vw,150px);line-height:1;letter-spacing:-.02em;overflow-wrap:anywhere}
+.madde.uzun{font-size:clamp(38px,8vw,84px)}
+.alt{color:#d5eeed;font-size:17px;margin-top:6px}
+.yol{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);overflow-x:auto;margin-top:clamp(18px,3vw,36px);padding-top:9px;scrollbar-width:thin;scrollbar-color:#7fc3c4 transparent}
+.yol li{border-top:3px solid #7fc3c4;padding:18px 18px 6px 0;position:relative}
+.yol li::before{content:"";position:absolute;top:-10px;left:0;width:17px;height:17px;border-radius:50%;background:#fff}
+.yol li:last-child::before{background:light-dark(#ff6a52,#ff8b74)}
+.yol small{display:block;font-size:14px;color:#d5eeed;line-height:1.35}
+.yol .bicim{display:block;font-size:clamp(24px,2.7vw,34px);line-height:1.25;overflow-wrap:anywhere}
+.yol .yazi{display:block;font-size:26px;line-height:1.7;color:#d5eeed;text-align:left}
+.tepe{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 32px}
+.dev{font-size:clamp(84px,17vw,218px);line-height:1.25;color:light-dark(#3f9ea3,#23747b);max-width:100%;overflow:hidden;white-space:nowrap}
+.dev:empty{display:none}@media(max-width:560px){.dev{font-size:84px;line-height:1.1;margin-left:auto}}
+</style>
+<div id="sozcuk">
+<section class="bas band"><div class="ic">
+<div class="tepe"><div><h2 class="madde b" id="madde">ağaç</h2><p class="alt" id="alt">ad · sözlük yükleniyor</p></div><span class="dev yazi" id="dev" dir="rtl" aria-hidden="true">آغاج</span></div>
+<ol class="yol" id="yol">
+<li><small>Ana Türkçe</small><span class="bicim">*ïgač</span></li><li><small>Eski Türkçe</small><span class="bicim">ïɣač</span></li>
+<li><small>Karahanlı Türkçesi</small><span class="bicim">yïɣač</span><span class="yazi" dir="rtl">يِغَجْ</span></li>
+<li><small>Osmanlı Türkçesi</small><span class="bicim">ağac</span><span class="yazi" dir="rtl">آغاج</span></li><li><small>Türkiye Türkçesi</small><span class="bicim">ağaç</span></li></ol>
+</div></section>
+
+<style>
+.govde .ic{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px clamp(24px,5vw,72px)}
+@media(max-width:760px){.govde .ic{grid-template-columns:minmax(0,1fr)}}
+.anlam li{padding:7px 0 7px 34px;position:relative;font-size:17px;max-width:68ch}.anlam li::before{content:attr(data-n);position:absolute;left:0;color:var(--surh);font-weight:700}
+.tur{color:var(--soluk);font-weight:600;margin-top:16px}.tur:first-child{margin-top:0}
+.not{color:var(--soluk);font-size:15px;max-width:68ch}.koken{margin-top:22px;max-width:68ch}.koken p{overflow-wrap:anywhere}
+.soz{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px}.soz button{border:0;background:none;padding:0;min-height:32px;text-decoration:underline;text-decoration-color:var(--surh);text-underline-offset:4px}
+.ekler{display:grid;grid-template-columns:auto 1fr;gap:4px 18px}.ekler dt{color:var(--soluk)}.ekler dd{margin:0;font-weight:600}
+.dlt li{padding:10px 0;border-top:1px solid var(--cizgi)}.dlt .b{font-size:24px;line-height:1.2}
+.yan>div+div{margin-top:26px}
+</style>
+<section class="govde band"><div class="ic">
+<div id="anlam"><h3>Anlam</h3><p class="not" id="durum">Sözlük yükleniyor.</p></div>
+<div class="yan"><div id="ekler"></div><div id="dlt"></div><div id="yakin"></div></div>
+</div></section>
+
+<style>
+.diller{background:var(--acik)}.kavram+.kavram{margin-top:26px}
+.dil{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:12px 18px}
+.dil small{display:block;color:var(--soluk);font-size:14px;line-height:1.3}.dil .bicim{font-size:22px;line-height:1.3;overflow-wrap:anywhere}.dil .ayri{color:var(--surh)}
+</style>
+<section class="diller band" id="diller" hidden><div class="ic"><h3>Türk dillerinde</h3><p class="not" style="margin-bottom:16px">Kırmızı biçimler başka bir kökten gelir. Çeviriyazı: Savelyev ve Robbeets 2020.</p><div id="kavramlar"></div></div></section>
+</div>
+
+<style>
+.liste .grup+.grup{margin-top:30px}.kayit{display:grid;grid-template-columns:minmax(120px,240px) 1fr;gap:2px 20px;padding:10px 0;border-top:1px solid var(--cizgi)}
+.kayit .b{font-size:21px;line-height:1.3;overflow-wrap:anywhere}.kayit button.b{border:0;background:none;text-align:left;padding:0;min-height:0;text-decoration:underline;text-decoration-color:var(--surh);text-underline-offset:4px}
+.kayit small{color:var(--soluk);font-size:14px;display:block}@media(max-width:560px){.kayit{grid-template-columns:1fr}}
+.alan{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}.alan button{border:1px solid var(--cizgi);background:none;border-radius:22px;padding:0 14px}.alan [aria-pressed=true]{background:var(--firuze);border-color:var(--firuze);color:#fff}
+textarea{width:100%;min-height:170px;padding:14px;border:2px solid var(--cizgi);border-radius:12px;background:var(--bg);resize:vertical}
+</style>
+<section class="liste band" id="liste" hidden><div class="ic" id="sonuc"></div></section>
+<section class="liste band" id="metin" hidden><div class="ic">
+<h3>Rakama ve istisna köklere gelen ek doğru mu?</h3>
+<label class="not" for="yazi" style="display:block;margin-bottom:10px">Metni yapıştır. Denetim bu sayfada yapılır, metin hiçbir yere gönderilmez.</label>
+<textarea id="yazi">Toplantı 2024'de yapıldı, saat 14.30'da bitti. Kontrolu ekip üstlendi, hatı değiştirdi ve %75'i tamamladı. İzini kaybettiren koyunu saatlar sonra buldular.</textarea>
+<div id="bulgu" style="margin-top:20px" aria-live="polite"></div></div></section>
+
+<style>.son{background:var(--firuze);color:#fff;font-size:15px}.son .ic{display:grid;gap:10px}.son p{max-width:92ch}.son small{font-size:14px;color:#d5eeed}</style>
+<footer class="son band"><div class="ic">
+<p>Çağdaş anlamlar ve köken: İngilizce Vikisözlük katkıcıları, CC BY-SA 4.0 (anlamlar bu yüzden İngilizcedir). Sıklık: wordfreq, CC BY-SA 4.0. Türk dilleri: Savelyev ve Robbeets 2020, CC BY 4.0. Macarca alıntılar: Róna-Tas ve Berta 2011, CC BY 4.0. Kökler: Zemberek, Apache-2.0.</p>
+<p>Dîvânu Lugâti't-Türk bölümü 310 maddelik bir seçkidir, yapıtın tamamı değildir. Kayıtlar Yıldırım ve Çifci 2012, Güvenen 2024 ve Özden 2018 makalelerinden derlendi.</p>
+<p><small>Köken gösterimi: <span class="b">&lt;</span> gelişme, <span class="b">←</span> alıntı, <span class="b">*</span> yeniden kurulmuş, tanığı olmayan biçim. Kaynak kodu: <a href="https://github.com/ayberkdt/metinoskop">github.com/ayberkdt/metinoskop</a></small></p>
+</div></footer>
+
+<!--VERI-->
+<script id="cekirdek">
+// Biçim bilgisi: scripts/sozluk.py ile aynı kurallar. DOM'a dokunmaz.
+const KATLA={ı:"i",ï:"i",î:"i",ş:"s",š:"s",ç:"c",č:"c",ğ:"g",ġ:"g",ɣ:"g",γ:"g",ö:"o",ȫ:"o",ü:"u",ǖ:"u",û:"u",ū:"u",â:"a",ā:"a",ä:"e",ė:"e",ẹ:"e",ē:"e",é:"e",ō:"o",ī:"i",ḳ:"k",q:"k",ŋ:"n",ñ:"n",ń:"n",ẕ:"d",ḍ:"d",δ:"d",ḏ:"d",ḫ:"h",x:"h",ḥ:"h",ǯ:"c",ǰ:"c",ž:"j",ŕ:"r",ĺ:"l",w:"v",ṭ:"t",ṣ:"s",ż:"z",ẓ:"z"};
+const kucuk=s=>s.replace(/I/g,"ı").replace(/İ/g,"i").toLowerCase(),anahtar=s=>[...kucuk(s)].map(c=>KATLA[c]??c).join("").replace(/[^a-z0-9 ]/g,"").trim();
+const UNLU="aeıioöuüâîû",KALIN="aıouâû",YUVARLAK="oöuüû",SERT="fstkçşhp";
+const hece=s=>[...s].filter(c=>UNLU.includes(c)).length,sonUnlu=s=>[...s].reverse().find(c=>UNLU.includes(c))??"e",duz=s=>s.replace(/â/g,"a").replace(/î/g,"i").replace(/û/g,"u");
+const KOK=new Map,YOK={t:new Set,o:new Set};
+const kok=k=>KOK.get(k)??YOK;
+function yumusar(k,t,o){if(o.has("yumuşama"))return true;if(o.has("yumuşamaz")||o.has("ince ek")||t.has("eylem")&&t.size==1)return false;return k.endsWith("nk")||hece(k)>1&&"pçtk".includes(k.at(-1))||hece(k)>1&&k.endsWith("og")}
+function unluOnu(k){const{t,o}=kok(k);let g=k;
+ if(o.has("ünlü düşmesi")&&hece(k)>1){let i=k.length-1;while(!UNLU.includes(k[i]))i--;g=k.slice(0,i)+k.slice(i+1)}
+ if(yumusar(k,t,o)){const s={p:"b",ç:"c",t:"d",k:g.endsWith("nk")?"g":"ğ",g:"ğ"}[g.at(-1)];if(s)g=g.slice(0,-1)+s}
+ return o.has("ikizleşme")?g+g.at(-1):g}
+function ekle(k,a){k=kucuk(k);const{o}=kok(k),iy=o.has("birleşik iyelik"),ub=UNLU.includes(k.at(-1)),m=a.match(/^\((.)\)(.*)/);let tampon=m?m[1]:"",ek=m?m[2]:a,g=k;
+ if(ub){if(iy&&a!="lAr")tampon="n";else if((k=="su"||k=="ne")&&tampon)tampon="y";if(iy&&a[0]=="D")g+="n"}
+ else if("ynsI".includes(tampon)&&tampon||"AI".includes(a[0])){if(tampon!="I")tampon="";if((tampon=="I"||"AI".includes(ek[0]))&&!/^\(y\)(lA|DI|mIş)/.test(a))g=unluOnu(k)}
+ if(tampon=="I"&&ub)tampon="";if(ub&&iy&&a.startsWith("(y)lA"))tampon="y";
+ const s=sonUnlu(k);let ince=!KALIN.includes(s)||o.has("ince ek"),yuv=YUVARLAK.includes(s),out=g;
+ for(let c of tampon+ek){if(c=="A"){c=ince?"e":"a";ince=c=="e";yuv=false}else if(c=="I")c=ince?(yuv?"ü":"i"):(yuv?"u":"ı");else if(c=="D")c=SERT.includes(out.at(-1))?"t":"d";out+=c}
+ return out}
+const CEKIM=[["belirtme","(y)I"],["yönelme","(y)A"],["bulunma","DA"],["ayrılma","DAn"],["ilgi","(n)In"],["vasıta","(y)lA"],["çoğul","lAr"],["iyelik","(s)I"]];
+const BIR=["","bir","iki","üç","dört","beş","altı","yedi","sekiz","dokuz"],ON=["","on","yirmi","otuz","kırk","elli","altmış","yetmiş","seksen","doksan"];
+function okunus(s){s=s.replace(/^[%‰]+/,"").replace(/^([01]?\d|2[0-4])[.:]00$/,"$1");if(/^\d{1,3}(\.\d{3})+$/.test(s))s=s.replace(/\./g,"");const n=Number(s.split(/[.,:/]/).at(-1));if(!n)return"sıfır";if(n%10)return BIR[n%10];if(n%100)return ON[n%100/10];
+ for(const[e,a]of[[1e3,"yüz"],[1e6,"bin"],[1e9,"milyon"],[1e12,"milyar"]])if(n%e)return a;return"trilyon"}
+const okunuslar=s=>[okunus(s),...(/^([01]?\d|2[0-4])[.:]00$/.test(s)?["sıfır"]:[]),...(/^%?\d+,0+$/.test(s)?[okunus(s.split(",")[0])]:[])];
+function uyar(ok,ek){ek=kucuk(ek);const u=[...ek].find(c=>UNLU.includes(c));if(!u)return true;const s=sonUnlu(ok),k=KALIN.includes(s),y=YUVARLAK.includes(s);
+ if(KALIN.includes(u)!=k)return false;if("ıiuü".includes(u)&&"uü".includes(u)!=y)return false;if(/^[dt][ae]/.test(ek))return(ek[0]=="t")==SERT.includes(ok.at(-1));
+ const ub=UNLU.includes(ok.at(-1));if(UNLU.includes(ek[0]))return!ub;if(/^([yns][ıiuüae]|nc[ıiuü])/.test(ek))return ub;return true}
+// Ekli biçimden maddeye
+const A="[ae]",I="[ıiuü]",HAL=`(?:y?${I}|n${I}|[yn]?${A}|n?[dt]${A}(?:n|ki)?|n?${I}n|y?l${A}|nc${A}|c${A}|ç${A})`,IYE=`(?:${I}?m(?:${I}z)?|${I}?n(?:${I}z)?|s?${I}|l${A}r${I})`,
+BILD=`(?:[dt]${I}r(?:l${A}r)?|y?[dt]${I}(?:m|n|k|l${A}r|n${I}z)?|y?m${I}ş(?:t${I}r)?|y?s${A}(?:m|n|k|l${A}r|n${I}z)?|y?ken|y?${I}m|s${I}n(?:${I}z)?|y?${I}z)`,
+AD=`(?:l${A}r)?${IYE}?${HAL}?(?:k[iü](?:l${A}r)?${IYE}?${HAL}?)?${BILD}?`,TUR=`(?:(?:l${I}|s${I}z|l${I}[kğ]|c${I}|ç${I}|s${A}l|c${A}s${I}na|${I}nc${I}|c${I}[kğ]|c${A}|ç${A}))*`,
+ZAMAN=`(?:[dt]${I}|m${I}ş|${I}?yor|y?${A}c${A}[kğ]|${A}r|${I}r|r|(?:y?${A})?m${A}z|(?:y?${A})?m${I}yor|m${A}l${I}|m${A}kt${A}|s${A}|y?${A}|s${I}n|(?:y?${A})?m${A}m|(?:y?${A})?m${A}y${I}z|y?${I}n(?:${I}z)?|y?${A}y${I}m)(?:y?[dt]${I}|y?m${I}ş|y?s${A}|y?ken|[dt]${I}r)?(?:l${A}r|m|n|k|${I}m|${I}z|s${I}n(?:${I}z)?|n${I}z|l${I}m|c${A}s${I}na)?(?:[dt]${I}r|[dt]${I}|s${A})?`,
+FIIL=`(?:y?${A}n|[dt]${I}[kğ]|y?${A}c${A}[kğ]|m${I}ş|m${A}|m${A}k|y?${I}ş|(?:y?${A})?m${A}z|${A}r|${I}r|r|y?${I}c${I})`,ULAC=`(?:y?${I}p|y?${A}r${A}k|y?${I}nc${A}|m${A}d${A}n|[dt]${I}kç${A}|y?${A}l${I}|m${A}ks${I}z${I}n|c${A}s${I}na)`,
+CATI=`(?:(?:${I}?l|${I}?n|${I}?ş|[dt]${I}r|t|${I}t|${I}r|${A}r)*(?:y?${A}?m${A}|y?${A}bil|y?${I}ver|m${I})?(?:y?${A}bil)?)`,EYL=`${CATI}(?:${ZAMAN}|${FIIL}${TUR}${AD}|${ULAC})?`;
+const AD_RE=new RegExp(`^${TUR}${AD}$`),EYL_RE=new RegExp(`^${EYL}$`),ADEYL_RE=new RegExp(`^(?:l${A}(?:ş|n)?|s${I}zl${A}(?:ş|n))(?:t${I}r)?${EYL}$`);
+const GOVDE=new Map,SIKLIK=new Map;
+const koy=(y,m,e,k="")=>{const l=GOVDE.get(y)??GOVDE.set(y,[]).get(y);if(!l.some(x=>x[0]==m&&x[1]==e&&x[2]==k))l.push([m,e,k])};
+function kur(turkce,kokler){
+ for(const[k,t,o]of kokler){const r=KOK.get(k)??KOK.set(k,{t:new Set,o:new Set}).get(k);r.t.add(t);o.split("; ").forEach(x=>x&&r.o.add(x))}
+ const M=new Map;for(const[k,r]of KOK)M.set(k,new Set(r.t));
+ for(const r of turkce){if(r[8])SIKLIK.set(r[0],+r[8]);if(!r[0].includes(" ")&&r[0]==kucuk(r[0]))(M.get(r[0])??M.set(r[0],new Set).get(r[0])).add(r[1])}
+ for(const[m,t]of M){const mak=/m[ae]k$/.test(m),o=kok(m).o;
+  if(t.has("eylem")&&mak){const g=m.slice(0,-3);koy(g,m,true);if(g&&"ae".includes(g.at(-1)))for(const i of"ıiuü")koy(g.slice(0,-1)+i,m,true,"yor");if(o.has("yumuşama")&&g.endsWith("t"))koy(g.slice(0,-1)+"d",m,true);if(o.has("ünlü düşmesi")&&g.length>3)koy(g.slice(0,-2)+g.at(-1),m,true)}
+  if([...t].some(x=>x!="eylem")||!mak){koy(m,m,false);const u=unluOnu(m);if(u!=m){koy(u,m,false,"[aeıioöuü]");if(o.has("ünlü düşmesi"))koy(m.slice(0,-1)+({ç:"c",p:"b",t:"d",k:"ğ"}[m.at(-1)]??m.at(-1)),m,false,"[aeıioöuü]")}
+   if(o.has("birleşik iyelik"))koy(m.replace(/s?[ıiuü]$/,""),m,false,"(?:l[ae]r|[ıiuü]?[mn])");if(/[âîû]/.test(m))koy(duz(m),m,false)}}
+ const Z="(?:u|a|un|da|dan|unla|lar[a-zçğıöşü]*|ca|suz|daki[a-zçğıöşü]*)$";
+ for(const x of[["diy","demek",""],["yiy","yemek",""],["ban","ben","a$"],["san","sen","a$"],["ben","ben",""],["sen","sen",""],["bun","bu",Z],["şun","şu",Z],["on","o",Z],["suy","su",""],["birbir","birbiri",""]])koy(x[0],x[1],/mek$/.test(x[1]),x[2])}
+function cozumle(s){const low=kucuk(s.split(/['’]/)[0]),ad=new Map;
+ for(let i=low.length;i;i--){const g=low.slice(0,i),ek=low.slice(i);if(ek&&i<2&&g!="o")continue;
+  for(const[m,e,k]of GOVDE.get(g)??[]){let p;if(!ek){if(!e&&m!=low&&anahtar(m)!=anahtar(low)||k)continue;p=e?0:2}else if(k&&!new RegExp("^"+k).test(ek))continue;else if((e?EYL_RE:AD_RE).test(ek))p=0;else if(!e&&i>2&&ADEYL_RE.test(ek))p=-2;else continue;
+   p+=.9*i+Math.max(SIKLIK.get(m)??0,1);if(!ad.has(m)||p>ad.get(m)[0])ad.set(m,[p,ek])}}
+ return[...ad].sort((a,b)=>b[1][0]-a[1][0]||(a[0]<b[0]?-1:1)).slice(0,6).map(([m,[,ek]])=>[m,ek])}
+const parcala=t=>{const s=new Set;for(const x of t.split(" | "))for(let p of x.replace(/\([^)]*\)/g,"").split(/[,;:.]/)){p=p.trim().toLowerCase().replace(/^(to|a|an|the) /,"");if(p&&p.split(/\s+/).length<4)s.add(p)}return s};
+</script>
+<script>
+{const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const DONEM={"trk-pro":"Ana Türkçe","trk-cmn-pro":"Ana Ortak Türkçe","trk-ogz-pro":"Ana Oğuzca",otk:"Eski Türkçe",oui:"Eski Uygurca",xqa:"Karahanlı Türkçesi",kpc:"Kıpçakça",chg:"Çağatayca",oat:"Eski Anadolu Türkçesi",ota:"Osmanlı Türkçesi"},SIRA=Object.keys(DONEM);
+const V={turkce:[],tarihsel:[],dlt:[],osmanlica:[],anaturkce:[],macarca:[],turkdilleri:[],kokler:[],yanlis:[]},D={};let hazir=false,mod="sozcuk",alan="bitki";
+const ORNEK={sozcuk:["gönül","gönlümüz","yoğurt","demir","kontrol","ütü","müjde","saat"],anlam:["yıldız","star","knife","bıçak","spring"],divan:[],metin:[]};
+const yaz=(k,...x)=>{k.replaceChildren(...x)},dugme=(s,c)=>{const b=el("button",c,s);b.type="button";b.onclick=()=>git(s);return b};
+async function oku(ad){const g=$("veri-"+ad);if(g){const b=Uint8Array.from(atob(g.textContent.trim()),c=>c.charCodeAt(0));return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("gzip"))).json()}
+ const r=await fetch("veri/"+ad+".json");if(!r.ok)throw Error(ad+" "+r.status);const k=r.body.getReader(),p=[];let n=0;for(;;){const{done,value}=await k.read();if(done)break;p.push(value);n+=value.length;if(ad=="turkce")$("durum").textContent=`Sözlük yükleniyor: ${(n/1e6).toLocaleString("tr",{maximumFractionDigits:1})} MB`}return JSON.parse(await new Blob(p).text())}
+const dizin=(l,...a)=>{const m=new Map;for(const r of l)for(const i of a){const k=anahtar(r[i]);if(k){const x=m.get(k)??m.set(k,[]).get(k);if(!x.includes(r))x.push(r)}}return m};
+const sec=(l=[],s)=>{const t=l.filter(r=>kucuk(r[0])==kucuk(s));return t.length?t:l};
+function bul(s){let m=s,c=[];let r=sec(D.turkce.get(anahtar(s)),s);const cz=s.includes(" ")?[]:cozumle(s);if(!r.length&&cz.length){c=cz[0];m=c[0];r=sec(D.turkce.get(anahtar(m)),m)}else if(r.length)m=r[0][0];return{m,ek:c[1],r,cz}}
+function goster(s){s=s.trim();if(!s)return;const{m,ek,r,cz}=bul(s),k=anahtar(m),dl=[...D.dlt.get(k)??[],...V.dlt.filter(x=>x[1].split(/[,;(]/).some(p=>anahtar(p)==k))].filter((x,i,a)=>a.indexOf(x)==i);
+ const t=sec(D.tarihsel.get(k),m).slice().sort((a,b)=>SIRA.indexOf(a[1])-SIRA.indexOf(b[1])),os=D.osmanlica.get(k)??[],mac=V.macarca.filter(x=>anahtar(x[0])==anahtar(s));
+ const varmi=r.length||dl.length||t.length||mac.length||KOK.has(m);
+ $("madde").textContent=m;$("madde").classList.toggle("uzun",m.length>9);
+ const z=r.find(x=>x[8])?.[8];$("alt").textContent=[ek?`${s} = ${m} + -${ek}`:"",[...new Set(r.map(x=>x[1]))].join(", "),z?`sıklık ${(+z).toLocaleString("tr",{maximumFractionDigits:1})} / 8`:""].filter(Boolean).join(" · ")||(varmi?"":"sözlükte yok");
+ const li=(d,b,y,son)=>{const e=el("li");e.append(el("small",0,d),el("span","bicim",b||"—"));if(y){const x=el("span","yazi",y);x.dir="auto";e.append(x)}return e};
+ const yol=t.map(x=>li(DONEM[x[1]],x[3]||x[2],x[3]?x[2]:""));for(const d of dl.slice(0,2)){const i=t.findIndex(x=>SIRA.indexOf(x[1])>SIRA.indexOf("xqa")),e=li("Dîvân, 1070'ler",d[0],"");i<0?yol.push(e):yol.splice(i,0,e)}
+ const dv=(t.findLast(x=>x[1]=="ota"&&x[2])??t.findLast(x=>x[2]))?.[2].split(",")[0]??"";$("dev").textContent=dv.length<9?dv:"";$("dev").dir="auto";
+ yaz($("yol"),...(varmi?[...yol,li("Türkiye Türkçesi",m,"")]:[]));
+ const an=[el("h3",0,"Anlam")];
+ for(const x of r){an.push(el("p","tur",x[1]));const o=el("ol","anlam");x[2].split(" | ").forEach((g,i)=>{const e=el("li",0,g);e.dataset.n=i+1;o.append(e)});an.push(o);
+  for(const[i,ad]of[[3,"Eş anlamlı"],[4,"Zıt anlamlı"]])if(x[i]){const p=el("div","soz");p.append(el("span","not",ad),...x[i].split(/, |; /).map(w=>dugme(w)));an.push(p)}}
+ if(!r.length)an.push(el("p","not",varmi?"Çağdaş madde yok. Tarihsel kayıtlar yanda ve yukarıda.":`“${s}” bulunamadı.`));
+ if(!varmi||cz.length>1&&ek!=null){const y=varmi?cz.slice(1).map(x=>x[0]):yakinYazim(s);if(y.length){const p=el("div","soz");p.append(el("span","not",varmi?"Başka çözümleme":"Bunu mu aradın?"),...y.map(w=>dugme(w)));an.push(p)}}
+ const kk=[...new Map(r.filter(x=>x[7]).map(x=>[x[7],x])).values()];if(kk.length){const d=el("div","koken");d.append(el("h3",0,"Köken"+(kk[0][6]?`: ${kk[0][6]}`:"")),...kk.map(x=>el("p","b",x[7])));an.push(d)}
+ for(const x of mac)an.push(el("p","koken",`Macarca ${x[0]} “${x[2]}” ← Batı Eski Türkçesi ${x[1]||"?"} (ilk kayıt ${x[3]||"?"})`));
+ if(os.length&&!r.length)for(const x of os)an.push(el("p","b",`${x[0]} ${x[1]}: ${x[3]}`));
+ const q=encodeURIComponent(m),p=el("p","not koken","Başka sözlükler: ");[["TDK","https://sozluk.gov.tr/?ara="],["Kubbealtı","https://lugatim.com/s/"],["Nişanyan","https://www.nisanyansozluk.com/kelime/"],["Vikisözlük","https://tr.wiktionary.org/wiki/"]].forEach(([a,u],i)=>{const e=el("a",0,a);e.href=u+q;if(i)p.append(", ");p.append(e)});an.push(p);yaz($("anlam"),...an);
+ const eyl=r[0]?.[1]=="eylem";if(KOK.has(m)&&!eyl&&!m.includes(" ")){const d=el("dl","ekler");for(const[a,x]of CEKIM)d.append(el("dt",0,a),el("dd",0,ekle(m,x)));const o=[...kok(m).o];yaz($("ekler"),el("h3",0,"Ek alınca"),d,...(o.length?[el("p","not",`Köke bağlı davranış: ${o.join(", ")}.`)]:[]))}else yaz($("ekler"));
+ if(dl.length){const u=el("ul","dlt");for(const x of dl){const e=el("li");e.append(el("div","b",x[0]),el("div",0,x[1]+(x[6]?` (${x[6]})`:"")),el("small","not",dltYer(x)));u.append(e)}yaz($("dlt"),el("h3",0,"Dîvânu Lugâti't-Türk"),u)}else yaz($("dlt"));
+ const ya=r.length?yakin(r):[];if(ya.length){const d=el("div","soz");d.append(...ya.slice(0,12).map(x=>dugme(x[0])));yaz($("yakin"),el("h3",0,"Yakın anlam adayları"),d,el("p","not","Aynı İngilizce karşılığı paylaşan maddeler. Eş anlamlı listesi değildir."))}else yaz($("yakin"));
+ const tam=x=>x[1].split(";").map(anahtar),kv=[...new Set(V.turkdilleri.filter(x=>tam(x).includes(k)||eyl&&x[0].includes("(v.)")&&x[1].split(";").map(y=>y.trim()).includes(m.replace(/m[ae]k$/,""))).map(x=>x[0]))];
+ $("diller").hidden=!kv.length;yaz($("kavramlar"),...kv.map(kav=>{const w=el("div","kavram"),g=el("div","dil"),rows=V.turkdilleri.filter(x=>x[0]==kav),tr=rows.find(x=>x[2]=="Türkiye Türkçesi")?.[4];w.append(el("p","tur",(rows.find(x=>x[1])?.[1]??"")+` (${kav})`),g);for(const x of rows){const e=el("div");e.append(el("small",0,x[2]),el("span","bicim"+(tr&&x[4]&&x[4]!=tr?" ayri":""),x[3]));g.append(e)}return w}));
+ document.title=m+" · Metinoskop sözlüğü"}
+const dltYer=x=>`DLT ${x[3]}, ${x[4]} yayını · ${x[7]}${x[5]?` · bugün: ${x[5]}`:""}`;
+function yakin(r){const o=new Map;for(const k of r){const h=parcala(k[2]);for(const x of V.turkce){if(x[1]!=k[1]||x[0]==k[0])continue;let n=0;for(const p of parcala(x[2]))n+=h.has(p);if(n&&n>(o.get(x[0])?.[1]??0))o.set(x[0],[x[0],n,+x[8]||0])}}return[...o.values()].sort((a,b)=>b[1]-a[1]||b[2]-a[2])}
+function yakinYazim(s){const k=anahtar(s),ikili=x=>{const b=[];for(let i=-1;i<x.length;i++)b.push((x[i]??"^")+(x[i+1]??"$"));return b},ortak=(a,b)=>{const m=new Map;for(const x of a)m.set(x,(m.get(x)??0)+1);let n=0;for(const x of b)if(m.get(x)>0){n++;m.set(x,m.get(x)-1)}return 2*n/(a.length+b.length)},a=ikili(k),h=[...k],o=[];
+ for(const[t,r]of D.turkce){if(Math.abs(t.length-k.length)>2)continue;const p=ortak(h,[...t]);if(p<.7)continue;const q=p*.55+ortak(a,ikili(t))*.45;if(q>.6)o.push([q+(+r[0][8]||0)*.02,r[0][0]])}return o.sort((x,y)=>y[0]-x[0]).slice(0,6).map(x=>x[1])}
+const kayit=(b,a,k,tik)=>{const e=el("div","kayit"),s=el("div");s.append(el("div",0,a),el("small",0,k));e.append(tik?dugme(b,"b"):el("div","b",b),s);return e},grup=(h,l)=>{const g=el("div","grup");g.append(el("h3",0,h),...l);return g};
+function anlamdan(s){const low=kucuk(s.trim()),w=low.split(/\s+/);if(!low)return;const kac=x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),H="[a-zçğıöşüâîû]",re=w.map(x=>new RegExp(`(?<!${H})${kac(x)}(?!${H})`)),re2=w.map(x=>new RegExp(`(?<!${H})${kac(x)}`));
+ const puan=t=>{t=kucuk(t);if(t.replace(/\([^)]*\)|(?<!\w)(to|a|an|the) /g,"").split(/[|,;]/).some(p=>p.trim()==low))return 3;if(re.every(r=>r.test(t)))return 2;return low.length>3&&re2.every(r=>r.test(t))?1:0};
+ const g=[];for(const[h,l,i,f]of[["Dîvânu Lugâti't-Türk",V.dlt,1,x=>kayit(x[0],x[1],dltYer(x))],["Türkçe",V.turkce,2,x=>kayit(x[0],x[2].split(" | ").slice(0,3).join(" · "),[x[1],x[6]].filter(Boolean).join(" · "),1)],["Osmanlı Türkçesi",V.osmanlica,3,x=>kayit(x[0]+"  "+x[1],x[3],x[2])],["Ana Türkçe",V.anaturkce,2,x=>kayit(x[0],x[2],x[1])],["Macarcadaki Batı Eski Türkçesi alıntıları",V.macarca,2,x=>kayit(x[0],x[2],"← "+(x[1]||"?")+", ilk kayıt "+(x[3]||"?"))]]){
+  const b=l.map(x=>[puan(x[i]),+x[8]||0,x]).filter(x=>x[0]).sort((a,b)=>b[0]-a[0]||b[1]-a[1]).slice(0,20);if(b.length)g.push(grup(h,b.map(x=>f(x[2]))))}
+ yaz($("sonuc"),...(g.length?g:[el("p","not","Eşleşme yok. Dîvân Türkçe, öteki kaynaklar İngilizce anlamla aranır.")]))}
+function divan(s){const n=new Map;V.dlt.forEach(x=>n.set(x[2],(n.get(x[2])??0)+1));const a=el("div","alan"),k=anahtar(s||"");for(const[x,c]of[...n].sort((p,q)=>q[1]-p[1])){const b=el("button",0,`${x} ${c}`);b.type="button";b.setAttribute("aria-pressed",!k&&x==alan);b.onclick=()=>{alan=x;$("q").value="";divan("")};a.append(b)}
+ const l=V.dlt.filter(x=>k?[x[0],x[1],x[5]].some(y=>anahtar(y).includes(k)):x[2]==alan);yaz($("sonuc"),a,grup(k?`“${s}” için ${l.length} madde`:`${alan}: ${l.length} madde`,l.map(x=>kayit(x[0],x[1]+(x[6]?` (${x[6]})`:""),dltYer(x)))))}
+function denetle(){const t=$("yazi").value,m=t.replace(/```[\s\S]*?```|`[^`]*`|\]\([^)\n]*\)|https?:\/\/\S+|“[^”]*”|«[^»]*»|"[^"\n]*"/g,x=>" ".repeat(x.length)),b=[],g=new Set;
+ for(const x of m.matchAll(/%?\d+(?:[.,:]\d+)*['’][a-zçğıöşü]+|[\p{L}]+/gu)){const w=x[0],l=kucuk(w);if(g.has(w))continue;if(/^[%\d]/.test(w)){const[s,e]=l.split(/['’]/);if(!okunuslar(s).some(o=>uyar(o,e))){const o=okunus(s),v={d:"DA",t:"DA"}[e[0]];g.add(w);b.push([w,`${o} okunur`+(v&&/^[dt][ae]$/.test(e)?`: ${s}'${ekle(o,"DA").slice(o.length)}`:"")])}}
+  else if(D.yanlis.has(l)&&w!=w.toUpperCase()){const once=(m.slice(Math.max(0,x.index-14),x.index).match(/(\p{L}+)\s+$/u)??[])[1];if(once&&kucuk(once).slice(0,4)==l.slice(0,4))continue;g.add(w);b.push([w,"doğrusu: "+D.yanlis.get(l)])}}
+ yaz($("bulgu"),grup(b.length?`${b.length} uyumsuz ek`:"Uyumsuz ek bulunmadı",b.map(x=>kayit(x[0],x[1],""))),el("p","not","Bulgu inceleme işaretidir. Alıntı, kod ve tırnak içi denetlenmez."))}
+function git(s){$("q").value=s;kip("sozcuk")}
+function kip(m){mod=m;document.querySelectorAll("#mod button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m==m));$("sozcuk").hidden=m!="sozcuk";$("liste").hidden=m!="anlam"&&m!="divan";$("metin").hidden=m!="metin";$("form").hidden=m=="metin";$("ornek").hidden=!ORNEK[m].length;
+ $("q").placeholder={anlam:"Anlam yaz: Dîvân için Türkçe, öteki kaynaklar için İngilizce",divan:"Dîvân'da ara: at, bıçak, elma"}[m]??"Bir sözcük yaz: gönlümüz, ağaç, kontrol";
+ yaz($("ornek"),...ORNEK[m].map(w=>{const b=el("button",0,w);b.type="button";b.onclick=()=>{$("q").value=w;ara()};return b}));if(m=="divan"&&!D.dlt?.has(anahtar($("q").value)))$("q").value="";ara()}
+function ara(){if(!hazir)return;const s=$("q").value;if(mod=="sozcuk"){goster(s);const h=anahtar($("madde").textContent).replace(/ /g,"-");if(h&&location.hash.slice(1)!=h)history.replaceState(null,"","#"+h)}else if(mod=="anlam")anlamdan(s);else if(mod=="divan")divan(s);else denetle();window.claude?.hot?.snapshot(()=>({q:$("q").value,mod,alan,yazi:$("yazi").value}))}
+const capa=()=>{const h=location.hash.slice(1).replace(/-/g," "),r=D.turkce.get(h)?.slice().sort((a,b)=>(+b[8]||0)-(+a[8]||0))[0]?.[0]??D.dlt.get(h)?.[0][0];if(r&&anahtar($("q").value)!=h){$("q").value=r;kip("sozcuk")}};
+$("form").onsubmit=e=>{e.preventDefault();ara();$("q").blur()};let z;$("q").oninput=()=>{clearTimeout(z);z=setTimeout(ara,220)};$("yazi").oninput=()=>{clearTimeout(z);z=setTimeout(ara,250)};
+$("mod").onclick=e=>e.target.dataset.m&&kip(e.target.dataset.m);addEventListener("hashchange",()=>hazir&&capa());
+addEventListener("claude:export",e=>{if(mod=="divan")e.detail.setRows("#sonuc",V.dlt.map(x=>({Madde:x[0],Anlam:x[1],Alan:x[2],Yer:dltYer(x)})))});
+const basla=async d=>{if(d?.q!=null){$("q").value=d.q;mod=d.mod??mod;alan=d.alan??alan;if(d.yazi)$("yazi").value=d.yazi}
+ try{await Promise.all(Object.keys(V).map(async a=>V[a]=await oku(a)))}catch(e){$("durum").textContent="Sözlük verisi yüklenemedi: "+e.message;return}
+ D.turkce=dizin(V.turkce,0);D.tarihsel=dizin(V.tarihsel,0);D.dlt=dizin(V.dlt,0,5);D.osmanlica=dizin(V.osmanlica,1);D.yanlis=new Map(V.yanlis);kur(V.turkce,V.kokler);hazir=true;if(!d?.q&&location.hash.length>1)capa();kip(mod)};
+const h=window.claude?.hot;h?.ready?h.ready(basla):basla(h?.data)}
+</script>
+</body>
+</html>

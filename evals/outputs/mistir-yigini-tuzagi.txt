@@ -1,1 +1,1 @@
-Analizde üç senaryo karşılaştırıldı. Her senaryoda aynı bütçe kullanıldı. Maliyet farkı %7 olarak bulundu; en düşük maliyet ikinci senaryoda görüldü.
+Analizde üç senaryo karşılaştırıldı, her senaryoda aynı bütçe kullanıldı. Maliyet farkı %7 olarak bulundu. En düşük maliyet ikinci senaryoda görüldü.

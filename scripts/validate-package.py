@@ -274,6 +274,35 @@ REQUIRED_FILES = (
     "scripts/behavioral-regression.py",
     ".github/workflows/behavioral.yml",
     "evals/critical-cases.txt",
+    "evals/noktali-virgul-yigini.md",
+    "evals/es-anlamliyla-yineleme-tuzagi.md",
+    "evals/iki-ogeyi-ucleme-tuzagi.md",
+    "evals/rakam-eki-uyumsuzlugu.md",
+    "evals/sozluk-arkaik-karsilik-tuzagi.md",
+    "evals/kaynagin-sozcuk-secimi-korunur.md",
+    "evals/dogal-yineleme-korunur.md",
+    "evals/denemede-noktali-virgul-korunur.md",
+    "evals/tarihsel-bicim-korunur.md",
+    "references/insan-yz-olcumu.md",
+    "references/insan-yz-olcumu.csv",
+    "references/insan-yz-sozcukleri.csv",
+    "references/sozluk.md",
+    "scripts/ses-profili.py",
+    "scripts/sozluk.py",
+    "scripts/sozluk-derle.py",
+    "sozluk/README.md",
+    "sozluk/LISANSLAR.md",
+    "sozluk/kaynaklar.csv",
+    "sozluk/lisanslar/Apache-2.0.txt",
+    "sozluk/web/sablon.html",
+    "sozluk/veri/turkce.tsv.gz",
+    "sozluk/veri/tarihsel.tsv.gz",
+    "sozluk/veri/osmanlica.tsv.gz",
+    "sozluk/veri/ana-turkce.tsv",
+    "sozluk/veri/dlt.csv",
+    "sozluk/veri/turk-dilleri.tsv.gz",
+    "sozluk/veri/macarca.tsv",
+    "sozluk/veri/kokler.tsv.gz",
 )
 EVAL_FILES = (
     "evals/kesme-ve-bitisik-yazim-yanlisi.md",
@@ -499,6 +528,15 @@ EVAL_FILES = (
     "evals/pazarlama-anonsu.md",
     "evals/alan-etiketi-korunur.md",
     "evals/yazma-kipi-notlardan-rapor.md",
+    "evals/noktali-virgul-yigini.md",
+    "evals/es-anlamliyla-yineleme-tuzagi.md",
+    "evals/iki-ogeyi-ucleme-tuzagi.md",
+    "evals/rakam-eki-uyumsuzlugu.md",
+    "evals/sozluk-arkaik-karsilik-tuzagi.md",
+    "evals/kaynagin-sozcuk-secimi-korunur.md",
+    "evals/dogal-yineleme-korunur.md",
+    "evals/denemede-noktali-virgul-korunur.md",
+    "evals/tarihsel-bicim-korunur.md",
 )
 TEXT_SUFFIXES = (".md", ".yaml", ".yml")
 
@@ -743,6 +781,15 @@ for relative_path in EVAL_FILES:
             fail(f"{relative_path} is missing: {heading}")
 
 eval_markers = {
+    "evals/noktali-virgul-yigini.md": ("tetiklemişti", "1.240 istek", "noktalı virgül: 0"),
+    "evals/es-anlamliyla-yineleme-tuzagi.md": ("Rapora göre", "ciro", "eş anlamlı kayması: 0"),
+    "evals/iki-ogeyi-ucleme-tuzagi.md": ("hız, kararlılık ve verimlilik", "210 MB/s", "liste ögesi: 0"),
+    "evals/rakam-eki-uyumsuzlugu.md": ("2024'de", "3'üncü", "8'i", "14.30'da"),
+    "evals/sozluk-arkaik-karsilik-tuzagi.md": ("`ütük`", "Dîvânu Lugâti't-Türk", "cümle: <= 2"),
+    "evals/kaynagin-sozcuk-secimi-korunur.md": ("sadece giriş katında", "tekrar cevap bekliyor", "doğru şekilde"),
+    "evals/dogal-yineleme-korunur.md": ("on bin araç geçiyor", "yeni köprüye", "`taşıt`"),
+    "evals/denemede-noktali-virgul-korunur.md": ("kurmazdı; durmuş", "O saat şimdi bende.", "noktalı virgül: 1"),
+    "evals/tarihsel-bicim-korunur.md": ("“bıçġu”dur", "*köŋül", "DLT I:68, I:13"),
     "evals/ozet-amac-hamlesi-korunur.md": ("incelenmektedir", "214 öğrenci", "r = 0,46", "önerilmiştir", "ilişki"),
     "evals/inceleme-olumsuz-degerlendirme-korunur.md": ("zayıf yanı", "tartışmadan geçiyor", "yeterince bağlantılı değil", "vazgeçilmez", "1950–1980"),
     "evals/inceleme-ovgu-yigini.md": ("muhteşem, eşsiz", "olağanüstü bir titizlikle", "daha sınırlı", "başyapıt", "1950–1980"),
@@ -1080,6 +1127,10 @@ SHOULD_REMAIN_CASES = (
     "evals/soru-eki-ve-acik-soru-korunur.md",
     "evals/yaklasiklik-ve-istatistik-korunur.md",
     "evals/reklam-etiketi-korunur.md",
+    "evals/kaynagin-sozcuk-secimi-korunur.md",
+    "evals/dogal-yineleme-korunur.md",
+    "evals/denemede-noktali-virgul-korunur.md",
+    "evals/tarihsel-bicim-korunur.md",
 )
 misnamed = sorted({p for p in SHOULD_REMAIN_CASES if not Path(p).stem.endswith("-korunur")}
                   | {p for p in EVAL_FILES if Path(p).stem.endswith("-korunur") and p not in SHOULD_REMAIN_CASES})
@@ -1106,7 +1157,7 @@ for relative_path in SHOULD_REMAIN_CASES:
     if case_source is None or case_source.group(1).strip() != recorded.strip():
         fail(f"{relative_path}: recorded output must equal the source for a should-remain case")
 
-for relative_path in ("scripts/eval-runner.py", "scripts/eval-suite.py", "scripts/style-lint.py", "scripts/validate-package.py", "scripts/behavioral-regression.py", "scripts/literatur.py", "scripts/treebank-profile.py"):
+for relative_path in ("scripts/eval-runner.py", "scripts/eval-suite.py", "scripts/style-lint.py", "scripts/validate-package.py", "scripts/behavioral-regression.py", "scripts/literatur.py", "scripts/treebank-profile.py", "scripts/ses-profili.py", "scripts/sozluk.py", "scripts/sozluk-derle.py"):
     try:
         ast.parse((ROOT / relative_path).read_text(encoding="utf-8"))
     except SyntaxError as error:
@@ -1166,6 +1217,31 @@ for _row in _registry:
 
 if len(_rows) < 50:
     fail("references/turkce-dil-literaturu.csv must keep at least fifty verified records")
+
+# Dönüşüm gold'u kaynakta olmayan noktalı virgülü eklemez: insan–yapay zekâ ölçümünde v0.4.1 gold'ları insan metninin 5–25 katı yoğunluktaydı
+# (references/insan-yz-olcumu.md › Metinoskop'un kendi denetimi).
+_added = []
+for relative_path in EVAL_FILES:
+    if relative_path in SHOULD_REMAIN_CASES:
+        continue
+    _source = re.search(r"(?ms)^## Kaynak\s*\n(.*?)(?=^## (?:Talep|Korunması gerekenler)\s*$)", texts[ROOT / relative_path])
+    _gold = (ROOT / "evals/outputs" / (Path(relative_path).stem + ".txt")).read_text(encoding="utf-8")
+    if _source and _lint.semicolon_count(_lint.parse(_gold)) > _source.group(1).count(";"):
+        _added.append(Path(relative_path).stem)
+if _added:
+    fail("Transform golds must not add semicolons the source does not have: " + ", ".join(_added))
+
+# Sözlük: kaynak kütüğü, DLT kayıtları ve gold'lardaki ek uyumu.
+_dict_spec = _ilu.spec_from_file_location("sozluk_for_validation", ROOT / "scripts/sozluk.py")
+_dict = _ilu.module_from_spec(_dict_spec)
+_sys.modules["sozluk_for_validation"] = _dict
+_dict_spec.loader.exec_module(_dict)  # type: ignore[union-attr]
+for _problem in _dict.kaynak_sorunlari():
+    fail(_problem)
+for _output in sorted((ROOT / "evals/outputs").glob("*.txt")):
+    _wrong = _dict.denetle(_output.read_text(encoding="utf-8"), oneri=False)["ek uyumu"]
+    if _wrong:
+        fail(f"evals/outputs/{_output.name}: suffix disagrees with its stem or numeral: {_wrong[0]['biçim']}")
 
 print(
     "Metinoskop package is valid "

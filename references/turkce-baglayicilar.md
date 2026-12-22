@@ -67,9 +67,9 @@ Giderme sırası:
 
 1. **Yapıyı değiştir.** İki cümleyi tek ilişkide birleştir, ortak özneyi düşür, bağlacı eke çevir. Tekrar çoğu zaman kendiliğinden kalkar.
 2. **İlişkinin gerektirdiği kesin fiili kullan.** `göstermektedir` bir ölçüm, bir tablo ya da bir çıkarım olabilir; hangisiyse onu söyle (`ölçüldü`, `Tablo 3'te görülüyor`, `düşündürüyor`). Kesin fiil kaynaktaki kanıt statüsünü korumalıdır ([Kanıt ve kesinlik](kanit-ve-kesinlik.md)).
-3. **Ancak bundan sonra eş anlamlı.** Eş anlamlı yalnızca anlamı ve gücü tam koruyorsa kullanılır. Rastgele eş anlamlı döndürme yasaktır; terimde asla yapılmaz.
+3. **İkisi de olmuyorsa sözcüğü yinele.** Eş anlamlıya geçme. Deponun ölçümünde insan metni içerik sözcüğünü beş türün beşinde yapay metinden daha çok yineler (100 içerik sözcüğünde 23–31'e karşı 12–24). Yinelenen sözcüğü eş anlamlısıyla değiştirmek metni yapay zekâ yönüne taşır ([ölçüm](insan-yz-olcumu.md#bulgular)). Terimde eş anlamlı hiçbir durumda kullanılmaz.
 
-Ölçü: aynı bağlaç bir paragrafta ikinci kez, aynı genel fiil ya da değerlendirme sıfatı ardışık iki cümlede ya da paragrafta üç kez geçiyorsa incele. `scripts/style-lint.py` bunu `yakin_tekrar` netlik bulgusu olarak raporlar; terimleri saymaz, yalnızca bağlaç, genel fiil ve değerlendirme sıfatı listesine bakar.
+Ölçü: aynı bağlaç bir paragrafta ikinci kez, aynı genel fiil ya da değerlendirme sıfatı ardışık iki cümlede ya da paragrafta üç kez geçiyorsa incele. `scripts/style-lint.py` bunu `yakin_tekrar` netlik bulgusu olarak raporlar; terimleri saymaz, yalnızca bağlaç, genel fiil ve değerlendirme sıfatı listesine bakar. Bulgu akıcılık için inceleme noktasıdır, yapay zekâ izi değildir: aynı örüntü insan metninde 1,4–8 kat daha sıktır.
 
 ## Örnekler
 

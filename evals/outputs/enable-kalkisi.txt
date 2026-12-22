@@ -1,1 +1,1 @@
-Yeni tasarımla iki sensör birlikte kullanılabiliyor; böylece analiz daha hızlı yapılıyor.
+Yeni tasarımla iki sensör birlikte kullanılabiliyor, böylece analiz daha hızlı yapılabiliyor.

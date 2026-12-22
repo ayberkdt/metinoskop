@@ -1,0 +1,1 @@
+Yeni kapı sistemi sadece giriş katında çalışıyor. Kart okutulmazsa kapı açılmıyor, sistem üç saniye sonra tekrar cevap bekliyor. Kartını evde unutanlar danışmadan geçici kart alabilir, ama bu kart aynı gün iade edilmek şartıyla verilir. Okuyucu ters tutulan kartı da doğru şekilde tanıyor.

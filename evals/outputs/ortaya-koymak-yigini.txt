@@ -1,1 +1,1 @@
-Sonuçlar iki yöntem arasındaki farkı gösteriyor; fark düşük sıcaklıkta artıyor. Bu eğilim Tablo 2'de görülüyor.
+Sonuçlar iki yöntem arasında fark olduğunu, analiz de farkın düşük sıcaklıkta arttığını gösteriyor. Bu eğilim Tablo 2'de görülüyor.

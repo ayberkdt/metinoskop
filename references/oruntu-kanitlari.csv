@@ -8,24 +8,24 @@ gerilim,sert,depo-kurali,—,—,retorik-yapilar.md,Gerçek karşıtlık nicel o
 aski,sert,depo-kurali,—,—,retorik-yapilar.md,İleri gönderen askı.
 capraz,bağlam,depo-kurali,—,—,yapisal-butunluk.md,"Tablo, şekil ve numaralı gönderme korunur."
 baglam_tekrari,bağlam,depo-kurali,—,—,metinsel-tutarlilik.md,Bölüm başı bağlam sıfırlaması.
-giris,bağlam,ai-arastirmasi,iym:9,—,retorik-yapilar.md,Kalıp giriş hunisi. Cümle başına daraltıldı: ortadaki `son yıllarda` zaman zarfıdır (UD ölçümü).
-sonuc,bağlam,ai-arastirmasi,iym:8,—,retorik-yapilar.md,Kalıp kapanış.
-karsitlik,bağlam,depo-kurali,—,—,retorik-yapilar.md,Reddedilen taraf kaynakta yoksa karşıtlık kurulmaz.
-denge,bağlam,depo-kurali,—,calisir-zenci-2020,retorik-yapilar.md,Adlandırılmış sınırlılık ve olumsuz tümce retorik edim taşır; silinmez.
-soyut_yuklem,bağlam,ai-arastirmasi,iym:4,—,turkce-oruntuler.md,"Biçem fiili; somut ilişki yazılır, nedensellik eklenmez."
+giris,bağlam,ai-arastirmasi,iym:9,yontu-derlem-2026,retorik-yapilar.md,"Kalıp giriş hunisi. Cümle başına daraltıldı: ortadaki `son yıllarda` zaman zarfıdır (UD ölçümü). İnsan metninde daha sık (akademik 0,62 → 0,07): kötü yazı işaretidir, yapay zekâ izi değildir."
+sonuc,bağlam,ai-arastirmasi,iym:8;yontu-derlem-2026,—,retorik-yapilar.md,"Kalıp kapanış. Akademikte 1.000 sözcükte 0,21 → 4,40 (insan → yapay)."
+karsitlik,bağlam,derlem-olcumu,yontu-derlem-2026,—,retorik-yapilar.md,"Reddedilen taraf kaynakta yoksa karşıtlık kurulmaz. Akademikte 0,21 → 0,49, blogda 0,04 → 0,15."
+denge,bağlam,derlem-olcumu,yontu-derlem-2026,calisir-zenci-2020,retorik-yapilar.md,"Adlandırılmış sınırlılık ve olumsuz tümce retorik edim taşır; silinmez. Akademikte 0,15 → 0,89, hukukta 0,35 → 0,89."
+soyut_yuklem,bağlam,ai-arastirmasi,iym:4;yontu-derlem-2026,—,turkce-oruntuler.md,"Biçem fiili; somut ilişki yazılır, nedensellik eklenmez. Akademikte 2,47 → 5,56, haberde 0,38 → 1,22, hukukta 0,24 → 1,06."
 uzun_ifade,bağlam,ai-arastirmasi,iym:2,turkkan-2009;kaya-apaydin-2019,turkce-ritim-ve-ceviri-kokusu.md,Adlaştırma akademik ve öğretici metinde olağandır; yalnız yığın ele alınır.
 bos_ozne,bağlam,depo-kurali,—,aydin-iseri-2023,turkce-ritim-ve-ceviri-kokusu.md,Kabuk ad özette işlevseldir.
 sohbet,sert,depo-kurali,—,—,okura-dogrudan-metin.md,Sohbet botu kalıntısı.
 sizinti,bağlam,literatur,yilmaz-2004,ruhi-2009-yani;guclu-2025,okura-dogrudan-metin.md,Cümle başı `işte` ve söylem `şey`i; açımlayıcı `yani` ve biz ekleri sızıntı değildir.
 kuyruk,bağlam,ai-arastirmasi,iym:1;kocagul-2026,johanson-1995,turkce-ritim-ve-ceviri-kokusu.md,"Yüklemden önceki zarf-fiil doğaldır. UD ölçümüyle daraltıldı: konuşma etiketinden sonra gelen anlatı zarf-fiili, `olarak` eksiltisi ve gösterme `bu da` sayılmaz."
-etiket,sert,depo-kurali,—,—,retorik-yapilar.md,Kör A/B ile ölçüldü (evals/README.md › Etiket ve anons); alan etiketi korunur.
-anons,sert,depo-kurali,—,—,retorik-yapilar.md,"Kör A/B ile ölçüldü (evals/README.md › Etiket ve anons). UD ölçümüyle daraltıldı: gerçek anlamdaki `karşınızda`, aktarılan `müjde ver-`, alıntı ve diyalog satırı işaretlenmez."
-reklam,bağlam,depo-kurali,—,—,kenar-turler.md,"Tanıtım türünde ikna amacı ayrıca değerlendirilir. Olumsuz `fark yaratmaz` olgu bildirir, işaretlenmez (UD ölçümü)."
+etiket,sert,depo-kurali,yontu-derlem-2026,—,retorik-yapilar.md,"Kör A/B ile ölçüldü (evals/README.md › Etiket ve anons); alan etiketi korunur. Blogda 0 → 0,28; öteki türlerde yok."
+anons,sert,depo-kurali,yontu-derlem-2026,—,retorik-yapilar.md,"Kör A/B ile ölçüldü (evals/README.md › Etiket ve anons). UD ölçümüyle daraltıldı: gerçek anlamdaki `karşınızda`, aktarılan `müjde ver-`, alıntı ve diyalog satırı işaretlenmez. Blogda 0,08 → 0,54; teknikte ters yönde."
+reklam,bağlam,depo-kurali,yontu-derlem-2026,—,kenar-turler.md,"Tanıtım türünde ikna amacı ayrıca değerlendirilir. Olumsuz `fark yaratmaz` olgu bildirir, işaretlenmez (UD ölçümü). Blogda 0,12 → 0,40, teknikte 0,14 → 0,99."
 mecaz,bağlam,depo-kurali,—,—,turkce-oruntuler.md,Yazara özgü imge korunur (ozgun-imge-korunur).
 sus,bağlam,depo-kurali,—,—,turkce-oruntuler.md,Süs emojisi.
 klise_gecis,bağlam,ai-arastirmasi,iym:7;kocagul-2026,—,turkce-oruntuler.md,Cümle başı söylem belirleyicisi ve şablon.
-sahip,bağlam,derlem-olcumu,turk-2022-boun;sulubacak-2016-ud;ud-turkish-penn;ud-turkish-pud,yarar-2020,turkce-ritim-ve-ceviri-kokusu.md,"UD ölçümü (treebank-profile.py): özgün BOUN haberde 3,0, çevrilmiş Penn'de 12,9, PUD'da 19,9 / 10.000 sözcük (p < 0,001); mülkiyet ve yetki `sahip`i yerleşiktir, ad `sahipleri` ve `sahip çıkmak` sayılmaz."
-varlik,bağlam,derlem-olcumu,turk-2022-boun;sulubacak-2016-ud;ud-turkish-penn;ud-turkish-pud,yarar-2020;gorgulu-2019-varolussal,turkce-ritim-ve-ceviri-kokusu.md,"UD ölçümü: özgün BOUN 0,8, IMST 0, Penn 3,2, PUD 6,0 / 10.000 sözcük; resmî dilde en sık varoluş yüklemi `var` + `-DIr`dır."
+sahip,bağlam,derlem-olcumu,turk-2022-boun;sulubacak-2016-ud;ud-turkish-penn;ud-turkish-pud,yarar-2020;yontu-derlem-2026,turkce-ritim-ve-ceviri-kokusu.md,"UD ölçümü (treebank-profile.py): özgün BOUN haberde 3,0, çevrilmiş Penn'de 12,9, PUD'da 19,9 / 10.000 sözcük (p < 0,001); mülkiyet ve yetki `sahip`i yerleşiktir, ad `sahipleri` ve `sahip çıkmak` sayılmaz. İnsan metninde daha sık (teknik 3,05 → 0,52): yapay zekâ izi değildir."
+varlik,bağlam,derlem-olcumu,turk-2022-boun;sulubacak-2016-ud;ud-turkish-penn;ud-turkish-pud,yarar-2020;gorgulu-2019-varolussal;yontu-derlem-2026,turkce-ritim-ve-ceviri-kokusu.md,"UD ölçümü: özgün BOUN 0,8, IMST 0, Penn 3,2, PUD 6,0 / 10.000 sözcük; resmî dilde en sık varoluş yüklemi `var` + `-DIr`dır. İnsan metninde daha sık (akademik 1,08 → 0,10): yapay zekâ izi değildir."
 kalki,bağlam,cikarim,—,yalap-bicer-2022;zulfikar-2023;uysal-2013-oykuntu,sozcuk-birlesimleri.md,Yerleşik öyküntü terim ve ad + `etmek` korunur.
 anlam_kalkisi,sert,depo-kurali,—,—,sozcuk-birlesimleri.md,Anlam hatası; doğru kullanım anlam-kalkisi-korunur'da.
 anlam_kaymasi_adayi,bağlam,depo-kurali,—,—,sozcuk-birlesimleri.md,Anlam kayması adayı; hakem karar verir.
@@ -34,6 +34,6 @@ pekistirici,bağlam,depo-kurali,—,sen-iseri-2023;cangir-can-2026,kanit-ve-kesi
 aktarim,bağlam,literatur,guclu-2020;aksu-koc-slobin-1986,—,kanit-ve-kesinlik.md,Atıflı iddia atıflı kalır.
 hafif_fiil,bağlam,literatur,ucar-2010,aksehirli-2013;zulfikar-2023,sozcuk-birlesimleri.md,"Ad + `et-` işaretlenmez; birleşim listesi kullanılır. UD ölçümü: özgün haberde çeviriden sık (BOUN haber 9,4, Penn 2,7 / 10.000 sözcük); çeviri değil kayıt işaretidir."
 sayi_uyumu,bağlam,literatur,bamyaci-2014;sag-2022,renans-2017;kerimoglu-2008,yazim-ve-dil-bilgisi.md,"İnsan özne, soru ve olumsuzluk dışarıda. UD BOUN'da çoğul ad öznelerin %21'i çoğul yüklem alır, cansız örnekler de var: bağlamsal kalır. Yaklaşık yaş (`sekiz yaşlarında`) ve `iki yüzlü` dışarıda."
-tarafindan,bağlam,literatur,erdem-2007;sebzecioglu-oktar-2010;sebzecioglu-2008-tez;turk-2022-boun;sulubacak-2016-ud;ud-turkish-penn;ud-turkish-pud,guclu-2025,kanit-ve-kesinlik.md,"Kurumsal ve süreç eyleyeni meşrudur. UD ölçümü: özgün BOUN haberde 11,3, Penn'de 18,4, PUD'da 21,2 / 10.000 sözcük; fark haberde küçülür (1,6 kat)."
+tarafindan,bağlam,literatur,erdem-2007;sebzecioglu-oktar-2010;sebzecioglu-2008-tez;turk-2022-boun;sulubacak-2016-ud;ud-turkish-penn;ud-turkish-pud,guclu-2025;yontu-derlem-2026,kanit-ve-kesinlik.md,"Kurumsal ve süreç eyleyeni meşrudur. UD ölçümü: özgün BOUN haberde 11,3, Penn'de 18,4, PUD'da 21,2 / 10.000 sözcük; fark haberde küçülür (1,6 kat). İnsan metninde beş türde de daha sık (hukuk 6,54 → 2,53)."
 yazim,sert,tdk,becker-ketrez-nevins-2011;levi-2001,—,yazim-ve-dil-bilgisi.md,"TDK Yazım Kılavuzu; ünsüz ve uyum istisnaları köke bağlı olduğu için liste kullanılır. UD özgün metninde okunan isabetlerin hepsi gerçek yanlıştı (`herşey`, `farket`, `Türkçe'de`)."
 yazim_adayi,bağlam,tdk,—,—,yazim-ve-dil-bilgisi.md,Resmî adın ya da tablonun meşru tutabileceği biçimler.

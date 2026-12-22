@@ -307,7 +307,7 @@ Sözcük sözcük doğru. Ama Türkçe aynı ilişkiyi çoğu bağlamda doğruda
 
 **Tek sözcük yasaklanmaz.** `Çerçeve` yanlış değildir, `kampanya` yanlış değildir, `sağlamak` yanlış değildir. Karar birimi sözcük değil: sözcük + tümleç + bağlam + tür + alan. Sert bastırma uygulanacaksa `karar gerçekleştirmek` gibi birleşime bağlanır; bir regex'in gördüğü her `sağla` hata sayılamaz.
 
-**İngilizce kök → tek Türkçe karşılık tablosu kurma.** Bu turun en önemli yasağı budur. Doğru yapı şudur: İngilizce çekirdek → anlam ayrımları → olası Türkçe ilişkiler → korunması gereken terimler. Metinoskop sözlük değil editördür.
+**İngilizce kök → tek Türkçe karşılık tablosu kurma.** Bu turun en önemli yasağı budur. Doğru yapı şudur: İngilizce çekirdek → anlam ayrımları → olası Türkçe ilişkiler → korunması gereken terimler. Metinoskop'un sözlüğü (`scripts/sozluk.py`, [Sözlük](sozluk.md)) anlam, köken ve ek için kanıt verir; karşılığı seçmez. Seçim yine tümleç, bağlam ve alanla yapılır.
 
 ## İngilizce kaynaklı sözcüksel çekirdekler
 

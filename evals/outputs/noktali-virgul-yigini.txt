@@ -1,0 +1,1 @@
+Sunucu gece 02.00'de yeniden başlatıldı. Kesinti 14 dakika sürdü, bu sürede gelen 1.240 istek kuyruğa alındı. Ekip sabah günlükleri inceledi. Yeniden başlatmayı bellek sınırı tetiklemişti, sınır 4 GB'tan 6 GB'a çıkarıldı.
