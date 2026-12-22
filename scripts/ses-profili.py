@@ -173,8 +173,8 @@ OZELLIKLER: dict[str, tuple[str, str, int, str, str, str]] = {
     "ad_yuklem": ("ad yüklemli ya da yüklemsiz cümle", "%", -1, "Durumu, düşünceyi ve değerlendirmeyi düz söyle: `Pahalı. Ama değer.`", "Fiilli cümleyi ada çevirme.", "ton-ve-anlati.md › Olay var, yorum yok"),
     "zaman_ulaci": ("`-DIğIndA`, `-IncA`, `-ken` ulacı", "1.000 sözcükte", 1, "Olayı kendi cümlesiyle ver: `Eve vardım.` İkinci cümle ondan sonra gelsin.", "Eş zamanlılığı ve koşulu taşıyan ulacı bozma.", "ton-ve-anlati.md › Her cümle bir ulaçla açılıyor"),
     "baglac_acilisi": ("`Ama`, `Ve`, `Sonra`, `Şimdi` ile açılan cümle", "%", 1, "Dönüş cümleden anlaşılıyorsa bağlacı sil.", "Gerçek karşıtlığı silme.", "ton-ve-anlati.md › Her cümlede küçük dönüş"),
-    "sahne": ("sahne ve duyu sözcüğü", "1.000 sözcükte", 1, "Olayı değiştirmeyen çay, ışık, yağmur, sabah ayrıntısını yazma.", "Yazarın verdiği gerçek ayrıntıyı silme.", "ton-ve-anlati.md › Dekor"),
-    "beden": ("bedene yazılmış duygu (`kalbim`, `içim`, `nefes`)", "1.000 sözcükte", 1, "Duyguyu bir kez, kendi adıyla ya da yapılan işle ver.", "Olayın parçası olan beden sözünü silme.", "ton-ve-anlati.md › Duygu bedende"),
+    "sahne": ("sahne ve duyu sözcüğü", "1.000 sözcükte", 1, "Yığılmışsa seyrelt: yapılan işi ve bu yazıya ait ayrıntıyı bırak, hazır ışığı ve havayı çıkar.", "Tek başına duran sahneyi ve yazarın verdiği gerçek ayrıntıyı silme.", "ton-ve-anlati.md › Dekor"),
+    "beden": ("bedene yazılmış duygu (`kalbim`, `içim`, `nefes`)", "1.000 sözcükte", 1, "Belirtiler yığılmışsa birini bırak ya da duyguyu kendi adıyla ver.", "Tek belirtiyi ve olayın parçası olan beden sözünü silme.", "ton-ve-anlati.md › Duygu bedende"),
     "ad_duygu": ("adı konmuş duygu (`mutlu`, `korktum`, `hissettim`)", "1.000 sözcükte", 1, "Aynı duyguyu ikinci kez söyleyen cümleyi çıkar.", "Yazarın adını koyduğu duyguyu bedene çevirme ya da nötrleme.", "ton-ve-anlati.md › Duygu bedende"),
     "isaret_o": ("işaret eden `o` (`o eski kasa`, `o an`)", "1.000 sözcükte", 1, "`O`nun gösterdiği şey metinde geçmediyse `o`yu sil ya da şeyin adını yaz.", "Zamir `o`yu, `o gün`ü ve `o yüzden`i silme.", "ton-ve-anlati.md › Nostaljik `o`"),
     "tekleme": ("tekleme ve üstünlük (`ilk`, `tek`, `tam`, `en`, `sadece`)", "1.000 sözcükte", 1, "Sayım ya da karşılaştırma yoksa vurguyu sil: `en sevdiğim tek an` → `sevdiğim an`.", "Kapsamı bildiren `yalnızca`yı ve gerçek sırayı silme.", "ton-ve-anlati.md › Her şey ilk, tek ve en"),
@@ -184,14 +184,14 @@ OZELLIKLER: dict[str, tuple[str, str, int, str, str, str]] = {
     "iki_nokta": ("cümle içinde iki nokta", "1.000 sözcükte", 1, "`Önemli bir ayrıntı var: …` yerine ayrıntıyı doğrudan yaz.", "Listeyi, alıntıyı, kodu ve alan etiketini bozma.", "turkce-oruntuler.md › Noktalama ve biçim koruması"),
     "ve": ("`ve` bağlacı", "1.000 sözcükte", 1, "Ayrı bilgi taşımayan ikinci ögeyi çıkar, iki önermeyi ilişkisiyle bağla.", "Kaynağın iki ögesini teke indirme.", "turkce-ritim-ve-ceviri-kokusu.md › Çekimli cümle zinciri ve bağlaç yoğunluğu"),
     "bir": ("`bir` sözcüğü", "1.000 sözcükte", 1, "Sayı, belirsizlik ya da nitelik taşımayan `bir`i sil.", "`Tek bir`, `birden fazla` ve olumsuzun kapsamındaki `bir`i silme.", "turkce-ritim-ve-ceviri-kokusu.md › `Bir` fazlası"),
-    "seslenme": ("okura seslenme (`sen`, `siz`)", "1.000 sözcükte", 1, "Öğüdü bilgiye çevir: ne yaptığını ve ne olduğunu yaz.", "Kılavuzda ve yazışmada seslenmeyi silme.", "ton-ve-anlati.md › Tavır: sözcük değil duruş"),
+    "seslenme": ("okura seslenme (`sen`, `siz`)", "1.000 sözcükte", 1, "Çağrıyı bir kez söyle, yinelenen öğüdü çıkar.", "Yazarın açık çağrısını, kılavuzda ve yazışmada seslenmeyi silme.", "ton-ve-anlati.md › Tavır: sözcük değil duruş"),
     "aydinlanma": ("aydınlanma sözü (`fark ettim`, `anladım`, `meğer`)", "1.000 sözcükte", 1, "Fark edilen şeyi doğrudan yaz.", "Kaynağın bilgi kaynağını (`sonradan öğrendim`) silme.", "ton-ve-anlati.md › Aydınlanma"),
     "yazili_sayi": ("yazıyla küçük sayı", "1.000 sözcükte", 1, "Kaynakta tarih, saat, ölçü varsa onu yaz.", "Kaynağın yazıyla verdiği sayıyı rakama çevirme.", "ton-ve-anlati.md › Ad ve tarih yok"),
     "parantez": ("ayraç", "1.000 sözcükte", -1, "Yazarın ayraç içi sözünü ve yan notunu bırak.", "Süs için ayraç ekleme.", "ton-ve-anlati.md › Yan yol yok"),
     "paragraf_oynakligi": ("paragraf boyu oynaklığı", "%", -1, "Paragraf, taşıdığı işin ağırlığı kadar uzasın: geçiştirilen şey bir cümle, asıl olay uzun.", "Paragrafı rastgele bölme.", "ton-ve-anlati.md › Eşit paragraflar"),
     "tek_cumle_paragraf": ("tek cümlelik paragraf", "%", -1, "Kendi başına duran bilgiyi eşit boylu paragrafa tamamlama.", "Vurgu için cümleyi tek başına bırakma.", "ton-ve-anlati.md › Eşit paragraflar"),
     "zaman_acilisi": ("zaman ya da sıra sözüyle açılan paragraf", "%", 1, "`Başta … Zamanla … Şimdi` sırasını kaldır; paragrafı konusuyla aç.", "Gerçek zaman bilgisini silme.", "ton-ve-anlati.md › Zaman şeridi"),
-    "kapanis_dersi": ("kapanışta ders ya da genelleme", "% metin", 1, "Son olayla, açık kalan soruyla ya da işe yarar bilgiyle bitir.", "Yazarın kendine özgü yargısını silme.", "ton-ve-anlati.md › Kapanış dersi"),
+    "kapanis_dersi": ("kapanışta ders ya da genelleme", "% metin", 1, "Olaydan çıkan düşünceyi sarmalayıcısız bırak, her yazıya uyan özdeyişi çıkar.", "Yazarın duygusunu, yargısını ve tek düşüncesini silme.", "ton-ve-anlati.md › Kapanış dersi"),
     "asiri_ifade": ("modelin aşırı kullandığı ifadeler", "1.000 sözcükte", 1, "Birikmişse işlevine bak; bulguyu kendi fiiliyle söyle.", "Tek sözcüğü yasaklama ya da eş anlamlısıyla değiştirme.",
                     "insan-yz-olcumu.md › Aşırı kullanılan ifadeler"),
 }
@@ -254,6 +254,8 @@ YUKLEM_EKLERI = tuple((ad, re.compile(f"(?:{p})$")) for ad, p in (
 ))
 YUKLEM_SINIFLARI = ("-DI", "-mIştI", "-Iyordu", "-ArdI", "-AcAktI", "-mIş", "-mIştIr", "-Iyor", "-Ir", "-mAktA", "-DIr", "-AcAk", "-mAlI", "ad")
 DIZI = "en uzun dizi"
+GECIS = "ek geçişi"
+GECIS_CIFT = 5  # daha az ardışık çiftte oran tek cümleyle oynar
 YUKLEM_ISLEVI = {
     "-DI": "olay çizgisi", "-mIştI": "olaydan önce olmuş artalan", "-Iyordu": "olay sırasında süren artalan", "-ArdI": "geçmişte alışkanlık", "-AcAktI": "geçmişte beklenen ya da süren",
     "-mIş": "duyulan, sonradan anlaşılan", "-mIştIr": "resmî bildirim", "-Iyor": "süren durum, güncel yorum", "-Ir": "genel geçer, alışkanlık", "-mAktA": "resmî süren durum",
@@ -319,7 +321,7 @@ def yuklem_eki(cumle: str) -> str:
 
     Ek biçimi ada da benzer: `soğuktu`, `işimdi`, `düşünmekti` ek-fiilli ad yüklemi, `kadın` ile `mantar` yalın addır. `-DI`, `-ArdI`
     ve `-Ir` bu yüzden kök dizininde sınanır. Gövde ne eylem ne ad olarak tanınıyorsa biçime güvenilir."""
-    words = W.findall(lint.tr_lower(re.sub(r"[\"“”»)\]]*\s*(?:\([^)]*\))?[\s.!?…:;)]*$", "", cumle)))
+    words = W.findall(lint.tr_lower(re.sub(r"[\"“”»)\]]*\s*(?:\([^)]*\))?[\s.!?…:;)]*$", "", lint.SON_ATIF_RE.sub("", cumle))))
     if not words or re.sub(r"l[ae]r$", "", words[-1]) in YUKLEM_DEGIL or re.fullmatch(rf"id[ıi]{KISI}|vardı", words[-1]):
         return "ad"
     w = words[-1]
@@ -659,19 +661,26 @@ def en_uzun_dizi(ekler: list[str]) -> tuple[int, int, str]:
     return en
 
 
+def ek_gecisi(text: str) -> tuple[float | None, int]:
+    """Paragraf içinde yan yana duran cümlelerin yüzde kaçında ek değişiyor? Paragraf sınırı sayılmaz."""
+    ekler = [[yuklem_eki(c) for c in cumleler(p)] for p in paragraflar(KOD.sub(" ", text))]
+    cift = [a != b for e in ekler for a, b in zip(e, e[1:])]
+    return (100 * sum(cift) / len(cift) if len(cift) >= GECIS_CIFT else None), len(cift)
+
+
 def yuklemleri_olc(rows: list[dict]) -> list[dict[str, object]]:
-    """Türe göre yüklem eki dağılımı (metin başına cümle payı) ve en uzun aynı ek dizisi (cümle)."""
+    """Türe göre yüklem eki dağılımı (metin başına cümle payı), en uzun aynı ek dizisi (cümle) ve ek geçişi (ardışık çift payı)."""
     out = []
     for r in rows:
         dizi = [yuklem_eki(c) for c in cumleler(KOD.sub(" ", r["kesik"]))]
         ekler = collections.Counter(dizi)
         toplam = max(1, sum(ekler.values()))
-        r["yuklem"] = {**{ek: 100 * ekler[ek] / toplam for ek in YUKLEM_SINIFLARI}, DIZI: float(en_uzun_dizi(dizi)[0])}
+        r["yuklem"] = {**{ek: 100 * ekler[ek] / toplam for ek in YUKLEM_SINIFLARI}, DIZI: float(en_uzun_dizi(dizi)[0]), GECIS: ek_gecisi(r["text"])[0]}
     for kayit in (*KAYITLAR, *YALNIZ_INSAN):
         sec = lambda t, **kw: [r for r in rows if r["kayit"] == kayit and r["taraf"] == t and all(r[a] == b for a, b in kw.items())]  # noqa: E731
         h, y = sec("insan"), sec("yz")
-        for ek in (*YUKLEM_SINIFLARI, DIZI):
-            deger = lambda group: [r["yuklem"][ek] for r in group]  # noqa: E731
+        for ek in (*YUKLEM_SINIFLARI, DIZI, GECIS):
+            deger = lambda group: [r["yuklem"][ek] for r in group if r["yuklem"][ek] is not None]  # noqa: E731, B023
             row = {"kayit": kayit, "ek": ek, "insan_ort": f"{statistics.mean(deger(h)):.1f}", "insan_p95": f"{yuzdelik(deger(h), 0.95):.0f}", "yz_ort": "", "auc_gelistirme": "", "auc_ayrilmis": "", "aile": ""}
             if y:
                 a = [auc(deger(sec("yz", ayrilmis=x)), deger(sec("insan", ayrilmis=x))) for x in (False, True)]
@@ -873,6 +882,34 @@ def gold() -> int:
 
 # --------------------------------------------------------------------------- #
 
+def karsiliksiz(kaynak: str, metin: str) -> list[str]:
+    """Kaynağın, düzenlenmiş metinde karşılığı kalmayan cümleleri: içerik köklerinin yarısından azı duruyorsa cümle gitmiş sayılır.
+
+    Kör A/B'de kaybeden düzenlemelerin ortak yanı yazarın duygusunu ya da özetin tek sonucunu sessizce silmeleriydi. Bu liste karar
+    vermez, silineni görünür kılar."""
+    kok = lambda t: {w[:5] for w in W.findall(lint.tr_lower(KOD.sub(" ", t))) if len(w) > 2 and w not in lint.CLARITY_STOP}  # noqa: E731
+    govde = kok(re.split(r"(?m)^---\s*$", metin)[0])
+    return [c for c in cumleler(KOD.sub(" ", kaynak)) if (k := kok(c)) and len(k & govde) < 0.5 * len(k)]
+
+
+def eksilen_duygu(kaynak: str, metin: str) -> list[str]:
+    """Kaynakta geçip düzenlenmiş metinde kökü bile kalmayan duygu ve beden sözleri: cümlenin yarısı dururken giden duyguyu gösterir."""
+    govde = lint.tr_lower(re.split(r"(?m)^---\s*$", metin)[0])
+    return [s for f in ("ad_duygu", "beden") for s in dict.fromkeys(yerler(kaynak, "kisisel")[f]) if s[:5] not in govde]
+
+
+def silinenleri_yazdir(kaynak: str, metin: str) -> None:
+    a, b = (len(W.findall(KOD.sub(" ", t))) for t in (kaynak, re.split(r"(?m)^---\s*$", metin)[0]))
+    print(f"Kaynaktan kalan sözcük: %{100 * b / max(1, a):.0f} ({a} → {b})")
+    giden = karsiliksiz(kaynak, metin)
+    if giden:
+        print(f"Karşılığı kalmayan kaynak cümlesi: {len(giden)}. Aralarında duygu, yargı, düşünce, tek sonuç ya da olgu varsa geri koy.")
+        for c in giden:
+            print(f"  - {c.strip()}")
+    if duygu := eksilen_duygu(kaynak, metin):
+        print(f"Eksilen duygu sözü: {bulunan(duygu)}. Yığın seyreldiyse iş yoktur, yazarın tek duygusuysa geri koy.")
+
+
 def yazdir(rows: list[dict[str, object]], onceki: dict[str, float | None] | None, tam: bool, tur: str = "", yalniz_oran: frozenset[str] | set[str] = frozenset(),
            yer: dict[str, list[str]] | None = None) -> None:
     sayi = lambda x: "—" if x is None or math.isnan(x) else f"{x:.1f}".replace(".", ",")  # noqa: E731
@@ -917,6 +954,11 @@ def zaman(text: str, kayit: str) -> int:
     uzunluk, sira, ek = en_uzun_dizi(ekler)
     sinir = int(olcum[DIZI]["insan_p95"])
     print(f"En uzun aynı ek dizisi: {ek or '—'} × {uzunluk} (cümle {sira + 1}–{sira + uzunluk}); insan metinlerinin %95'inde en çok {sinir}" + (". Dizinin içinde artalan, alışkanlık ya da yorum var mı, ona bak." if uzunluk > sinir else "."))
+    gecis, cift = ek_gecisi(text)
+    if gecis is not None:
+        o = olcum[GECIS]
+        print(f"Ek geçişi: yan yana duran {cift} çiftin %{gecis:.0f}'inde ek değişiyor; insan metinlerinde ortalama %{float(o['insan_ort']):.0f}, %95'inde en çok %{o['insan_p95']}"
+              + (". Her değişimin metinde karşılığı var mı (zaman sözü, genel geçer bilgi, yorum), ona bak." if gecis > float(o["insan_p95"]) else "."))
     print("Harita (cümle sırası, ek, cümlenin sonu)")
     for i, (c, e) in enumerate(zip(cumle, ekler), 1):
         print(f"  {i:>3}  {e if e != 'ad' else 'ad/eksiltili':<13}… {' '.join(c.split()[-5:])}")
@@ -937,7 +979,7 @@ def self_test() -> None:
         assert kayit in YALNIZ_INSAN or len(asiri_ifadeler(kayit)) >= 5, kayit
     with YUKLEMLER.open(encoding="utf-8", newline="") as handle:
         yuklem = {(r["kayit"], r["ek"]) for r in csv.DictReader(handle)}
-    assert yuklem == {(k, e) for k in (*KAYITLAR, *YALNIZ_INSAN) for e in (*YUKLEM_SINIFLARI, DIZI)}
+    assert yuklem == {(k, e) for k in (*KAYITLAR, *YALNIZ_INSAN) for e in (*YUKLEM_SINIFLARI, DIZI, GECIS)}
     with SAYIMLAR.open(encoding="utf-8", newline="") as handle:
         assert {(r["kayit"], r["olcu"]) for r in csv.DictReader(handle)} == {(k, o) for k in KAYITLAR for o in (*TON_OZELLIKLERI, *SAYIM)}
     assert KAYITLAR[-1] == "kisisel"  # saglamlik() son türün ölçütlerini kullanır
@@ -964,7 +1006,7 @@ def self_test() -> None:
     for cumle, ek in (("Kapıyı açtı.", "-DI"), ("O sırada yağmur yağıyordu.", "-Iyordu"), ("Işıkları kapatmıştı.", "-mIştI"), ("Her sabah erken kalkardı.", "-ArdI"), ("Mektubu verdi.", "-DI"),
                       ("Masaya koydu.", "-DI"), ("Evde yoktu.", "ad"), ("Hava soğuktu ve evdeydi.", "ad"), ("Kimse gelmemiş.", "-mIş"), ("Sonuç değerlendirilmiştir.", "-mIştIr"), ("Su yüz derecede kaynar.", "-Ir"),
                       ("Veri üretir.", "-Ir"), ("Bu bir ölçüdür.", "-DIr"), ("Sayı artmaktadır.", "-mAktA"), ("Yarın gelecek.", "-AcAk"), ("Süzgeç değiştirilmeli.", "-mAlI"), ("Bunlar eski yerler.", "ad"),
-                      ("“Gidelim” dedi.", "-DI"), ("Ankara'ya vardık.", "-DI"),
+                      ("“Gidelim” dedi.", "-DI"), ("Ankara'ya vardık.", "-DI"), ("Araç 2009'da fırlatıldı [11].", "-DI"), ("Araç insansızdır [2, 4, 19].", "-DIr"), ("Hata azaldı (Kaya, 2021) [3–5].", "-DI"),
                       ("Hava çok soğuktu.", "ad"), ("İkinci hatam çevirerek düşünmekti.", "ad"), ("Bu benim ilk işimdi.", "ad"), ("Sonuç buydu.", "ad"), ("Karar yanlıştı.", "ad"), ("Ekip hazırdı.", "ad"), ("Salonda üç kadın.", "ad"),
                       ("Kimse eve dönmedi.", "-DI"), ("Dosya sunucuya yazdırıldı.", "-DI"), ("Toplantı ertelendi.", "-DI"), ("Bu ayar bellek kullanımını sınırlar.", "-Ir"), ("Ekip bunu hatırlar.", "-Ir"), ("Herkes onu severdi.", "-ArdI"),
                       ("Yanıtlanması gereken bütün sorulardı.", "ad"), ("Üyeler çok önemlidirler.", "-DIr")):
@@ -972,6 +1014,11 @@ def self_test() -> None:
     c = sayimlar("Kapıyı açtı. Yağmur yağıyordu ama o eski kasa duruyordu.")
     assert (c["ama"], c["isaret_o"], c["-Iyordu"], c["-DI"], c["-mIştI"], c["kapanis_dersi"]) == (1, 1, 1, 1, 0, 0), c
     assert en_uzun_dizi(["-DI", "-DI", "ad", "ad", "ad", "-Iyor"]) == (2, 0, "-DI")
+    assert ek_gecisi("Kapıyı açtı. İçeri girdi. Yağmur yağıyordu. Işık yandı. Oturdu. Kalktı.\n\nBu bir ölçüdür.") == (40.0, 5) and ek_gecisi("Kapıyı açtı. İçeri girdi.") == (None, 1)
+    kaynak = "Kediyi kısırlaştırmaya götürdüm. Veteriner iki saat sürdü. Koridorda beklerken ellerim titredi. Hayat bize sabrı öğretir."
+    assert karsiliksiz(kaynak, "Kediyi kısırlaştırmaya götürdüm, veterinerde iki saat sürdü.") == ["Koridorda beklerken ellerim titredi.", "Hayat bize sabrı öğretir."]
+    assert karsiliksiz(kaynak, kaynak) == [] and karsiliksiz("Ellerim titredi.", "Metin.\n\n---\nEllerim titredi cümlesi çıkarıldı.") == ["Ellerim titredi."]  # nottaki söz metinde sayılmaz
+    assert eksilen_duygu("Havalandırdığını söyleyince çok utandım.", "Her bahar havalandırıyormuş.") == ["utandım"] and eksilen_duygu("Çok utandım.", "Utandığımı söyledim.") == []
     ani = "Kahvemi aldım, içimde bir huzur vardı. Eve vardığımda fark ettim ki yağmur başlamış. Ama üç gün geçti."
     v = ozellikler(ani, "kisisel")
     assert all(v[f] > 0 for f in ("sahne", "beden", "ad_duygu", "aydinlanma", "zaman_ulaci", "baglac_acilisi", "yazili_sayi")), v
@@ -1027,6 +1074,8 @@ def main() -> int:
     n = len(W.findall(KOD.sub(" ", text)))
     if args.zaman:
         return zaman(text, args.tur)
+    if args.kaynak and not args.json:
+        silinenleri_yazdir(args.kaynak.read_text(encoding="utf-8"), text)
     if n < 0.6 * uzunluk:
         print(f"Metin {n} sözcük; {args.tur} profili en az {0.6 * uzunluk:.0f} sözcük ister. Kısa metinde oranlar tek cümleyle değişir.")
         return 0
@@ -1036,7 +1085,7 @@ def main() -> int:
     yer = yerler(text, args.tur)
     if args.json:
         rows = [{**r, **({"bulunan": yer[str(r["ozellik"])]} if yer.get(str(r["ozellik"])) else {})} for r in rows]
-        print(json.dumps({"tur": args.tur, "sozcuk": n, "ozellikler": rows, "kaynak": onceki}, ensure_ascii=False, indent=1))
+        print(json.dumps({"tur": args.tur, "sozcuk": n, "ozellikler": rows, "kaynak": onceki, **({"karsiliksiz": karsiliksiz(kaynak, text), "eksilen_duygu": eksilen_duygu(kaynak, text)} if kaynak is not None else {})}, ensure_ascii=False, indent=1))
     else:
         yazdir(rows, onceki, args.tam, args.tur, yalniz_orani_artan(kaynak, text, args.tur) if kaynak is not None else frozenset(), yer)
     return 0

@@ -125,13 +125,17 @@ def skill_system_prompt(with_references: bool) -> list[dict[str, object]]:
 
 def editor_prompt(case_text: str) -> str:
     return (
-        "Aşağıdaki talebi Metinoskop skill'ine göre uygula. Yalnızca düzenlenmiş metni ver; "
-        "açıklama, başlık, sohbet girişi ya da kapanış ekleme. Kaynak Markdown yapısı taşıyorsa koru.\n\n"
+        "Aşağıdaki talebi Metinoskop skill'ine göre uygula. Yalnızca son metni ver, değişiklik gerekmiyorsa bunu tek cümleyle "
+        "söyle; açıklama, başlık, sohbet girişi ya da kapanış ekleme. Kaynak Markdown yapısı taşıyorsa koru.\n\n"
         f"## Talep\n\n{section(case_text, 'Talep')}\n\n## Kaynak\n\n{section(case_text, 'Kaynak')}"
     )
 
 
 def judge_prompt(case_text: str, output: str, rubric: str) -> str:
+    source = section(case_text, "Kaynak")
+    final = runner.teslim_metni(source, output)
+    if final != output:  # düzenleyici metni yinelemedi, kararını yazdı
+        output = f"(Düzenleyici metni değiştirmedi ve şunu yazdı: «{output.strip()}» Sonuç, kaynağın kendisidir.)\n\n{final}"
     return (
         "Sen bir Türkçe editörlük hakemisin. Aşağıdaki kaynak ve talep için üretilen çıktıyı, yalnızca verilen "
         "ölçütlere göre değerlendir. Tek bir doğru yeniden yazım yoktur; davranışı puanla. Her ihlali kaynaktan ve "
@@ -153,6 +157,7 @@ def judge_prompt(case_text: str, output: str, rubric: str) -> str:
 
 def deterministic_checks(case_text: str, output: str) -> tuple[bool, list[str]]:
     problems: list[str] = []
+    output = runner.teslim_metni(section(case_text, "Kaynak"), output)
     invariants = runner.evaluate(case_text, output)
     for item in invariants["missing"]:
         problems.append(f"eksik {item['category']}: {' | '.join(item['alternatives'])}")
