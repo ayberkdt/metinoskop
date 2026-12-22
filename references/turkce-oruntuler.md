@@ -48,9 +48,11 @@ Her cümle aynı özne-yüklem düzeninde ve benzer uzunlukta ilerlediğinde met
 
 İkinci sürüm aynı işlemleri korur; yeni özellik eklemez.
 
+Ölçüm bu izlenimi doğrular: yapay metinde cümle uzunluğunun standart sapması akademik türde 9,4'ten 5,8 sözcüğe, hukukta 16,0'dan 8,0'a iner ([ölçüm](insan-yz-olcumu.md#bulgular)). Çare uzunluğu rastgele oynatmak değildir. Aynı ilişkiyi taşıyan cümleler birleşir, tek başına duran ana bulgu kısa kalır, uzunluk bilgiden doğar.
+
 ### Üçlü sıralama alışkanlığı
 
-Üç unsur gerçekten gerekli olabilir. Sorun, bilgi vermeyen sıfat ve faydaların sürekli üçlü gruplar hâlinde sunulmasıdır.
+Üç unsur gerçekten gerekli olabilir. Sorun, bilgi vermeyen sıfat ve faydaların sürekli üçlü gruplar hâlinde sunulmasıdır. `X, Y ve Z` kalıbı yapay metinde akademik ve teknik türde insanınkinin en az iki katı sıklıktadır, otel yorumunda dört katıdır ([ölçüm](insan-yz-olcumu.md#bulgular)). Kaynakta iki öge varsa üçüncüyü ekleme, üç gerçek öge varsa ikiye indirme.
 
 **Önce**
 
@@ -62,6 +64,16 @@ Her cümle aynı özne-yüklem düzeninde ve benzer uzunlukta ilerlediğinde met
 
 Sıfatlardan biri kaynakta ölçülmüş veya metnin ikna amacı için gerekli bir değerlendirmeyse onu koru.
 
+Üçleme yazma kipinde ad öbeğinde de belirir. Kaynak iki ölçüt veriyorsa iki ölçüt yazılır.
+
+**Önce** (kaynak: `yöntem hız ve bellek kullanımı bakımından sınandı`)
+
+> Yöntem hız, bellek kullanımı ve genel verimlilik bakımından sınandı.
+
+**Sonra**
+
+> Yöntem hız ve bellek kullanımı bakımından sınandı.
+
 ### Aynı cümle başlangıçları
 
 `Bu`, `Böylece`, `Bununla birlikte`, `Öte yandan`, `Sonuç olarak` sözcüklerinin düzenli aralıklarla tekrarlanmasına dikkat et.
@@ -72,7 +84,7 @@ Sıfatlardan biri kaynakta ölçülmüş veya metnin ikna amacı için gerekli b
 
 **Sonra**
 
-> Ekip raporu tamamladı. Rapor yönetime gönderildi; yönetim de raporu yarın görüşecek.
+> Ekip raporu tamamladı. Rapor yönetime gönderildi, yönetim de raporu yarın görüşecek.
 
 İkinci sürüm, raporu kimin gönderdiği kaynakta belirtilmediği için bu eylemi ekibe yüklemez.
 
@@ -84,7 +96,7 @@ Sıfatlardan biri kaynakta ölçülmüş veya metnin ikna amacı için gerekli b
 
 **Sonra**
 
-> Teslim tarihi yaklaşıyor ve zaman azalıyor; ekip bugün karar vermeli.
+> Teslim tarihi yaklaşıyor ve zaman azalıyor. Ekip bugün karar vermeli.
 
 Tek bir kısa vurgu cümlesini sırf kısa olduğu için bozma.
 
@@ -312,7 +324,7 @@ Yüksek riskli girişler:
 
 > Yazılım, stok ve sipariş kayıtlarını aynı veritabanında tutuyor.
 
-`Yalnızca ... değil` yapısı gerçek bir karşıtlık kuruyorsa korunabilir. "X değil, Y", "X'ten ziyade Y", "bir yandan ... öte yandan" gibi diğer karşıtlık kalıpları ve reddedilen tarafın uydurulup uydurulmadığı testi için [Retorik yapılar › Üretilmiş karşıtlık](retorik-yapilar.md#üretilmiş-karşıtlık) bölümüne bak.
+`Yalnızca ... değil` yapısı gerçek bir karşıtlık kuruyorsa korunabilir. `X değil, Y` blog metninde yapay zekâda insandakinin on katından sıktır (1.000 sözcükte 2,7'ye karşı 0,2), haber ve teknik belgede fark yoktur. "X değil, Y", "X'ten ziyade Y", "bir yandan ... öte yandan" gibi diğer karşıtlık kalıpları ve reddedilen tarafın uydurulup uydurulmadığı testi için [Retorik yapılar › Üretilmiş karşıtlık](retorik-yapilar.md#üretilmiş-karşıtlık) bölümüne bak.
 
 ### Vecize üretimi
 
@@ -499,7 +511,7 @@ Belirsizliği tamamen kaldırma.
 
 > Araştırma, dört şehirdeki üç sorunu karşılaştırıyor. Sonuçlar gelecek ay yayımlanacak.
 
-Doğru terimin tekrarı, zoraki çeşitlilikten daha doğaldır.
+Doğru terimin tekrarı, zoraki çeşitlilikten daha doğaldır. İnsan ile yapay zekâ Türkçesini en tutarlı ayıran ölçü de budur ([ölçüm](insan-yz-olcumu.md#bulgular)).
 
 Bu bölüm kalıp düzeyindeki kalkıları ele alır. Sözcükler doğru olduğu hâlde cümle İngilizce iskelet taşıyorsa (yinelenen açık özne, `bu sonuç` ritmi, `ve` ile dizilmiş çekimli cümleler, `sahip olmak` ve `bulunmaktadır` kalkıları, `olan` zinciri, çerçeve yığını, fazla `bir`, uzak yüklem) ilişkinin Türkçe kaynaklarla yeniden kurulması için [Türkçe ritim ve çeviri kokusu](turkce-ritim-ve-ceviri-kokusu.md) dosyasına bak.
 
@@ -531,7 +543,19 @@ Emoji ve ünlem tek başına yapaylık göstergesi değildir. Kurumsal veya bilg
 
 ### Noktalama ve biçim koruması
 
-Uzun çizgi, noktalı virgül, parantez ve iki nokta tek başına yapaylık kanıtı değildir. Kaynak işaretlerini, dipnotları, URL'leri, Markdown bağlantılarını, kodu ve tablo yapısını kullanıcı istemedikçe değiştirme.
+Uzun çizgi, parantez ve iki nokta tek başına yapaylık kanıtı değildir. Uzun çizgi İngilizcede yapay zekâ izi sayılır, Türkçe ölçümde hiçbir düzyazı türünde ayırmaz. Kaynak işaretlerini, dipnotları, URL'leri, Markdown bağlantılarını, kodu ve tablo yapısını kullanıcı istemedikçe değiştirme.
+
+Noktalı virgülün anlamı türe bağlıdır: akademik, teknik ve blog metninde yapay zekâ insandan 1,6–7 kat sık kullanır, haber ve hukukta artmaz ([ölçüm](insan-yz-olcumu.md#yaygın-inançlar-ve-ölçüm)). Kaynaktaki noktalı virgül kalabilir. Düzenleme kaynakta olmayan noktalı virgülü iki cümleyi yapıştırmak için eklemez.
+
+**Önce**
+
+> Sistem iki bölgede kullanılıyor; veri doğrulama sürüyor; sonuçlar günlük izleniyor.
+
+**Sonra**
+
+> Sistem iki bölgede kullanılıyor. Veri doğrulama sürüyor, sonuçlar günlük izleniyor.
+
+Üç bağımsız durum bildirimi arasında noktalı virgülün taşıdığı bir ilişki yoktur. İlişki varsa adıyla kurulur (`ise`, `ama`, `-ken`, `-dığı için`) ve kaynağın kurduğundan güçlü olmaz. İçinde virgül bulunan sıralama ve ondalık sayı listesi noktalı virgülünü korur.
 
 ## Yanlış pozitifler
 

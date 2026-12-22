@@ -127,7 +127,7 @@ Bu kalıpları şablon olarak dayatma. Paragrafın mevcut niyetini bul. Hareket 
 
 **Sonra**
 
-> Uygulama sık kullanılan ekranları ortalama iki saniyede açıyor. Kullanıcılar aynı ekrandan rapor alabiliyor; yetkilendirme ise ekip bazında yapılabiliyor.
+> Uygulama sık kullanılan ekranları ortalama iki saniyede açıyor. Kullanıcılar aynı ekrandan rapor alabiliyor, yetkilendirme ise ekip bazında yapılabiliyor.
 
 İkinci sürüm hız bilgisini ayrı tutar, kullanım ve yetkilendirme özelliklerini aynı cümlede toplar. Yeni özellik veya ilişki üretmez.
 
@@ -255,7 +255,7 @@ Akıcılık için küçük görünen kapsam belirleyicilerini çıkarma. `Yalnı
 
 **Doğru**
 
-> İyileşme, yalnızca sistemi en az üç ay kullanan bazı katılımcılarda gözlenmiştir; sonuçlar 18 yaş altındaki katılımcıları kapsamamaktadır.
+> İyileşme, yalnızca sistemi en az üç ay kullanan bazı katılımcılarda gözlenmiştir. Bu sonuç 18 yaş altındaki katılımcıları kapsamamaktadır.
 
 ## Biçim ve kaynak işaretleri
 
@@ -321,7 +321,7 @@ Bu durumda metnin niyetine ve gerçek sesine geri dön.
 
 **Sonra**
 
-> Araştırmada ortalama sınav puanı, uygulamayı düzenli kullanan katılımcılarda 74, diğer katılımcılarda 68'dir; ancak çalışma nedensellik göstermemektedir.
+> Araştırmada ortalama sınav puanı, uygulamayı düzenli kullanan katılımcılarda 74, diğer katılımcılarda 68'dir, ancak çalışma nedensellik göstermemektedir.
 
 ### Kurumsal
 
@@ -341,6 +341,6 @@ Bu durumda metnin niyetine ve gerçek sesine geri dön.
 
 **Sonra**
 
-> Şehir kalabalığı beni yoruyor; sabah vapurunda geçirdiğim yirmi dakika ise beni sakinleştiriyor.
+> Şehir kalabalığı beni yoruyor, sabah vapurunda geçirdiğim yirmi dakika ise beni sakinleştiriyor.
 
 Birinci kişi ve kişisel deneyim kaynakta bulunduğu için korunur.

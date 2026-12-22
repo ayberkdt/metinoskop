@@ -250,7 +250,7 @@ Dört tamamlanmış işlem dört farklı kip almış; hiçbir bakış açısı d
 
 **Sonra**
 
-> Örnekler üç kaynaktan toplanıp temizlendi; model bu veriyle eğitildi ve eğitim 18 dakika sürdü.
+> Örnekler üç kaynaktan toplanıp temizlendi. Model bu veriyle eğitildi ve eğitim 18 dakika sürdü.
 
 **Gerekçeli değişim**
 
@@ -325,7 +325,7 @@ Kaynak yalnızca zayıf ilişkiyi kuruyorsa tartışma ve sonuç bölümleri de 
 
 **Doğru**
 
-> Yönetim, kuzey depoya barkod sistemi kurulmasını öneriyor; kurulumun üç ay sürmesi bekleniyor.
+> Yönetim, kuzey depoya barkod sistemi kurulmasını öneriyor. Kurulumun üç ay sürmesi bekleniyor.
 
 Yanlış sürüm öneriyi karara, beklentiyi taahhüde çevirir. [Rapor yazımı](rapor-yazimi.md#bulgu-yorum-ve-öneriyi-ayır) temel ayrımı verir; burada eklenen şey, statüler arasındaki her geçişin (öneri → karar → uygulama) ayrı bir olgu olduğu ve düzenlemenin bu zinciri ilerletemeyeceğidir.
 

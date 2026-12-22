@@ -68,7 +68,7 @@ Sözlük kaydı tek başına ölçüt değildir: Türkçe Sözlük'te ad + eylem
 
 **Sonra**
 
-> Yeni protokol hata bildirimlerine daha hızlı cevap veriyor; bakım ekibinin ne kadar iyileştiği kaynakta ölçülmemişse ikinci iddia daralır ya da çıkar.
+> Yeni protokol hata bildirimlerine daha hızlı cevap veriyor. Bakım ekibinin ne kadar iyileştiği kaynakta ölçülmemişse ikinci iddia daralır ya da çıkar.
 
 Kaynak bakım ekibindeki iyileşmeyi ölçmüşse ("bakım süresi %20 kısaldı") ölçümü yaz; ölçmemişse "güçlü iyileşme" hem eşdizim hem kanıt sorunudur.
 
@@ -201,7 +201,7 @@ Dil modelleri `sağlamak`, `sunmak`, `göstermek`, `yapmak`, `almak`, `vermek`, 
 
 **Sonra**
 
-> Tablo 2 üç modelin hatasını listeler; Şekil 4 hata dağılımını çizer. Sonuçlara göre ikinci modelin hatası daha düşüktür. Veri kaynakları Ek B'de verilmiştir.
+> Tablo 2 üç modelin hatasını listeler, Şekil 4 hata dağılımını çizer. Sonuçlara göre ikinci modelin hatası daha düşüktür. Veri kaynakları Ek B'de verilmiştir.
 
 Dört `göstermektedir` dört farklı ilişkiydi: listeleme, çizim, sonuçtan çıkarım, konum. "Daha iyi" yalnızca kaynak hata karşılaştırmasını veriyorsa "hatası daha düşük" olur; kaynak hangi ölçütte iyi olduğunu söylemiyorsa "daha iyi" kalır. Kesin ilişkiyi yalnızca kaynak destekliyorsa kullan.
 
@@ -253,7 +253,7 @@ Beş cümle beş ad: okur beş nesne mi, bir nesne mi bilemez.
 
 **Sonra**
 
-> Önerilen yöntem üç sensörü birleştirir; kalibrasyon gerektirmez, 20 ms gecikmeyle çalışır, düşük güç tüketir ve gömülü platformlara uygundur.
+> Önerilen yöntem üç sensörü birleştirir, kalibrasyon gerektirmez, 20 ms gecikmeyle çalışır, düşük güç tüketir ve gömülü platformlara uygundur.
 
 Tek gönderge, tek ad, dört özellik. Kaynak "sistem" ile yöntemin gömüldüğü daha büyük bir bütünü kastediyorsa o ayrım korunur; kastetmiyorsa çeşitlilik kokudur.
 
@@ -307,7 +307,7 @@ Sözcük sözcük doğru. Ama Türkçe aynı ilişkiyi çoğu bağlamda doğruda
 
 **Tek sözcük yasaklanmaz.** `Çerçeve` yanlış değildir, `kampanya` yanlış değildir, `sağlamak` yanlış değildir. Karar birimi sözcük değil: sözcük + tümleç + bağlam + tür + alan. Sert bastırma uygulanacaksa `karar gerçekleştirmek` gibi birleşime bağlanır; bir regex'in gördüğü her `sağla` hata sayılamaz.
 
-**İngilizce kök → tek Türkçe karşılık tablosu kurma.** Bu turun en önemli yasağı budur. Doğru yapı şudur: İngilizce çekirdek → anlam ayrımları → olası Türkçe ilişkiler → korunması gereken terimler. Metinoskop sözlük değil editördür.
+**İngilizce kök → tek Türkçe karşılık tablosu kurma.** Bu turun en önemli yasağı budur. Doğru yapı şudur: İngilizce çekirdek → anlam ayrımları → olası Türkçe ilişkiler → korunması gereken terimler. Metinoskop'un sözlüğü (`scripts/sozluk.py`, [Sözlük](sozluk.md)) anlam, köken ve ek için kanıt verir; karşılığı seçmez. Seçim yine tümleç, bağlam ve alanla yapılır.
 
 ## İngilizce kaynaklı sözcüksel çekirdekler
 

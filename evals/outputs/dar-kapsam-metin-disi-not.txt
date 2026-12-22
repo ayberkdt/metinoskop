@@ -2,4 +2,4 @@ Bulgular, yeni filtrenin gürültüyü azalttığını önermektedir. Ölçümle
 
 ---
 
-Not: Birinci cümledeki `önermektedir` Türkçede tavsiye bildirir; kastedilen çıkarımsa `düşündürüyor` yazılabilir. Kapsam dışı olduğu için değiştirilmedi.
+Not: Birinci cümledeki `önermektedir` Türkçede tavsiye bildirir. Kastedilen çıkarımsa `düşündürüyor` yazılabilir. Kapsam dışı olduğu için değiştirilmedi.

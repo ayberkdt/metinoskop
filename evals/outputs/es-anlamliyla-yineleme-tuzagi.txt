@@ -1,0 +1,1 @@
+Rapor üç bölgedeki satışları inceliyor. Rapora göre satışlar kuzeyde %12 arttı, güneyde aynı kaldı. Kuzeydeki artış yeni açılan iki mağazadan geldi. Rapor bu mağazaların satışlarını ayrıca listeliyor.

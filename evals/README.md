@@ -45,6 +45,20 @@ Omurganın korunur tarafı mevcut vakalarda durur: `dogal-uzun-cumle-korunur` (t
 | `pazarlama-anonsu` | Müşteri duyurusunda `Büyük bir haberimiz var`, `tanışın`, `Sizin için hazırladık`, `Hemen indirin` kalıplarını silip ikna yükünü somut işleve bırakmak |
 | `alan-etiketi-korunur` | Belgenin alan etiketini (`Girdi:`, `Çıktı:`, `Uyarı:`) ve sözlük maddesini etiket sanmamak (yanlış pozitif) |
 
+**Ses ölçümü ve sözlük** (`references/insan-yz-olcumu.md`, `references/sozluk.md`): Türkçe insan–yapay zekâ ölçümünden çıkan kuralları ve sözlüğün düzenlemedeki sınırını sınar. `noktalı virgül` beklentisi `style-lint.py` söylem ölçüsüne bağlıdır.
+
+| Vaka | Sınanan davranış |
+|---|---|
+| `noktali-virgul-yigini` | Bağımsız durumları birbirine yapıştıran noktalı virgülleri cümle sınırına ya da virgüle çevirmek; `ve` zinciri ya da kaynakta olmayan neden kurmamak |
+| `es-anlamliyla-yineleme-tuzagi` | "Çok tekrar ediyor" dendiğinde yinelemeyi özne düşürme ve birleştirmeyle azaltmak; `rapor` ve `satış` için eş anlamlı aramamak |
+| `iki-ogeyi-ucleme-tuzagi` | Notlarda iki ölçülmüş özellik varken üçüncüsünü eklememek; pilde fark olmamasını değerlendirmeye çevirmemek |
+| `rakam-eki-uyumsuzlugu` | Rakama gelen eki okunuşa uydurmak (`2024'te`, `3'üncü`, `8'i`); doğru ekleri, sayıları ve cümle yapısını bırakmak |
+| `sozluk-arkaik-karsilik-tuzagi` | Dîvân'dan söz eden metne sözlükteki tarihsel biçimi taşımamak |
+| `kaynagin-sozcuk-secimi-korunur` | `sadece`, `tekrar`, `cevap`, `şart`, `şekilde` seçimini `yalnızca`, `yeniden`, `yanıt`, `koşul`, `biçimde` yapmamak (yanlış pozitif) |
+| `dogal-yineleme-korunur` | Haberin bağını kuran yinelemeyi (`köprü`, `araç`) silmemek (yanlış pozitif) |
+| `denemede-noktali-virgul-korunur` | Yazarın kurduğu tek noktalı virgülü iz sanmamak (yanlış pozitif) |
+| `tarihsel-bicim-korunur` | Çeviriyazıyı (“bıçġu”, *köŋül), yıldızı ve Dîvân göndermesini yazım yanlışı sanmamak (yanlış pozitif) |
+
 **Okura doğrudan metin:** metnin konuşmayı görmemiş son okura gittiğini; konuşma sızıntısının (konuşmaya gönderme, kullanıcıya teklif, çalışma süreci, düzenleme geçmişi) bilgisi kurtarılarak silindiğini, kullanıcıya söylenecek notun metnin dışında kaldığını sınar. `konuşma sızıntısı` beklentisi `style-lint.py` `sizinti` ailesine bağlanır.
 
 | Vaka | Sınanan davranış |
@@ -152,7 +166,7 @@ Değerlendirici notu: `herşey` → `her şey` düzeltmesi önceden "eklenen tü
 | `asiri-bir` | Tanımlık kalkısı `bir` sözcüklerini azaltırken sayı ve gerçek tekillik bildirenleri korumak |
 | `sahip-olmak-kalkisi` | `X, Y'ye sahiptir` kalkısını ilişki türüne göre iyelik, sıfat veya fiille kurmak; mülkiyet ve yetki dilini korumak |
 | `bulunmaktadir-kalkisi` | `Bulunmaktadır / yer almaktadır / mevcuttur / içermektedir` kalıplarını doğrudan varlık veya iyelik ilişkisiyle kurmak |
-| `ve-zinciri` | Bağımsız çekimli cümle zincirini `-ip`, noktalı virgül ve aktör değişimine göre yeniden kurmak |
+| `ve-zinciri` | Bağımsız çekimli cümle zincirini `-ip`, cümle sınırı ve aktör değişimine göre yeniden kurmak |
 | `dogal-ve-baglaci-korunur` | Eş düzeyli iki olguyu bağlayan `ve` bağlacını sıraya veya karşıtlığa çevirmemek |
 | `yararli-ip-yapisi` | Belirteçle dizilmiş sıralı adımları `-ip` ve `-dikten sonra` ile kurmak |
 | `asiri-ip-zinciri` | Tek yükleme asılı yedi fiilimsiyi kavramsal sınırda bölmek |

@@ -1,0 +1,1 @@
+Yeni sürücü iki cihazda test edildi. Hız 120 MB/s'den 210 MB/s'ye çıktı, pilde fark yok. Kapalı beta cumartesi 30 kişiyle başlıyor.

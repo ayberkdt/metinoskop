@@ -9,7 +9,9 @@
 
 Metinoskop, yapay zekâ ajanının Türkçe metni yazarken ve düzenlerken uyduğu kuralları taşıyan bir skill'dir. Ajan her önermeyi bir kez, doğru yerde ve kaynağın verdiği kesinlikte yazar; olguları, sayıları, kanıt düzeyini ve yazarın tavrını korur. Zaten net ve doğal olan metni olduğu gibi bırakır.
 
-Kurallar üç kaynağa dayanır. Netlik kuralları, havacılık belgeleri için geliştirilmiş ASD-STE100 (Simplified Technical English) standardının yazım ilkelerinden uyarlandı; standardın İngilizceye özgü sözlüğü ve fiil kısıtları alınmadı. AI metnini insan metniyle karşılaştıran on dört araştırmanın bulguları ve Türkçe karşılıkları [`references/insan-ve-yapay-metin.md`](references/insan-ve-yapay-metin.md) dosyasındadır. Türkçe dil bilgisi, yazım ve kullanım kuralları TDK Yazım Kılavuzu'na ve doğrulanmış Türkçe dil bilimi literatürüne dayanır (bkz. [Türkçe dil yapısı](#türkçe-dil-yapısı)). Öncelikli alan bilimsel ve teknik metindir.
+Kurallar dört kaynağa dayanır. Netlik kuralları, havacılık belgeleri için geliştirilmiş ASD-STE100 (Simplified Technical English) standardının yazım ilkelerinden uyarlandı; standardın İngilizceye özgü sözlüğü ve fiil kısıtları alınmadı. AI metnini insan metniyle karşılaştıran araştırmaların bulguları ve Türkçe karşılıkları [`references/insan-ve-yapay-metin.md`](references/insan-ve-yapay-metin.md) dosyasındadır. Türkçenin kendisi de ölçüldü: beş türde insan metni ile yedi modelin metni karşılaştırıldı ([İnsan mı, yapay mı?](#insan-mı-yapay-mı)). Türkçe dil bilgisi, yazım ve kullanım kuralları TDK Yazım Kılavuzu'na ve doğrulanmış Türkçe dil bilimi literatürüne dayanır (bkz. [Türkçe dil yapısı](#türkçe-dil-yapısı)). Öncelikli alan bilimsel ve teknik metindir.
+
+Metinoskop bir sözlük de taşır: anlam, köken, *Dîvânu Lugâti't-Türk* ve Osmanlıca biçimleri, 32 Türk dilindeki karşılık ve ek davranışı tek komutla gelir ([Sözlük](#sözlük)).
 
 ## Örnekler
 
@@ -22,7 +24,7 @@ Her örnek bir vakadan alındı: sol sütun vakanın kaynağı, sağ sütun kay�
 | Kaynak | Kayıtlı çıktı |
 |---|---|
 | **Kalibrasyon, ölçüm sisteminin kalibre edilmesi işlemidir.** | *silindi* |
-| Bu çalışmada kuvvet sensörü 12 referans ağırlıkla kalibre edildi **ve** doğrusallık hatası %0,8'den %0,2'ye indi. | Bu çalışmada kuvvet sensörü 12 referans ağırlıkla kalibre edildi**;** doğrusallık hatası %0,8'den %0,2'ye indi. |
+| Bu çalışmada kuvvet sensörü 12 referans ağırlıkla kalibre edildi ve doğrusallık hatası %0,8'den %0,2'ye indi. | Bu çalışmada kuvvet sensörü 12 referans ağırlıkla kalibre edildi ve doğrusallık hatası %0,8'den %0,2'ye indi. |
 | **Başka bir deyişle, kalibrasyondan sonra sensörün doğrusallık hatası azaldı.** | *silindi* |
 | **Bu sonuç, kalibrasyonun ölçüm doğruluğu açısından kritik önemini açıkça ortaya koymaktadır.** | *silindi* |
 | **Sonuç olarak, kalibrasyon sensörün doğrusallık hatasını düşürmektedir.** | *silindi* |
@@ -36,7 +38,7 @@ Birinci cümle terimi kendisiyle tanımlıyor. Son üç cümle aynı ölçümü 
 | Kaynak | Kayıtlı çıktı |
 |---|---|
 | **Bu çalışmada** 12 Ağustos'ta toplanan 1.200 kayıt incele**nir**. | 12 Ağustos'ta toplanan 1.200 kayıt incele**ndi**. |
-| Çalışma üç veri kümesi**ni kullanır**. Her kümeye aynı filtre uygula**nır** ve sonuçlar karşılaştırıl**ır**. | Üç veri kümesi **kullanıldı**; her kümeye aynı filtre uygula**ndı** ve sonuçlar karşılaştırıl**dı**. |
+| Çalışma üç veri kümesi**ni kullanır**. Her kümeye aynı filtre uygula**nır** ve sonuçlar karşılaştırıl**ır**. | Üç veri kümesi **kullanıldı**, her kümeye aynı filtre uygula**ndı** ve sonuçlar karşılaştırıl**dı**. |
 | Ortalama hata %4 olarak hesapla**nır**. | Ortalama hata %4 olarak hesapla**ndı**. |
 | Yalnızca düşük yoğunluklu bölgelerde hata %6'ya **çıkar**. | Yalnızca düşük yoğunluklu bölgelerde hata %6'ya **çıktı**. |
 
@@ -49,7 +51,7 @@ Tarih ve ölçümler tamamlanmış bir işi bildiriyor, geniş zamanlı yükleml
 | Kaynak | Kayıtlı çıktı |
 |---|---|
 | Önerilen yöntem yüksek bir hesaplama maliyeti**ne sahiptir**. | Önerilen yöntem**in** hesaplama maliyeti **yüksektir**. |
-| Model üç katman**a sahiptir** ve her katman 64 birim**e sahiptir**. | Model üç katman**lıdır**; her katman**da** 64 birim **bulunur**. |
+| Model üç katman**a sahiptir** ve her katman 64 birim**e sahiptir**. | Model üç katman**lıdır** ve her katman**da** 64 birim **bulunur**. |
 | Cihaz IP67 koruma sınıfı**na sahiptir**. | Cihaz**ın** koruma sınıfı **IP67'dir**. |
 | Sistem ayrıca bir hata günlüğü**ne sahiptir**. | Sistem ayrıca hata günlüğü **tutar**. |
 
@@ -73,7 +75,7 @@ Dört cümle de İngilizce `have` iskeletini taşıyordu; ilişki iyelik, sıfat
 
 **Kayıtlı çıktı**
 
-> Önbellek sık okunan veriyi saklar; aynı veri ikinci kez istendiğinde onu yeniden hesaplatmaz. Tampon ise veriyi iki bileşen arasında aktarırken geçici olarak tutar.
+> Önbellek sık okunan veriyi saklar, aynı veri ikinci kez istendiğinde onu yeniden hesaplatmaz. Tampon ise veriyi iki bileşen arasında aktarırken geçici olarak tutar.
 >
 > Sistemimizde önbellek Redis üzerinde çalışır ve kayıtları 10 dakika tutar. Tampon, günlük yazıcısının önünde 4 MB'lık bir kuyruk olarak durur.
 
@@ -99,7 +101,7 @@ Konuşmaya gönderme, çalışma sırası ve kullanıcıya teklif silindi. Taş�
 
 ### Dokunulmayan cümleler
 
-223 vakanın 93'ünde doğru davranış hiçbir şeyi değiştirmemektir. Bu korunur vakalarının kayıtlı çıktısı kaynağın kendisidir ve doğrulayıcı bu eşitliği denetler. Aşağıdaki cümlelerin her biri bir korunur vakasının kaynağından alındı.
+232 vakanın 97'sinde doğru davranış hiçbir şeyi değiştirmemektir. Bu korunur vakalarının kayıtlı çıktısı kaynağın kendisidir ve doğrulayıcı bu eşitliği denetler. Aşağıdaki cümlelerin her biri bir korunur vakasının kaynağından alındı.
 
 | Cümle | Vaka | Neden kalır |
 |---|---|---|
@@ -120,6 +122,54 @@ Konuşmaya gönderme, çalışma sırası ve kullanıcıya teklif silindi. Taş�
 | `Önceki sürümde istek zaman aşımı 30 saniyeydi; bu sürümde 60 saniyeye çıkarıldı.` | `sizinti-sanilan-icerik-korunur` | Sürüm notunun okuru önceki sürümü kullanmıştır; konuşma sızıntısı değil. |
 | `Girdi: UTF-8 kodlamalı CSV dosyası.` | `alan-etiketi-korunur` | Belgenin alan etiketi; cümlenin türünü adlandırmıyor. |
 | `Rapor, geçen ay konuştuğumuz gibi bayi bazında değil bölge bazında hazırlandı; ...` | `iyi-yazilmis-metin-korunur` | Okur yazışmanın tarafıdır; ortak geçmiş içeriktir. |
+| `Yeni kapı sistemi sadece giriş katında çalışıyor.` | `kaynagin-sozcuk-secimi-korunur` | `Sadece` doğru Türkçedir; `yalnızca`ya çevirmek modelin tercihidir. |
+| `O yıllarda köprüden günde on araç geçiyordu, bugün on bin araç geçiyor.` | `dogal-yineleme-korunur` | Yineleme insan yazısının özelliğidir; eş anlamlıyla silinmez. |
+
+## İnsan mı, yapay mı?
+
+Akademik özet, haber, blog, teknik belge ve hukuk metninde 553 insan metni ile yedi model ailesinin 1.750 metni aynı uzunluğa kesilip karşılaştırıldı. Bulgular ayrılmış bölmede ve bağımsız bir otel yorumu derleminde sınandı ([`references/insan-yz-olcumu.md`](references/insan-yz-olcumu.md)).
+
+| İnsan gibi tınlayan | Yapay zekâ gibi tınlayan |
+|---|---|
+| Ana sözcüğünü yineler: içerik sözcüklerinin %23–31'i yakında geçmiştir. | Yineleneni değiştirir: %12–24. |
+| Cümle boyu geniş aralıkta oynar (akademikte sapma 9,4 sözcük). | Cümleler eşit boyda toplanır (5,8). |
+| Sayı, kişi ve kurum adı verir. | Genel konuşur ya da ad uydurur: yapay haberlerin %21'inde `Selim` geçer. |
+| Ögeyi olduğu kadar sayar. | Üçe tamamlar: `X, Y ve Z` 1,4–4 kat sık. |
+| `sadece`, `tekrar`, `şekilde` | `yalnızca`, `yeniden`, `biçimde` |
+| Akademik özette `sonuç olarak` %3 | %74 |
+
+Üç yaygın inanç Türkçede tutmadı: uzun çizgi, düzeltme işareti ve virgül yapay zekâ izi değildir. Noktalı virgül akademik, teknik ve blog metninde izdir, haber ve hukukta değildir.
+
+Ölçüm Metinoskop'un kendi kusurunu da gösterdi: kayıtlı çıktılar noktalı virgülü kaynağın üç katına çıkarıyordu. 59 çıktı düzeltildi, doğrulayıcı bunu artık reddediyor.
+
+```bash
+python scripts/ses-profili.py cikti.md --tur akademik --kaynak kaynak.md
+```
+
+Araç, aralığın dışına çıkan özelliği ve karşılığını yazar. Metni kimin yazdığını söylemez: her özellikte insan metinlerinin yaklaşık yirmide biri de aralığın dışındadır.
+
+## Sözlük
+
+```bash
+python scripts/sozluk.py bak gönlümüz        # anlam, köken, tarihsel biçimler, Dîvân, Türk dilleri, çekim
+python scripts/sozluk.py dlt --alan bitki    # Dîvânu Lugâti't-Türk dizini
+python scripts/sozluk.py ara "bıçak"         # anlamdan sözcüğe
+python scripts/sozluk.py denetle metin.md    # 2024'de → 2024'te, kontrolu → kontrolü
+python scripts/sozluk.py web                 # tarayıcıda çalışan tek dosya
+```
+
+| Katman | Kayıt |
+|---|---|
+| Çağdaş Türkçe madde (anlamlar İngilizce, Vikisözlük) | 22.996 |
+| Tarihsel biçim: Ana Türkçeden Osmanlıcaya | 12.896 |
+| Osmanlı Türkçesi maddesi | 2.501 |
+| *Dîvânu Lugâti't-Türk* seçkisi, sayfa göndermesiyle | 310 |
+| 32 Türk dilinde 254 temel kavram | 8.360 |
+| Kök ve ses davranışı | 29.180 |
+
+Veri çevrimdışıdır. Türkçe tanım için `sozluk.py kur kenet` 110 bin kayıtlık açık kaynağı bilgisayarınıza indirir. Elinizdeki sözlüğü `sozluk.py ekle` ile kendi kullanımınıza katabilirsiniz. Dîvân bölümü tam metin değildir: Atalay çevirisi 2035'e kadar korunduğu için yalnız hakemli makalelerin verdiği olgular alındı. Ayrıntı: [`references/sozluk.md`](references/sozluk.md).
+
+Sözlük kanıt verir, metindeki sözcüğü değiştirme gerekçesi olmaz.
 
 ## Düzenleme kuralları
 
@@ -162,7 +212,7 @@ Ana kurallar `SKILL.md` dosyasındadır. Ajan `references/` altındaki katalogla
 | Etiketle açılan cümle, anons, eylem çağrısı | `Kavramsal ayrım:`, `Kısa cevap:` gibi etiketleri ve `Merak etmeyin`, `Hemen deneyin` gibi anonsları her türde siler; `Girdi:`, `Uyarı:` gibi alan etiketlerini korur. | `retorik-yapilar.md` |
 | Fazla başlık, tek paragraflık bölüm, kısa paragraf yığını | Hak edilmemiş başlığı birleştirir; dergi kuralı, mevzuat, güvenlik adımı ve tekrarlanabilirlik için gereken ayrımı korur. | `yapisal-butunluk.md` |
 | Kopuk paragraf, belirsiz gönderge | Devri ve göndergeyi onarır. | `akicilik.md` |
-| Tekdüze bağlaç, yakın tekrar | İlişkiyi ek ve ilgeçle kurar (`-e rağmen`, `-dığından`, `-ken`); kaynağın kurmadığı ilişkiyi bağlaçla eklemez. | `turkce-baglayicilar.md` |
+| Tekdüze bağlaç, yakın tekrar | İlişkiyi ek ve ilgeçle kurar (`-e rağmen`, `-dığından`, `-ken`); kaynağın kurmadığı ilişkiyi bağlaçla eklemez, yinelemeyi eş anlamlıyla silmez. | `turkce-baglayicilar.md` |
 | Klişe, reklam dili, yapay ritim | Kalıbı siler ya da kaynağın somut bilgisiyle değiştirir. | `turkce-oruntuler.md` |
 | Çeviri gibi okunan cümle | Yinelenen özneyi, `bu durum` paketini, `sahip olmak` ve `bulunmaktadır` kalıbını Türkçenin araçlarıyla yeniden kurar; alan terimini ve hukuki kalıbı korur. | `turkce-ritim-ve-ceviri-kokusu.md` |
 | Kanıt statüsü, çekince, edilgen çatı | Her iddiayı kaynaktaki kişiye, statüye ve kesinliğe bağlı tutar. | `kanit-ve-kesinlik.md` |
@@ -170,9 +220,10 @@ Ana kurallar `SKILL.md` dosyasındadır. Ajan `references/` altındaki katalogla
 | Tuhaf eşdizim, sözcüksel kalkı | `karar gerçekleştirmek`, `X hakkında odaklanmak` gibi birleşimleri düzeltir; `referans çerçevesi`, `hipotezi desteklemek` gibi yerleşik terimleri korur. | `sozcuk-birlesimleri.md` |
 | Paragraflar bir düşünceyi geliştirmiyor | Desteksiz `bu nedenle`yi, kayan kapsam işaretini ve iddiasından uzak düşen sınırlılığı düzeltir; zaman sırasını nedenselliğe çevirmez. | `metinsel-tutarlilik.md` |
 | Yazım yanlışı, alıntı sözcüğün eki, anlam tekrarı, tamlama, ortak öge | TDK Yazım Kılavuzu'na açıkça aykırı yazımı (`Türkçede`, `Kurumuna`, `her şey`, `kaydetmek`, `hattı`, `kontrolü`) her düzeyde düzeltir; `geri iade`, `PIN numarası` gibi tekrarı atar, `IP adresi`ni bırakır; birleştirdiği cümlede ortak ögeyi iki yüklemin hâline uydurur. Alıntıyı, kodu, resmî adı (`Türk Standardları Enstitüsü`) ve kaynağın tutarlı yazım tercihini değiştirmez. | `yazim-ve-dil-bilgisi.md` |
-| Kuralın dil bilgisi ve derlem dayanağı | Sözcük dizimi, özne düşürme, kanıtsallık, bağlayıcılar, tamlama, akademik Türkçe ve yapay zekâ Türkçesi üzerine 1268 doğrulanmış kaydı tarar (ses ve biçim bilgisi, sözdizimi, edimbilim, hesaplamalı kaynaklar dahil); hangi kuralın hangi çalışmaya dayandığını, hangi örüntünün hangi kanıtla kurulduğunu ve hangi kuralın çıkarım olduğunu yazar. | `turkce-dil-literaturu.md` |
+| Kuralın dil bilgisi ve derlem dayanağı | Sözcük dizimi, özne düşürme, kanıtsallık, bağlayıcılar, tamlama, akademik Türkçe ve yapay zekâ Türkçesi üzerine 1275 doğrulanmış kaydı tarar (ses ve biçim bilgisi, sözdizimi, edimbilim, hesaplamalı kaynaklar dahil); hangi kuralın hangi çalışmaya dayandığını, hangi örüntünün hangi kanıtla kurulduğunu ve hangi kuralın çıkarım olduğunu yazar. | `turkce-dil-literaturu.md` |
 | Rapor, inceleme notu, yönetici özeti | Bulgu, yorum, öneri ve karar sınırını korur; yönetici özeti gövdede olmayan çıkarım üretmez. | `rapor-yazimi.md` |
-| AI metnine özgü izler | Cümle sonu `-arak/-erek` kuyruğunu, biçem fiilini ve yumuşatılmış olumsuz bulguyu giderir; uzunluğu rastgeleleştirmez. | `insan-ve-yapay-metin.md` |
+| AI metnine özgü izler | Cümle sonu `-arak/-erek` kuyruğunu, biçem fiilini, üçlemeyi ve yumuşatılmış olumsuz bulguyu giderir; noktalı virgül eklemez, uzunluğu rastgeleleştirmez. | `insan-ve-yapay-metin.md`, `insan-yz-olcumu.md` |
+| Sözcüğün anlamı, kökeni, tarihsel biçimi, eki | Sözlüğe bakar, kaynağıyla söyler; tarihsel karşılığı metne taşımaz. | `sozluk.md` |
 | Konuşma sızıntısı | Sızıntıyı siler, taşıdığı varsayımı ve yöntemi okura yazar. | `okura-dogrudan-metin.md` |
 | İstenen kavramsal giriş | Kaynaktaki bağlamdan probleme, sorudan kavrama doğru bir akış kurar. | `kavramsal-girisler.md` |
 | Hukuki, tanıtım, deneme, sosyal medya, kişisel ve edebî metin | Ek kurallar yalnızca metin o türdense okunur; istisnaları bilimsel metne taşımaz. | `kenar-turler.md` |
@@ -206,9 +257,9 @@ Depo, Türkçe metin düzenleyen ajan ve araçlar için kaynaklı bir dil yapıs
 | Ne | Nerede | İçerik |
 |---|---|---|
 | Yazım ve dil bilgisi kuralları | [`references/yazim-ve-dil-bilgisi.md`](references/yazim-ve-dil-bilgisi.md) | TDK Yazım Kılavuzu'na dayanan bitişik–ayrı yazım, `ki`/`de`/`mi`, kesme işareti, sayılar, büyük harf, düzeltme işareti; alıntı sözcüklerin ses ve ek davranışı; kökenden gelen anlam tekrarı; tamlama, sayı uyumu, ortak öge uyumu, eksilti; fiil–hâl çerçevesi listesi. Her kuralın doğrulama düzeyi yazılıdır. |
-| Literatür veritabanı | [`references/turkce-dil-literaturu.csv`](references/turkce-dil-literaturu.csv) | 1268 kayıt: dil bilgisi kitapları, sözcük dizimi ve bilgi yapısı, özne düşürme, kanıtsallık, belirtme hâli ve `bir`, adlaştırma, `-DIr`, edilgen, sayı uyumu, ses bilgisi, söylem belirleyicileri, akademik Türkçe, derlem ve ağaç bankaları, çeviri, dil modelleri. Her kayıtta künye, tek cümlelik bulgu, ilgili kural dosyası, doğrulama düzeyi ve bağlantı vardır; `python scripts/literatur.py --konu <konu>` sorgular, `--bib` BibTeX olarak dışa aktarır. |
+| Literatür veritabanı | [`references/turkce-dil-literaturu.csv`](references/turkce-dil-literaturu.csv) | 1275 kayıt: dil bilgisi kitapları, sözcük dizimi ve bilgi yapısı, özne düşürme, kanıtsallık, belirtme hâli ve `bir`, adlaştırma, `-DIr`, edilgen, sayı uyumu, ses bilgisi, söylem belirleyicileri, akademik Türkçe, derlem ve ağaç bankaları, çeviri, dil modelleri. Her kayıtta künye, tek cümlelik bulgu, ilgili kural dosyası, doğrulama düzeyi ve bağlantı vardır; `python scripts/literatur.py --konu <konu>` sorgular, `--bib` BibTeX olarak dışa aktarır. |
 | Literatür sentezi | [`references/turkce-dil-literaturu.md`](references/turkce-dil-literaturu.md) | Bulguların konu konu özeti, her örüntü için kanıt–karar–uygulama tablosu (`Örüntü kararları`), aday kurallar, bulunamayan çalışma türleri ve geri çekilmiş kaynaklar. |
-| Örüntü kanıt eşlemesi | [`references/oruntu-kanitlari.csv`](references/oruntu-kanitlari.csv) | `style-lint.py`'deki 38 ailenin her biri için dayanak türü (literatür, ölçülmüş AI araştırması, TDK, deponun UD ağaç bankası ölçümü, depo kuralı, çıkarım), destekleyen ve karşı kanıt; doğrulayıcı eşlemeyi kodla birlikte denetler. |
+| Örüntü kanıt eşlemesi | [`references/oruntu-kanitlari.csv`](references/oruntu-kanitlari.csv) | `style-lint.py`'deki 38 ailenin her biri için dayanak türü (literatür, ölçülmüş AI araştırması, TDK, deponun derlem ölçümü, depo kuralı, çıkarım), destekleyen ve karşı kanıt; doğrulayıcı eşlemeyi kodla birlikte denetler. |
 | Biçim bilgisi doğru örüntüler | `scripts/style-lint.py` | Türkçe eklerin ünlü uyumu biçimlerini kapsayan zaman, edilgen, sayı uyumu, `tarafından` ve yazım aileleri; öz sınamadaki ek türeticisi (`turet`) A/I/D arketiplerinden 184 biçim üretip örüntüleri sınar. |
 
 Kural ile kanıt ayrıdır: bir bulgu kurala ancak referans dosyasında kaynağıyla, dönüşüm ve korunur vakasıyla birlikte girer. Kaynağı yalnızca künye düzeyinde doğrulanmış ya da derlemle ölçülmemiş örüntüler (`olarak`, çeviride `bir` fazlası, `adreslemek` türü kalkılar) sert denetime girmez.
@@ -325,8 +376,8 @@ Hukuki, tanıtım, deneme, sosyal medya, kişisel ve edebî metin desteklenir; b
 ```text
 metinoskop/
 ├── SKILL.md                    Her çağrıda yüklenen kurallar
-├── references/                 İlgili sorun görülünce okunan 18 katalog ve Türkçe dil literatürü veritabanı (CSV)
-├── evals/                      223 davranış vakası: 93 korunur, 130 dönüşüm
+├── references/                 İlgili sorun görülünce okunan 20 katalog, Türkçe dil literatürü ve insan–yapay zekâ ölçümü (CSV)
+├── evals/                      232 davranış vakası: 97 korunur, 135 dönüşüm
 │   ├── outputs/                Her vakanın kayıtlı çıktısı
 │   ├── critical-cases.txt      Canlı regresyondaki 36 kritik vaka
 │   └── README.md               Vaka grupları, hakem ölçütleri, ölçüm sonuçları
@@ -340,7 +391,11 @@ metinoskop/
 │   ├── ab-score.py
 │   ├── ab-case-score.py
 │   ├── literatur.py
+│   ├── ses-profili.py          Metnin insan ve yapay zekâ aralığına göre profili
+│   ├── sozluk.py               Sözlük komutları
+│   ├── sozluk-derle.py         Sözlük verisini ham kaynaklardan üretir
 │   └── ab-gorevler/            Kör A/B görev setleri
+├── sozluk/                     Sözlük verisi, kaynak kütüğü, lisanslar, web şablonu
 ├── agents/openai.yaml          İstemci arayüz bilgisi
 ├── assets/banner.svg
 ├── .github/workflows/          validate.yml, behavioral.yml
@@ -360,12 +415,14 @@ python scripts/validate-package.py
 python scripts/eval-runner.py --self-test
 python scripts/style-lint.py --self-test
 python scripts/eval-suite.py --require-all
+python scripts/ses-profili.py --self-test
+python scripts/sozluk.py --self-test
 npx --yes skills@1.5.20 add . --list
 ```
 
 | Betik | Ne denetler |
 |---|---|
-| `scripts/validate-package.py` | Paket yapısını, `SKILL.md` bütçesini (300 satır, 34 KB) ve başlıklarını, vaka biçimini, korunur vakalarında kayıtlı çıktının kaynağa eşitliğini ve lisansı. |
+| `scripts/validate-package.py` | Paket yapısını, `SKILL.md` bütçesini (300 satır, 34 KB) ve başlıklarını, vaka biçimini, korunur vakalarında kayıtlı çıktının kaynağa eşitliğini, dönüşüm çıktılarının noktalı virgül eklemediğini, çıktılardaki ek uyumunu, sözlük kaynak kütüğünü ve lisansı. |
 | `scripts/treebank-profile.py DOSYA.conllu ...` | `style-lint.py` ailelerini indirilen UD Türkçe ağaç bankalarında 1.000 cümlede ya da 10.000 sözcükte sayar (`--by-genre`, `--max-words`, `--examples AİLE`); özgün ve çevrilmiş Türkçeyi karşılaştırır, sert ailelerin yanlış pozitiflerini gösterir; `--surface` yüzey biçimlerini, noktalamayı ve cümle başı bağlayıcıları sayar; `--golds` deponun gold'larını aynı ölçülerle özgün Türkçeye karşı koyar; `--morph` zaman sınıflayıcısını ve kanıtsallık örüntüsünü elle işaretlenmiş biçim özelliklerine karşı ölçer. Veri depoda değildir. |
 | `scripts/eval-runner.py VAKA ÇIKTI` | Kaynaktaki sayı, tarih, URL, kod, dipnot, kapsam sözcüğü ve terimlerin çıktıda korunduğunu; çıktıya kaynakta olmayan olumsuzluk, çekince, nedensellik, pekiştirici, karşılaştırma, tümel nicelik, zorunluluk, gelecek ya da olumsuz değerlendirme işareti eklenmediğini; kaynaktaki duyum `-mış`'ın `-dı`'ya ya da `-mıştır`'a, doğrudan `-dı`'nın `-mış`'a kaymadığını. Akıcılığa ve tona hakem karar verir. |
 | `scripts/mutation-profile.py` | Gold çıktılarına bilinen hata ekleyip `eval-runner.py`'nin yakalama oranını mutasyon türüne göre ölçer; kaçan vakaları `--examples` ile listeler |
@@ -374,6 +431,8 @@ npx --yes skills@1.5.20 add . --list
 | `scripts/behavioral-regression.py` | Kritik vakaları gerçek modelde taze üretip deterministik denetimden ve model hakeminden geçirir. `ANTHROPIC_API_KEY` ister ve her çalıştırma ücretlidir; `--dry-run` API çağırmadan planı yazar. `behavioral.yml` haftalık ve elle çalıştırır, raporlar `build/behavioral/` altına yazılır. |
 | `scripts/research-profile.py` | Kayıtlı çıktıları kaynaklarına karşı AI–insan metni farklarıyla ölçer; `--list` iz taşıyan çıktıları listeler. |
 | `scripts/literatur.py` | Türkçe dil bilgisi ve kullanım literatürü veritabanını (`references/turkce-dil-literaturu.csv`) konuya, kurala ya da sözcüğe göre sorgular; `--check` şemayı ve doğrulama düzeyini denetler. Kayıtların sentezi ve kurallara etkisi `references/turkce-dil-literaturu.md`'dedir. |
+| `scripts/ses-profili.py METİN --tur TÜR` | Metnin 13 özelliğini aynı türdeki insan metinlerinin aralığıyla karşılaştırır; `--kaynak` düzenlemenin sesi hangi yöne taşıdığını, `--gold` deponun kendi çıktılarını gösterir, `--olc` ve `--bagimsiz` ölçümü yeniden üretir. Tek puan ya da yazar hükmü vermez. |
+| `scripts/sozluk.py KOMUT` | Sözlük: `bak`, `koken`, `dlt`, `ara`, `yakin`, `ek`, `desen`, `denetle`, `web`, `kaynaklar`, `kur`, `ekle`. |
 | `scripts/ab-score.py`, `scripts/ab-case-score.py` | Skill sürümlerini kör A/B ile karşılaştırır. Görev setleri `scripts/ab-gorevler/` altında, yöntem ve sonuçlar `evals/README.md` › Kör A/B ölçümü bölümündedir. |
 
 Tek bir çıktıyı denetlemek için:
@@ -389,7 +448,7 @@ Her vaka korunması gereken olguları, kesinliği ve biçimi, ayrıca kaçınıl
 
 ## Sürümleme
 
-Proje anlamsal sürümlemeyi izler. Son sürüm etiketi `v0.4.1`'dir; sonraki değişiklikler [CHANGELOG.md](CHANGELOG.md) dosyasının `Unreleased` bölümünde birikir.
+Proje anlamsal sürümlemeyi izler. Son sürüm etiketi `v0.4.1`'dir. Depo şu anda gayriresmî v2 durumundadır: ölçüm, sözlük ve kural değişiklikleri `Unreleased` bölümündedir, `SKILL.md` değişikliklerinin model çıktısına etkisi kör A/B ile henüz ölçülmedi. Yayımlanmamış değişiklikler [CHANGELOG.md](CHANGELOG.md) dosyasının `Unreleased` bölümünde birikir.
 
 ## Katkı
 
@@ -408,3 +467,5 @@ Atıf için şu satırı kullanabilirsiniz:
 Skill'i bir ajan ürününe gömüyorsanız bu satırı skill listesinde, dokümantasyonda ya da ürünün künye bölümünde görünür tutun. Atıf, lisans verenin sizi ya da kullanımınızı onayladığı izlenimini veremez.
 
 Lisansın tam metni [LICENSE](LICENSE), telif ve atıf ayrıntısı [NOTICE](NOTICE) dosyasındadır.
+
+`sozluk/veri/` altındaki sözlük verisi bu lisansın dışındadır: Vikisözlük ve wordfreq kaynaklı dosyalar CC BY-SA 4.0, Türk dilleri ve Macarca verisi CC BY 4.0, kök dizini Apache-2.0'dır. Koşullar ve atıflar [sozluk/LISANSLAR.md](sozluk/LISANSLAR.md) dosyasındadır.

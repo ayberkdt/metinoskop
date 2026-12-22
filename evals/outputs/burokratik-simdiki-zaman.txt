@@ -1,1 +1,1 @@
-Sistem hâlen iki bölgede kullanılıyor. Veri doğrulama devam ediyor; sonuçlar günlük olarak izleniyor.
+Sistem hâlen iki bölgede kullanılıyor. Veri doğrulama devam ediyor, sonuçlar günlük olarak izleniyor.

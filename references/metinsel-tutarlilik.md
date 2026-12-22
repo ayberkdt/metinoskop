@@ -111,7 +111,7 @@ Metin, yinelenen ya da ilişkili sözcüklerle bağdaşır. Kanonik terimleri, �
 
 Dört ad dört bileşen mi, tek bileşen mi? Kaynak tek bileşeni kastediyorsa tek ad kalır; dört bileşeni kastediyorsa ilişkileri (gözlemci içindeki kestirici, filtre, modül) açıkça kurulmalıdır. Belirsizse belirsizlik kuralı: kullanıcıya sor ya da kaynağın sözcüklerini koru.
 
-Türkçe metinde bağdaşıklık en çok sözcükle ve eksiltiyle, en az değiştirimle kurulur: ders kitaplarında 729 kelime bağdaşıklığına karşı 11 değiştirim (Bozok 2019), öğrenci öykülerinde kâğıt başına 11,2 sözcüksel bağdaşıklığa karşı 0,2 değiştirim (Coşkun 2011). Yakın tekrardan kaçmak için terimi eş anlamlıyla ya da `bu`, `öyle`, `aynısı` gibi yer tutucuyla değiştirmek Türkçenin olağan dağılımından uzaklaşır; eş anlamlı terim çiftleri okurca kavramsal olarak denk de tutulmaz (Kızılcık 2013). Tam eş anlamlılık kuramsal olarak tartışmalıdır (Akçataş ve Arı 2018) ve ders kitaplarında eş anlamlı diye sunulan çiftlerin çoğu yerli–yabancı karşılıktır (Cin Şeker ve Mert Duran 2022); aynı dil bilgisi konusu için kitaplar arasında farklı terim kullanmak öğreneni zorlar (Gönen Kayacan ve Öncül 2021). Bağlaç yinelemesi de eş anlamlı bağlaçla nöbetleştirilerek (`ancak` → `fakat` → `ne var ki`) çözülmez; ilişki eke, ilgece ya da bağlaçsız yapıya taşınır ya da yineleme kalır. Anlatım bozukluğu çalışmaları sözcük tekrarını kategori olarak sayar ama gereksiz tekrarı bağdaşıklık için gerekli yinelemeden ayıran ölçüt vermez; yineleme silme kuralına dönüşmez. Yineleme ile eş anlamlıyı ayrı sayan ya da okuma süresiyle karşılaştıran Türkçe çalışma bulunamadı ([literatür › Bağdaşıklık araçları ve paragraf yapısı](turkce-dil-literaturu.md#bağdaşıklık-araçları-ve-paragraf-yapısı)).
+Türkçe metinde bağdaşıklık en çok sözcükle ve eksiltiyle, en az değiştirimle kurulur: ders kitaplarında 729 kelime bağdaşıklığına karşı 11 değiştirim (Bozok 2019), öğrenci öykülerinde kâğıt başına 11,2 sözcüksel bağdaşıklığa karşı 0,2 değiştirim (Coşkun 2011). Yakın tekrardan kaçmak için terimi eş anlamlıyla ya da `bu`, `öyle`, `aynısı` gibi yer tutucuyla değiştirmek Türkçenin olağan dağılımından uzaklaşır; eş anlamlı terim çiftleri okurca kavramsal olarak denk de tutulmaz (Kızılcık 2013). Yapay zekâ metni de aynı yönden sapar: içerik sözcüğünü beş türün beşinde insandan az yineler ([ölçüm](insan-yz-olcumu.md#bulgular)). Tam eş anlamlılık kuramsal olarak tartışmalıdır (Akçataş ve Arı 2018) ve ders kitaplarında eş anlamlı diye sunulan çiftlerin çoğu yerli–yabancı karşılıktır (Cin Şeker ve Mert Duran 2022); aynı dil bilgisi konusu için kitaplar arasında farklı terim kullanmak öğreneni zorlar (Gönen Kayacan ve Öncül 2021). Bağlaç yinelemesi de eş anlamlı bağlaçla nöbetleştirilerek (`ancak` → `fakat` → `ne var ki`) çözülmez; ilişki eke, ilgece ya da bağlaçsız yapıya taşınır ya da yineleme kalır. Anlatım bozukluğu çalışmaları sözcük tekrarını kategori olarak sayar ama gereksiz tekrarı bağdaşıklık için gerekli yinelemeden ayıran ölçüt vermez; yineleme silme kuralına dönüşmez. Yineleme ile eş anlamlıyı ayrı sayan ya da okuma süresiyle karşılaştıran Türkçe çalışma bulunamadı ([literatür › Bağdaşıklık araçları ve paragraf yapısı](turkce-dil-literaturu.md#bağdaşıklık-araçları-ve-paragraf-yapısı)).
 
 ## Gönderge mesafesi ve yeniden tanıtım eşiği
 
@@ -127,7 +127,7 @@ Son cümledeki "bu" dört olası öncül arasında asılıdır. Kaynak kazancın
 
 **Sonra**
 
-> Filtre kazancının 0,5'e çıkarılması yakınsama süresini 18 saniyeye düşürdü. Gözlemci 50 Hz'de çalıştırıldı; sensör 40 °C'de sürüklendi; denetleyici komutu 10 ms içinde üretti.
+> Filtre kazancının 0,5'e çıkarılması yakınsama süresini 18 saniyeye düşürdü. Gözlemci 50 Hz'de çalıştırıldı, sensör 40 °C'de sürüklendi, denetleyici komutu 10 ms içinde üretti.
 
 Gönderge adla çözüldü ve yönettiği olguya yaklaştırıldı. Kaynak hangi değişikliğin yakınsamayı düşürdüğünü söylemiyorsa gönderge çözülmez; kullanıcıya sorulur.
 
@@ -147,7 +147,7 @@ Argüman sürekliyse bir paragrafın sonu bir sonrakinin doğal başlangıcını
 
 **Sonra**
 
-> ... Yöntem kısa dönemde kuvvet hatasını %12 düşürdü; yedi günlük konum hatası ise %8 arttı.
+> ... Yöntem kısa dönemde kuvvet hatasını %12 düşürdü, yedi günlük konum hatası ise %8 arttı.
 >
 > Bu artış yalnızca yüksek eğimli yörüngelerde görüldü ...
 
@@ -179,7 +179,7 @@ Okur sıralamayı kendisi kurmak zorunda: sınır ne zaman değişti?
 
 **Sonra**
 
-> Zaman aşımları 14.10'da başladı; aynı dakikalarda rapor işi uzun bağlantılar açıyordu. Havuz sınırı 14.35'te 120'ye çıkarıldı ve zaman aşımları durdu.
+> Zaman aşımları 14.10'da başladı. Aynı dakikalarda rapor işi uzun bağlantılar açıyordu. Havuz sınırı 14.35'te 120'ye çıkarıldı ve zaman aşımları durdu.
 
 Kaynak sınır değişikliğinin saatini veriyorsa çıpa yerleşir; vermiyorsa "sınır 120'ye çıkarıldıktan sonra zaman aşımları durdu" yalnızca kaynak bu sırayı kuruyorsa yazılır.
 
@@ -217,7 +217,7 @@ Belge akademik, bürokratik, konuşma, tanıtım, gazetecilik, öğretici ve ede
 
 **Sonra**
 
-> Modelin performansı değerlendirilmiştir; sonuçlar beklenen eğilimden ayrılmaktadır ve bu ayrılma parametreye bağlıdır.
+> Modelin performansı değerlendirilmiştir. Sonuçlar beklenen eğilimden ayrılmaktadır ve bu ayrılma parametreye bağlıdır.
 
 Kaynak hangi parametre olduğunu söylüyorsa adı yazılır; "kritik önem arz ettiği" üretilmiş önemdir ve gider; "beklenen eğilimden ayrılma" bilgi taşır ve kalır.
 
@@ -227,7 +227,7 @@ Yerel ses tutarlılığı: birinci kişi ile kişisiz anlatım, etken ile edilge
 
 Noktalama tek başına yapaylık kanıtı değildir; ama Türkçe söz dizimsel gruplamayı yansıtmalıdır. İncele: yan cümleden sonra İngilizce tarzı virgül, özne ile yüklem arasında gereksiz virgül, aşırı uzun çizgi kullanımı, İngilizce açıklayıcı ritmi taklit eden iki nokta, noktalı virgül fazlası, ara söz yığını. Bir yazım kılavuzu denetçisi olma; hedef, Türkçe söz dizimsel ve bürünsel gruplamayla uyumlu noktalamadır.
 
-Ölçü: özgün yazılı Türkçede noktalı virgül 10.000 sözcükte haberde yaklaşık 8, denemede yaklaşık 36 kez geçer; cümlelerin %1–4'ünde bulunur. Deponun dönüşüm gold'larında yoğunluk 265'tir ve düzenleme kaynağa göre 3,3 kat artırır; yapay zekâ Türkçesi için de yüksek noktalı virgül yoğunluğu bildirilmiştir (Kocagül 2026, yalnızca özet). Noktalı virgül okulda en az öğrenilen işarettir (Babayiğit 2019; Arı ve Keray 2012) ve akademik başlıklarda hiç geçmez (Pilten Ufuk 2017). Virgül yoğunluğu ise yazara ve yayınevine göre değişir (Uyar ve ark. 2021; Karaca ve Bayır 2020); kaynağın virgül düzeni sıklık hedefiyle değiştirilmez. `style-lint.py --source` noktalı virgül sayısındaki değişimi söylem ölçüsü olarak raporlar; artış hata değil inceleme işaretidir: eklenen noktalı virgül kaynaktaki bir ilişkiyi mi taşıyor, yoksa iki cümleyi yalnızca birleştiriyor mu? ([literatür › Depo ölçümü](turkce-dil-literaturu.md#depo-ölçümü-özgün-ve-çevrilmiş-ağaç-bankaları))
+Ölçü: özgün yazılı Türkçede noktalı virgül 10.000 sözcükte haberde yaklaşık 8, denemede yaklaşık 36 kez geçer; cümlelerin %1–4'ünde bulunur. Yapay zekâ metninde bu sayı akademik ve blog türünde 80, teknik belgede 119'dur, haberde 7'ye düşer ([ölçüm](insan-yz-olcumu.md#bulgular)). Kocagül (2026) öğrenci metinlerinin %15'inde, aynı konudaki yapay metinlerin %77'sinde noktalı virgül bulur. Sürüm 0.4.1'in dönüşüm gold'larında yoğunluk 265'ti ve düzenleme kaynağınkini 3,3 katına çıkarıyordu. v2'de 59 gold düzeltildi ve yoğunluk kaynağın düzeyine indi. Doğrulayıcı artık kaynakta olmayan noktalı virgülü ekleyen dönüşüm gold'unu kabul etmez. Noktalı virgül okulda en az öğrenilen işarettir (Babayiğit 2019; Arı ve Keray 2012) ve akademik başlıklarda hiç geçmez (Pilten Ufuk 2017). Virgül yoğunluğu ise yazara ve yayınevine göre değişir (Uyar ve ark. 2021; Karaca ve Bayır 2020); kaynağın virgül düzeni sıklık hedefiyle değiştirilmez. `style-lint.py --source` noktalı virgül sayısındaki değişimi söylem ölçüsü olarak raporlar; artış hata değil inceleme işaretidir: eklenen noktalı virgül kaynaktaki bir ilişkiyi mi taşıyor, yoksa iki cümleyi yalnızca birleştiriyor mu? ([literatür › Depo ölçümü](turkce-dil-literaturu.md#depo-ölçümü-özgün-ve-çevrilmiş-ağaç-bankaları))
 
 **Önce**
 
@@ -257,7 +257,7 @@ Okurun etkin tutması gereken çözümsüz ögeleri say: tanımsız kısaltma, k
 
 **Sonra**
 
-> Yöntem hatayı %12 düşürdü; bu düşüş yalnızca 30 °C altında ölçüldü. Veri 12 istasyondan toplanıp aykırı değerlerden temizlendi; model 3 saatte eğitildi.
+> Yöntem hatayı %12 düşürdü. Bu düşüş yalnızca 30 °C altında ölçüldü. Veri 12 istasyondan toplanıp aykırı değerlerden temizlendi. Model 3 saatte eğitildi.
 
 Sınırlılık sınırladığı iddianın yanına geldi; yöntem olguları kendi aralarında toplandı. Kaynakta hangi olgunun hangisini sınırladığı belirsizse taşıma yapılmaz.
 
@@ -289,7 +289,7 @@ Bazen üç cümle tek tutarlı ilerleyiş olur; bazen bir yoğun cümle ikiye b�
 
 **Sonra**
 
-> Filtre 60 °C'de ıraksadı: bu sıcaklıkta sensör sürüklenmesi 2 mV'a ulaşıp kestirim hatasını 4 kat büyüttü. Bu yüzden 60 °C üstü kullanım önerilmiyor; sürüklenme telafisi ise henüz denenmedi.
+> Filtre 60 °C'de ıraksadı: bu sıcaklıkta sensör sürüklenmesi 2 mV'a ulaşıp kestirim hatasını 4 kat büyüttü. Bu yüzden 60 °C üstü kullanım önerilmiyor. Sürüklenme telafisi ise henüz denenmedi.
 
 Kanıt (2 mV, 4 kat) sonucun (ıraksama) açıklaması olarak tek cümlede toplandı; sonuç ve niteleme (telafi denenmedi) ikinci cümlede. Beş önerme, beş sayı ve `henüz` korundu. Aynı sıkıştırma bilgi kaybıyla yapılırsa ("Filtre 60 °C'de ıraksadığı için bu sıcaklıkta kullanılmaz") kanıt, öneri statüsü ve niteleme gitmiş olur.
 
