@@ -182,7 +182,7 @@ Türkçenin söz varlığında Türkçe kökenli sözcüklerin yanında Arapça 
 |---|---|---|
 | hâl: `Kullanıcılar uygulamayı seviyor ve güveniyor` | `Kullanıcılar uygulamayı seviyor ve ona güveniyor` | `sevmek -i`, `güvenmek -e` |
 | hâl: `Ekip protokolü inceledi ve itiraz etti` | `Ekip protokolü inceledi ve protokole itiraz etti` | `incelemek -i`, `itiraz etmek -e` |
-| çatı: `Veriler toplandı ve analiz ettik` | `Veriler toplandı; verileri analiz ettik` | edilgen ile etken yüklem aynı özneyi paylaşamaz; kaynak toplayanı adlandırmıyor |
+| çatı: `Veriler toplandı ve analiz ettik` | `Toplanan verileri analiz ettik` | edilgen ile etken yüklem aynı özneyi paylaşamaz; kaynak toplayanı adlandırmıyor |
 | ek-fiil: `Sistem hızlı ve verileri şifreliyor` | `Sistem hızlı; verileri şifreliyor` | ad cümlesi ile fiil cümlesi `ve` ile tek yüklemmiş gibi bağlanmaz; zaman değişmez |
 
 **Onarım yeni bilgi eklemez.** Açılan öge kaynaktaki ögenin kendisidir (`protokole`, `ona`). Çatı uyuşmazlığında edilgen yüklemi etkene çevirip ona kaynakta olmayan aktör (`araştırmacılar`, `biz`) verme; etken yüklemi edilgene çevirip kaynaktaki aktörü de silme. İki yargıyı ayrı tutmak çoğu zaman tek güvenli onarımdır. Ek-fiil uyumsuzluğunda zamanı değiştirme (`şifreliyor` → `şifreler` zamansal ankrajı değiştirir); en güvenli onarım iki cümleye ayırmaktır.
@@ -236,7 +236,7 @@ Yalnızca yazım değişti: dil adı yapım ekli olduğu için kesmesiz, kurum a
 
 **Sonra**
 
-> Üç sensör iki hafta boyunca ölçüm aldı. Veriler toplandı; verileri analiz ettik. Ekip yeni kalibrasyon protokolünü inceledi ve protokole itiraz etti; sonuçlar sapmanın sensör yaşıyla ilişkili olduğunu gösteriyor.
+> Üç sensör iki hafta boyunca ölçüm aldı. Toplanan verileri analiz ettik. Ekip yeni kalibrasyon protokolünü inceledi ve protokole itiraz etti; sonuçlar sapmanın sensör yaşıyla ilişkili olduğunu gösteriyor.
 
 Sayı sıfatından sonraki çokluk eki ve insan dışı öznedeki yüklem çokluğu kalktı. Çatı uyuşmazlığı iki yargıya ayrılarak giderildi: toplayan kaynakta adlandırılmadığı için `biz`e bağlanmadı, analizi yapan `biz` silinmedi. `İtiraz etmek` yönelme hâli istediği için ortak nesne ikinci yüklemde yinelendi. `İlişkili` nedenselliğe dönmedi; itirazın gerekçesi eklenmedi.
 

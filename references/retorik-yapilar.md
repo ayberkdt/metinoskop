@@ -526,7 +526,7 @@ Uzunlukları rastgeleleştirme. Paragraf boyutunu bilgi belirlesin: birbirine ba
 
 **Sonra**
 
-> Bisiklet paylaşım sistemi Nisan 2025'te kent merkezinde ve iki üniversite kampüsündeki 40 istasyonla başladı. İlk altı ayda 180 bin kiralama yapıldı; kiralamaların yüzde 62'si 15 dakikadan kısa sürdü.
+> Bisiklet paylaşım sistemi Nisan 2025'te kent merkezinde ve iki üniversite kampüsündeki 40 istasyonla başladı. İlk altı ayda 180 bin kiralama yapıldı, kiralamaların yüzde 62'si 15 dakikadan kısa sürdü.
 >
 > Kış aylarında kullanım yüzde 70 düştü. Belediye kış döneminde istasyon sayısını 25'e indirdi.
 
@@ -638,7 +638,7 @@ Sekiz cümleden üçü kaldı (yaklaşık %60 silindi). Kalanlar: iki ölçüm, 
 
 **Sonra**
 
-> Titreşim testinde 40 Hz'de rezonans gözlendi ve genlik 2,8 mm'ye ulaştı; bu değer tasarım sınırı olan 2,0 mm'nin üzerindedir. Ekip, montaj plakasına iki ek destek eklenmesini önermektedir. Ek desteklerle yapılan ikinci test henüz gerçekleştirilmemiştir.
+> Titreşim testinde 40 Hz'de rezonans gözlendi ve genlik 2,8 mm'ye ulaştı. Bu değer tasarım sınırı olan 2,0 mm'nin üzerindedir. Ekip, montaj plakasına iki ek destek eklenmesini önermektedir. Ek desteklerle yapılan ikinci test henüz gerçekleştirilmemiştir.
 
 Yedi cümleden dördü silindi. Sınır aşımı, öneri ve testin durumu korundu. "Dikkat edilmesi gereken", "önemli bilgiler", "bilinçli tercih" ve "kritik önem" cümleleri hiçbir ölçüm, mekanizma veya karar eklemiyordu.
 
@@ -650,7 +650,7 @@ Yedi cümleden dördü silindi. Sınır aşımı, öneri ve testin durumu korund
 
 **Sonra**
 
-> Önbellek, sık kullanılan sorgu sonuçlarını bellekte tutar; aynı sorgu tekrar çalıştırıldığında veritabanına gitmek yerine bellekteki sonuç döndürülür. `cache_ttl` alanı sonuçların kaç saniye tutulacağını belirler; varsayılan değer 300'dür. `cache_size` alanı bellekte tutulacak en fazla kayıt sayısıdır; varsayılan değer 10000'dir. Kayıt sayısı sınıra ulaştığında en eski kayıt silinir.
+> Önbellek, sık kullanılan sorgu sonuçlarını bellekte tutar. Aynı sorgu tekrar çalıştırıldığında veritabanına gitmek yerine bellekteki sonuç döndürülür. `cache_ttl` alanı sonuçların kaç saniye tutulacağını belirler; varsayılan değer 300'dür. `cache_size` alanı bellekte tutulacak en fazla kayıt sayısıdır; varsayılan değer 10000'dir. Kayıt sayısı sınıra ulaştığında en eski kayıt silinir.
 
 Dokuz cümleden beşi silindi. Kalan dört cümle kaynaktaki her alanı, değeri ve davranışı taşır.
 
@@ -662,7 +662,7 @@ Dokuz cümleden beşi silindi. Kalan dört cümle kaynaktaki her alanı, değeri
 
 **Sonra**
 
-> Yeni park ücreti düzenlemesinin ardından kent merkezine giren araç sayısı hafta içi ortalamada yüzde 9 azaldı. Esnaf ise ciro kaybından yakınmaktadır; esnaf odası, düzenlemenin ilk ayında üye işletmelerin cirosunun ortalama yüzde 4 düştüğünü açıklamıştır.
+> Yeni park ücreti düzenlemesinin ardından kent merkezine giren araç sayısı hafta içi ortalamada yüzde 9 azaldı. Esnaf ise ciro kaybından yakınmaktadır. Esnaf odası, düzenlemenin ilk ayında üye işletmelerin cirosunun ortalama yüzde 4 düştüğünü açıklamıştır.
 
 Yedi cümleden üç önerme kaldı: araç sayısı, esnafın yakınması ve odanın açıklaması. "Ulaşım kültürü" karşıtlığı reddedilen tarafı uydurur; "sürücü davranışı üzerindeki etkisini yansıtmaktadır" ve "farklı kesimler için farklı sonuçlar" sayıların soyut yeniden ifadesidir; "denge meselesi" vecizedir. "Ardından" korunur; düzenleme azalmanın nedeni olarak kesinleştirilmez. Yakınma ile odanın açıklaması ayrı önermelerdir; ikisi de kalır, yalnızca "bir yandan ... öte yandan" çerçevesi gider.
 

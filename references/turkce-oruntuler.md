@@ -84,7 +84,7 @@ Sıfatlardan biri kaynakta ölçülmüş veya metnin ikna amacı için gerekli b
 
 **Sonra**
 
-> Ekip raporu tamamladı. Rapor yönetime gönderildi; yönetim de raporu yarın görüşecek.
+> Ekip raporu tamamladı. Rapor yönetime gönderildi, yönetim de raporu yarın görüşecek.
 
 İkinci sürüm, raporu kimin gönderdiği kaynakta belirtilmediği için bu eylemi ekibe yüklemez.
 
@@ -96,7 +96,7 @@ Sıfatlardan biri kaynakta ölçülmüş veya metnin ikna amacı için gerekli b
 
 **Sonra**
 
-> Teslim tarihi yaklaşıyor ve zaman azalıyor; ekip bugün karar vermeli.
+> Teslim tarihi yaklaşıyor ve zaman azalıyor. Ekip bugün karar vermeli.
 
 Tek bir kısa vurgu cümlesini sırf kısa olduğu için bozma.
 

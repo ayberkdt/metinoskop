@@ -68,7 +68,7 @@ Sözlük kaydı tek başına ölçüt değildir: Türkçe Sözlük'te ad + eylem
 
 **Sonra**
 
-> Yeni protokol hata bildirimlerine daha hızlı cevap veriyor; bakım ekibinin ne kadar iyileştiği kaynakta ölçülmemişse ikinci iddia daralır ya da çıkar.
+> Yeni protokol hata bildirimlerine daha hızlı cevap veriyor. Bakım ekibinin ne kadar iyileştiği kaynakta ölçülmemişse ikinci iddia daralır ya da çıkar.
 
 Kaynak bakım ekibindeki iyileşmeyi ölçmüşse ("bakım süresi %20 kısaldı") ölçümü yaz; ölçmemişse "güçlü iyileşme" hem eşdizim hem kanıt sorunudur.
 
@@ -201,7 +201,7 @@ Dil modelleri `sağlamak`, `sunmak`, `göstermek`, `yapmak`, `almak`, `vermek`, 
 
 **Sonra**
 
-> Tablo 2 üç modelin hatasını listeler; Şekil 4 hata dağılımını çizer. Sonuçlara göre ikinci modelin hatası daha düşüktür. Veri kaynakları Ek B'de verilmiştir.
+> Tablo 2 üç modelin hatasını listeler, Şekil 4 hata dağılımını çizer. Sonuçlara göre ikinci modelin hatası daha düşüktür. Veri kaynakları Ek B'de verilmiştir.
 
 Dört `göstermektedir` dört farklı ilişkiydi: listeleme, çizim, sonuçtan çıkarım, konum. "Daha iyi" yalnızca kaynak hata karşılaştırmasını veriyorsa "hatası daha düşük" olur; kaynak hangi ölçütte iyi olduğunu söylemiyorsa "daha iyi" kalır. Kesin ilişkiyi yalnızca kaynak destekliyorsa kullan.
 
@@ -253,7 +253,7 @@ Beş cümle beş ad: okur beş nesne mi, bir nesne mi bilemez.
 
 **Sonra**
 
-> Önerilen yöntem üç sensörü birleştirir; kalibrasyon gerektirmez, 20 ms gecikmeyle çalışır, düşük güç tüketir ve gömülü platformlara uygundur.
+> Önerilen yöntem üç sensörü birleştirir, kalibrasyon gerektirmez, 20 ms gecikmeyle çalışır, düşük güç tüketir ve gömülü platformlara uygundur.
 
 Tek gönderge, tek ad, dört özellik. Kaynak "sistem" ile yöntemin gömüldüğü daha büyük bir bütünü kastediyorsa o ayrım korunur; kastetmiyorsa çeşitlilik kokudur.
 

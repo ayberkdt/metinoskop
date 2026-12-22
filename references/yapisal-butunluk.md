@@ -439,7 +439,7 @@ Beş başlık bir başlık oldu; üç alan, üç varsayılan ve iki ayar grubu k
 
 **Sonra**
 
-> Kuzey depoda iade oranı %6,2, diğer depolarda %3,1 olarak ölçülmüştür. Çalışan görüşmeleri farkı manuel veri girişine bağlamaktadır; görüşmeler bu bağı kanıtlamaz.
+> Kuzey depoda iade oranı %6,2, diğer depolarda %3,1 olarak ölçülmüştür. Çalışan görüşmeleri farkı manuel veri girişine bağlamaktadır. Görüşmeler bu bağı kanıtlamaz.
 >
 > Yönetim üç aylık bir barkod pilotu önermektedir.
 

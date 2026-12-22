@@ -1230,6 +1230,15 @@ for relative_path in EVAL_FILES:
         _added.append(Path(relative_path).stem)
 if _added:
     fail("Transform golds must not add semicolons the source does not have: " + ", ".join(_added))
+# Aynı kural referanslardaki "Önce / Sonra" örneklerinde de geçerlidir; model bu örnekleri taklit eder.
+for _path in sorted((ROOT / "references").glob("*.md")):
+    _before = 0
+    for _label, _block in re.findall(r"(?ms)^\*\*(Önce|Sonra|Doğru sonra)\*\*[^\n]*\n(.*?)(?=^\*\*|^#|\Z)", texts[_path]):
+        _count = re.sub(r"`[^`]*`", "", "\n".join(line for line in _block.splitlines() if line.startswith(">"))).count(";")
+        if _label == "Önce":
+            _before = _count
+        elif _count > _before:
+            fail(f"references/{_path.name}: a 'Sonra' example adds a semicolon its 'Önce' does not have: {_block.strip()[:80]}")
 
 # Sözlük: kaynak kütüğü, DLT kayıtları ve gold'lardaki ek uyumu.
 _dict_spec = _ilu.spec_from_file_location("sozluk_for_validation", ROOT / "scripts/sozluk.py")

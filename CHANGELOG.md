@@ -14,12 +14,12 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) yaklaşımına, 
 - **Sözlük.** `scripts/sozluk.py`, `sozluk/` ve `references/sozluk.md`: 22.996 çağdaş madde, 12.896 tarihsel biçim, 310 kayıtlık *Dîvânu Lugâti't-Türk* seçkisi, 32 Türk dilinde 254 kavram, 29.180 kök. Ekli biçimden madde, anlamdan sözcük, köken çizgisi, çekim, metinde ek uyumu denetimi, tarayıcı sürümü (`web`), isteğe bağlı KeNet (`kur`) ve kullanıcının kendi kaynağı (`ekle`). Her kaynağın lisansı, adresi ve özeti `sozluk/kaynaklar.csv`'dedir; veri kendi lisansıyla dağıtılır (`sozluk/LISANSLAR.md`).
 - Dokuz vaka: `noktali-virgul-yigini`, `es-anlamliyla-yineleme-tuzagi`, `iki-ogeyi-ucleme-tuzagi`, `rakam-eki-uyumsuzlugu`, `sozluk-arkaik-karsilik-tuzagi` ve korunur tarafta `kaynagin-sozcuk-secimi-korunur`, `dogal-yineleme-korunur`, `denemede-noktali-virgul-korunur`, `tarihsel-bicim-korunur`. Toplam 232.
 - `insan-ve-yapay-metin.md`: Türkçe ölçüme dayanan sekiz bulgu (13–20) ve üç yanılgı. Kocagül (2026) tam metinden okundu. Literatür veritabanı 1275 kayda çıktı (1053 künye ve bulgu, 222 yalnızca künye).
-- Doğrulayıcı: dönüşüm gold'u kaynakta olmayan noktalı virgülü ekleyemez, gold'larda rakama ve istisna köke gelen ek uyumlu olmalıdır, sözlük kaynak kütüğü ve Dîvân kayıtları tutarlı olmalıdır.
+- Doğrulayıcı: dönüşüm gold'u ve referanstaki "Sonra" örneği kaynakta olmayan noktalı virgülü ekleyemez, gold'larda rakama ve istisna köke gelen ek uyumlu olmalıdır, sözlük kaynak kütüğü ve Dîvân kayıtları tutarlı olmalıdır.
 
 **Değişti**
 
 - `SKILL.md`: kural 4'e noktalı virgülün varsayılan bağ olmadığı, *Terim sabit, çevresi değişken*'e yinelemenin eş anlamlıya tercih edildiği ve kaynağın `sadece`, `tekrar`, `şekilde` seçiminin kaldığı yazıldı. İki örneğin çıktısındaki noktalı virgül kaldırıldı, dosyanın kendi noktalı virgülü 117'den 34'e indi, `## Sözlük` bölümü eklendi. Bütçe aynı (34.000 bayt). **Model çıktısına etkisi kör A/B ile ölçülmedi.**
-- 59 dönüşüm gold'u kaynağa karşı elle yeniden yazıldı: gold'ların noktalı virgül yoğunluğu 1.000 sözcükte 26,9'dan 8,3'e, kaynağın düzeyine indi. Bedeli: cümle uzunluğu sapması 4,8'den 4,4'e düştü.
+- 59 dönüşüm gold'u kaynağa karşı elle yeniden yazıldı: gold'ların noktalı virgül yoğunluğu 1.000 sözcükte 26,9'dan 8,3'e, kaynağın düzeyine indi. Bedeli: cümle uzunluğu sapması 4,8'den 4,4'e düştü. Referans dosyalarının kaynakta olmayan noktalı virgülü ekleyen 27 "Sonra" örneği de düzeltildi.
 - `turkce-baglayicilar.md` › Yakın tekrar: son adım eş anlamlı değil, yinelemedir. `yakin_tekrar` ve `dongusel_tekrar` insan metninde daha sık çıktığı için yapay zekâ izi sayılmaz.
 - `oruntu-kanitlari.csv`: `karsitlik` ve `denge` derlem ölçümüne dayanır; `sahip`, `varlik`, `giris` ve `tarafindan` için insan metninde daha sık olduklarını gösteren karşı kanıt eklendi.
 - Noktalı virgül aday kuraldan çıktı. Yeni aday, v2 `SKILL.md` değişikliklerinin iki modelde kör A/B ölçümüdür.

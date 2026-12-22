@@ -91,7 +91,7 @@ def tablo(name: str) -> list[dict[str, str]]:
     with opener(path, "rt", encoding="utf-8", newline="") as handle:  # type: ignore[operator]
         if name.endswith(".csv"):
             return list(csv.DictReader(handle))
-        lines = handle.read().split("\n")
+        lines = handle.read().replace("\r\n", "\n").split("\n")  # Windows'ta git satır sonunu çevirebilir
     header = lines[0].split("\t")
     return [dict(zip(header, line.split("\t"))) for line in lines[1:] if line]
 

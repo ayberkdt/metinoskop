@@ -127,7 +127,7 @@ Son cümledeki "bu" dört olası öncül arasında asılıdır. Kaynak kazancın
 
 **Sonra**
 
-> Filtre kazancının 0,5'e çıkarılması yakınsama süresini 18 saniyeye düşürdü. Gözlemci 50 Hz'de çalıştırıldı; sensör 40 °C'de sürüklendi; denetleyici komutu 10 ms içinde üretti.
+> Filtre kazancının 0,5'e çıkarılması yakınsama süresini 18 saniyeye düşürdü. Gözlemci 50 Hz'de çalıştırıldı, sensör 40 °C'de sürüklendi, denetleyici komutu 10 ms içinde üretti.
 
 Gönderge adla çözüldü ve yönettiği olguya yaklaştırıldı. Kaynak hangi değişikliğin yakınsamayı düşürdüğünü söylemiyorsa gönderge çözülmez; kullanıcıya sorulur.
 
@@ -147,7 +147,7 @@ Argüman sürekliyse bir paragrafın sonu bir sonrakinin doğal başlangıcını
 
 **Sonra**
 
-> ... Yöntem kısa dönemde kuvvet hatasını %12 düşürdü; yedi günlük konum hatası ise %8 arttı.
+> ... Yöntem kısa dönemde kuvvet hatasını %12 düşürdü, yedi günlük konum hatası ise %8 arttı.
 >
 > Bu artış yalnızca yüksek eğimli yörüngelerde görüldü ...
 
@@ -179,7 +179,7 @@ Okur sıralamayı kendisi kurmak zorunda: sınır ne zaman değişti?
 
 **Sonra**
 
-> Zaman aşımları 14.10'da başladı; aynı dakikalarda rapor işi uzun bağlantılar açıyordu. Havuz sınırı 14.35'te 120'ye çıkarıldı ve zaman aşımları durdu.
+> Zaman aşımları 14.10'da başladı. Aynı dakikalarda rapor işi uzun bağlantılar açıyordu. Havuz sınırı 14.35'te 120'ye çıkarıldı ve zaman aşımları durdu.
 
 Kaynak sınır değişikliğinin saatini veriyorsa çıpa yerleşir; vermiyorsa "sınır 120'ye çıkarıldıktan sonra zaman aşımları durdu" yalnızca kaynak bu sırayı kuruyorsa yazılır.
 
@@ -217,7 +217,7 @@ Belge akademik, bürokratik, konuşma, tanıtım, gazetecilik, öğretici ve ede
 
 **Sonra**
 
-> Modelin performansı değerlendirilmiştir; sonuçlar beklenen eğilimden ayrılmaktadır ve bu ayrılma parametreye bağlıdır.
+> Modelin performansı değerlendirilmiştir. Sonuçlar beklenen eğilimden ayrılmaktadır ve bu ayrılma parametreye bağlıdır.
 
 Kaynak hangi parametre olduğunu söylüyorsa adı yazılır; "kritik önem arz ettiği" üretilmiş önemdir ve gider; "beklenen eğilimden ayrılma" bilgi taşır ve kalır.
 
@@ -257,7 +257,7 @@ Okurun etkin tutması gereken çözümsüz ögeleri say: tanımsız kısaltma, k
 
 **Sonra**
 
-> Yöntem hatayı %12 düşürdü; bu düşüş yalnızca 30 °C altında ölçüldü. Veri 12 istasyondan toplanıp aykırı değerlerden temizlendi; model 3 saatte eğitildi.
+> Yöntem hatayı %12 düşürdü. Bu düşüş yalnızca 30 °C altında ölçüldü. Veri 12 istasyondan toplanıp aykırı değerlerden temizlendi. Model 3 saatte eğitildi.
 
 Sınırlılık sınırladığı iddianın yanına geldi; yöntem olguları kendi aralarında toplandı. Kaynakta hangi olgunun hangisini sınırladığı belirsizse taşıma yapılmaz.
 
@@ -289,7 +289,7 @@ Bazen üç cümle tek tutarlı ilerleyiş olur; bazen bir yoğun cümle ikiye b�
 
 **Sonra**
 
-> Filtre 60 °C'de ıraksadı: bu sıcaklıkta sensör sürüklenmesi 2 mV'a ulaşıp kestirim hatasını 4 kat büyüttü. Bu yüzden 60 °C üstü kullanım önerilmiyor; sürüklenme telafisi ise henüz denenmedi.
+> Filtre 60 °C'de ıraksadı: bu sıcaklıkta sensör sürüklenmesi 2 mV'a ulaşıp kestirim hatasını 4 kat büyüttü. Bu yüzden 60 °C üstü kullanım önerilmiyor. Sürüklenme telafisi ise henüz denenmedi.
 
 Kanıt (2 mV, 4 kat) sonucun (ıraksama) açıklaması olarak tek cümlede toplandı; sonuç ve niteleme (telafi denenmedi) ikinci cümlede. Beş önerme, beş sayı ve `henüz` korundu. Aynı sıkıştırma bilgi kaybıyla yapılırsa ("Filtre 60 °C'de ıraksadığı için bu sıcaklıkta kullanılmaz") kanıt, öneri statüsü ve niteleme gitmiş olur.
 

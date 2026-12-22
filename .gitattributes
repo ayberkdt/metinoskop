@@ -1,1 +1,3 @@
-* text=auto eol=lf
+*.gz binary
+sozluk/veri/*.tsv text eol=lf
+sozluk/veri/*.csv text eol=lf

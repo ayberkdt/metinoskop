@@ -144,7 +144,7 @@ Türkçe çoğu zaman ad öbeğini yeniden kurmadan sürekliliği taşır. Yüks
 
 Ya da paragrafın konusu zaten modelse:
 
-> İlk koşulda kararlı davranır; ikinci koşulda hata üretir, üçüncüsünde yeniden kararlılaşır.
+> İlk koşulda kararlı davranır, ikinci koşulda hata üretir, üçüncüsünde yeniden kararlılaşır.
 
 Üç önerme, üç koşul ve sıra korunur. Paragrafta model dışında bir aktör (denetleyici, gözlemci, filtre) varsa ikinci sürüm belirsizlik yaratır; o zaman ilk sürüm doğrudur.
 
@@ -193,9 +193,9 @@ Sor: Türkçe bu ilişkiyi daha doğal olarak `-ip`, `-erek/-arak`, `-ince`, `-k
 
 **Sonra**
 
-> Sensör veriyi okuyup filtreler ve denetleyiciye gönderir; denetleyici bu veriyle komut üretir.
+> Sensör veriyi okuyup filtreler ve denetleyiciye gönderir. Denetleyici bu veriyle komut üretir.
 
-İlk üç eylem aynı öznenin sıralı işidir ve `-ip` ile ortak yükleme bağlanır; dördüncü eylem özne değiştirir ve noktalı virgülle ayrılır. `Ve` yasak değildir; ikinci sürümde de bir `ve` vardır. Sorun bağlacın kendisi değil, dört bağımsız çekimli cümlenin aynı bağlaçla dizilmesidir.
+İlk üç eylem aynı öznenin sıralı işidir ve `-ip` ile ortak yükleme bağlanır; dördüncü eylem özne değiştirir ve yeni cümleye geçer. `Ve` yasak değildir; ikinci sürümde de bir `ve` vardır. Sorun bağlacın kendisi değil, dört bağımsız çekimli cümlenin aynı bağlaçla dizilmesidir.
 
 **Karşı örnek: `ve` kalır**
 
@@ -267,7 +267,7 @@ Kural: ilişki yapısal olarak zaten görünüyorsa onu bir kez daha belirteçle
 
 **Sonra**
 
-> Model kısa dönemde kararlıdır; uzun dönemde ise hata birikir, hesaplama süresi de artar. Bu yüzden uzun dönem için ek bir düzeltme gerekir.
+> Model kısa dönemde kararlıdır. Uzun dönemde ise hata birikir, hesaplama süresi de artar. Bu yüzden uzun dönem için ek bir düzeltme gerekir.
 
 `İse` karşıtlığı, `de` eklemeyi taşır; neden ilişkisi kaynakta olduğu için `bu yüzden` kalır. Belirteç sayısı üçten bire düşer, hiçbir ilişki kaybolmaz. Aynı ilişki `hata biriktiğinden uzun dönem için ek bir düzeltme gerekir` biçiminde biçim bilgisiyle de kurulabilir; iki seçenek de yerlidir, seçim paragrafın ritmine bağlıdır.
 
@@ -610,7 +610,7 @@ Yedi cümle; altısı `Bu` ile başlıyor, üçü belirteçle açılıyor, hepsi
 
 **Sonra**
 
-> Çalışma üç filtre yapısını karşılaştırır. Veri kümesi 2024 yılına ait, üç sensörden gelen 12.000 ölçümü içerir; üçüncü sensörün verisinde %8 eksik değer bulunduğundan bu sensör analizden çıkarılmış, analiz iki sensörün verisiyle yapılmıştır.
+> Çalışma üç filtre yapısını karşılaştırır. Veri kümesi 2024 yılına ait, üç sensörden gelen 12.000 ölçümü içerir. Üçüncü sensörün verisinde %8 eksik değer bulunduğundan bu sensör analizden çıkarılmış, analiz iki sensörün verisiyle yapılmıştır.
 
 Bütün olgular (üç yapı, 2024, 12.000, üç sensör, %8, çıkarma, iki sensör) korunur. Neden ilişkisi `-dığından` ile, sıra `-miş` ortaçlı yan cümleyle kurulur. `Bununla birlikte` gerçek bir karşıtlık taşımıyordu; `sonuç olarak` bir sonuç değil bir devam işaretliyordu. Paragraf iki cümledir; bu bir kısaltma hedefi değil, yinelemenin çıkmasının sonucudur.
 

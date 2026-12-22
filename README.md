@@ -448,7 +448,7 @@ Her vaka korunması gereken olguları, kesinliği ve biçimi, ayrıca kaçınıl
 
 ## Sürümleme
 
-Proje anlamsal sürümlemeyi izler. Son sürüm etiketi `v0.4.1`'dir. Bu dal gayriresmî v2'dir: ölçüm, sözlük ve kural değişiklikleri `Unreleased` bölümündedir, `SKILL.md` değişikliklerinin model çıktısına etkisi kör A/B ile henüz ölçülmedi. Yayımlanmamış değişiklikler [CHANGELOG.md](CHANGELOG.md) dosyasının `Unreleased` bölümünde birikir.
+Proje anlamsal sürümlemeyi izler. Son sürüm etiketi `v0.4.1`'dir. Depo şu anda gayriresmî v2 durumundadır: ölçüm, sözlük ve kural değişiklikleri `Unreleased` bölümündedir, `SKILL.md` değişikliklerinin model çıktısına etkisi kör A/B ile henüz ölçülmedi. Yayımlanmamış değişiklikler [CHANGELOG.md](CHANGELOG.md) dosyasının `Unreleased` bölümünde birikir.
 
 ## Katkı
 
