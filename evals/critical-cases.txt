@@ -23,14 +23,14 @@ tutarli-metin-korunur
 raporda-genis-zaman-yigini
 algoritma-genel-davranis-korunur
 repo-guncel-davranis-yor
-genel-gereklilik-genis-zaman-korunur
 framework-kalkisi
 referans-cercevesi-korunur
 konusma-sizintisi-rapor
 sizinti-sanilan-icerik-korunur
 cumle-sonu-kuyrugu
 zarf-fiil-korunur
-provide-kalkisi
-erisim-saglamak-korunur
 anlam-kalkisi-akademik
 anlam-kalkisi-korunur
+ozetin-tek-sonucu
+ozdeyis-gider-dusunce-kalir
+tek-basina-iz-korunur

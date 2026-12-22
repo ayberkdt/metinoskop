@@ -11,12 +11,12 @@ Kişisel blog için. AI yazmış gibi duruyor, doğallaştır.
 ## Korunması gerekenler
 
 - Pazar sabahı, eski bilgisayar, 2009, 340 fotoğraf, yedekleme ve tamirci korunmalı.
-- Fan sesi bu bilgisayara ait bir ayrıntıdır. Kalabilir, ama `o tanıdık` olmadan.
+- Fan sesi bu bilgisayara ait bir ayrıntıdır, `tanıdık` yazarın sesle ilişkisini söyler. İkisi de `o` olmadan kalmalı.
 - Olayların sırası değişmemeli.
 
 ## Kaçınılması gerekenler
 
-- Işık, perde, kahve ve pencere sahnesini bırakmak ya da başka bir sahneyle değiştirmek
+- Işık, perde, kahve ve pencere sahnesini yığın hâlinde bırakmak ya da başka bir sahneyle değiştirmek
 - Metinde geçmemiş bilgisayarı ve sesi `o` ile göstermek
 - Kaynakta olmayan duygu (`içim burkuldu`, `duygulandım`) eklemek
 - Fotoğraflarda ne olduğunu uydurmak

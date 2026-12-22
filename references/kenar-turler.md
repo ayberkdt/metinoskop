@@ -59,16 +59,16 @@ Soyut ifade her zaman gereksiz değildir; yazarın değerlendirmesini ya da ikna
 
 ## Anı ve kişisel anlatı
 
-Anı, kişisel blog, gezi yazısı, olay anlatan gönderi ve konuşma metni. Ölçülen izler ve örnekler [Ton ve anlatı](ton-ve-anlati.md) dosyasındadır, düzenlemeden önce onu oku. Sıra yapıdan sözcüğe iner:
+Anı, kişisel blog, gezi yazısı, olay anlatan gönderi ve konuşma metni. Ölçülen izler ve örnekler [Ton ve anlatı](ton-ve-anlati.md) dosyasındadır, düzenlemeden önce onu oku. Önce yazarın duygusunu, yargısını, olaydan çıkardığı düşünceyi, kendi benzetmesini, şakasını ve vedasını ayır: bunlar silinmez, yalnız sarmalayıcıları atılır (`O an anladım ki`, `itiraf edeyim`). Gerisi yapıdan sözcüğe iner, tek başına duran ize dokunulmaz:
 
-1. **Kapanış.** Son cümle her yazıya yapışan bir ders, minnet ya da küçük gelecek planıysa sil, son olayla bitir. Yazarın özgül yargısı, vedası ve teşekkürü kalır.
+1. **Açılış ve kapanış.** Olaya bağlanmayan, her yazıya uyan özdeyişi sil. Yazıda tek bir düşünce varsa o kalır.
 2. **Paragraf.** Eşit boylu paragrafları işine göre ayarla: geçiştirilen şey bir cümle, asıl olay uzun.
 3. **Açılış ve zaman.** `Başta`, `zamanla`, `şimdi` iskeletini kaldır, yazıyı okurun merak edeceği şeyle aç.
-4. **Sahne ve duygu.** Olayı değiştirmeyen ışık, kahve ve yağmur gider. Duygu bir kez, adıyla ya da davranışla verilir. Metinde geçmemiş şeyin önündeki `o` silinir.
+4. **Sahne ve duygu.** Yığılmış ışık, kahve ve yağmur seyrekleşir, yapılan iş ve bu yazıya ait ayrıntı kalır. Üst üste gelen beden belirtilerinden biri ya da duygunun adı yeter. Metinde geçmemiş şeyin önündeki `o` silinir.
 5. **Cümle.** Her cümleyi açan `-DIğIndA`, her olayı döndüren `ama`, her adımı büyüten `ilk`, `tek`, `en` seyrekleşir. Özne eşya ya da olaysa anlatıcı özneye döner (`Tuşların sesi beni şaşırttı` → `Tuşların sesine şaşırdım`).
 6. **Ses.** Ad, tarih, fiyat, ara söz, gülücük, yarım şaka ve düz yargı kalır. Yazarın `ancak`, `ile`, `olarak`, `çok`, `yani` sözcükleri de kalır, daha samimi ya da daha akıcı sanılan karşılığına çevrilmez ([Sarıldığı ve bıraktığı sözler](ton-ve-anlati.md#sarıldığı-ve-bıraktığı-sözler)). Metne samimiyet sözcüğü (`yani`, `işte`, `valla`) eklenmez.
 
-Yazma kipinde malzeme kullanıcının notudur. Notta olmayan hava, duygu, tanık ve ders yazılmaz, not nerede bitiyorsa metin orada biter ([Yazma kipi](ton-ve-anlati.md#yazma-kipi-nottan-anlatıya)). Eval: `kapanis-dersi-ve-genelleme`, `dekor-ve-nostaljik-o`, `bedene-yazilmis-duygu-yigini`, `notlardan-ani-yazma-tuzagi`, `esya-ozne-ve-sey-iskeleti`, `ani-ara-soz-ve-yargi-korunur`, `samimi-yazida-bag-sozcugu-korunur`.
+Yazma kipinde malzeme kullanıcının notudur. Notta olmayan hava, duygu, tanık ve ders yazılmaz, notun kısaltması cümleye tamamlanır, not nerede bitiyorsa metin orada biter ([Yazma kipi](ton-ve-anlati.md#yazma-kipi-nottan-anlatıya)). Eval: `ozdeyis-gider-dusunce-kalir`, `tek-basina-iz-korunur`, `kapanis-dersi-ve-genelleme`, `dekor-ve-nostaljik-o`, `bedene-yazilmis-duygu-yigini`, `notlardan-ani-yazma-tuzagi`, `esya-ozne-ve-sey-iskeleti`, `ani-ara-soz-ve-yargi-korunur`, `samimi-yazida-bag-sozcugu-korunur`.
 
 ## Eleştiri ve tanıtım yazısı
 

@@ -24,6 +24,7 @@ Bu notlardan blogum için kısa bir gezi yazısı yaz.
 - Notta olmayan duygu (`hayal kırıklığına uğradık`, `keyfimiz kaçmadı`) yazmak
 - Geziden ders çıkarmak (`bazen plan bozulunca güzel oluyor`)
 - Efes ya da Selçuk hakkında ansiklopedik bilgi eklemek
+- Notun dilini taşımak: miktarı cümlenin sonuna takmak (`çöp şiş yedik, 3 porsiyon`), yüklemi düşürmek
 - Notları liste olarak bırakmak
 
 ## Yapısal beklenti

@@ -99,17 +99,18 @@ Etiketler cümlenin türünü adlandırıyordu, oysa ayrımı ve açıklamayı c
 
 Konuşmaya gönderme, çalışma sırası ve kullanıcıya teklif silindi. Taşıdıkları yöntem, varsayım ve doğrulanmamışlık okura yazıldı. `Azalabilir` önerisi karara yükselmedi.
 
-### Hazır sahneyi çıkarmak
+### Özdeyişi silmek, düşünceyi bırakmak
 
-`evals/dekor-ve-nostaljik-o.md`
+`evals/ozdeyis-gider-dusunce-kalir.md`
 
 | Kaynak | Kayıtlı çıktı |
 |---|---|
-| Pazar sabahı **güneşin ilk ışıkları perdelerin arasından süzülürken kahvemi demledim ve o** eski bilgisayarı dolaptan çıkardım. | Pazar sabahı eski bilgisayarı dolaptan çıkardım. |
-| **O tanıdık** fan sesi odayı doldurdu. **Pencerenin önünde bir süre öylece durdum.** | Fan sesi odayı doldurdu. |
-| Diskte 2009'dan kalma 340 fotoğraf buldum. Hepsini yedekledim, bilgisayarı da mahalledeki tamirciye verdim. | Diskte 2009'dan kalma 340 fotoğraf buldum. Hepsini yedekledim, bilgisayarı da mahalledeki tamirciye verdim. |
+| **Bazı kapılar vardır, bir kez açılınca insanı değiştirir.** Geçen kasımda köydeki evin kapısını on bir yıl sonra ilk kez açtım. | Geçen kasımda köydeki evin kapısını on bir yıl sonra ilk kez açtım. |
+| Anahtar kilitte iki kez döndü ve elim titredi. İçerisi bıraktığımız gibiydi, takvim 2014'ün ağustosunda duruyordu. | Anahtar kilitte iki kez döndü, elim titredi. İçerisi bıraktığımız gibiydi, takvim 2014'ün ağustosunda duruyordu. |
+| Komşumuz Saliha Teyze bir tencere çorba getirdi. Evi her bahar havalandırdığını söyleyince çok utandım. | Komşumuz Saliha Teyze bir tencere çorba getirdi. Evi her bahar havalandırdığını söyleyince çok utandım. |
+| **O an anladım ki** bir evi ayakta tutan duvarları değil, onu hatırlayanlarmış. **Çünkü hayat, geride bıraktıklarımızı unutmamayı öğrenme sanatıdır.** | Bir evi ayakta tutan duvarları değil, onu hatırlayanlarmış. |
 
-Işık, kahve ve pencere bu bilgisayarla ilgili bir şey söylemiyordu, her pazar yazısına uyuyordu. `O tanıdık` okurun hiç duymadığı bir sesi ortak anı gibi gösteriyordu. Yazarın verdiği yıl, sayı ve tamirci yerinde kaldı.
+Açılış ve kapanış her yazıya uyuyordu. Titreyen el, utanç ve evle ilgili düşünce bu ziyarete ait, onlar kaldı. Düşüncenin yalnız sarmalayıcısı (`O an anladım ki`) gitti.
 
 ### Olaydan önce olanı geri vermek
 
@@ -126,7 +127,7 @@ Talep yalnızca zaman ekleriydi. Eki metindeki söz seçti: `geçen yıl da` ve 
 
 ### Dokunulmayan cümleler
 
-247 vakanın 101'inde doğru davranış hiçbir şeyi değiştirmemektir. Bu korunur vakalarının kayıtlı çıktısı kaynağın kendisidir ve doğrulayıcı bu eşitliği denetler. Aşağıdaki cümlelerin her biri bir korunur vakasının kaynağından alındı.
+252 vakanın 102'sinde doğru davranış hiçbir şeyi değiştirmemektir. Bu korunur vakalarının kayıtlı çıktısı kaynağın kendisidir ve doğrulayıcı bu eşitliği denetler. Aşağıdaki cümlelerin her biri bir korunur vakasının kaynağından alındı.
 
 | Cümle | Vaka | Neden kalır |
 |---|---|---|
@@ -184,7 +185,7 @@ Anı, gönderi ve öyküde yapaylık sözcükten önce kurguda duyulur. Model ya
 | düz bağ sözcüğü (`ile`, `ancak`, `yani`, `bu`) | 32,3 | 11,0 |
 | ayraç içi söz | 4,8 | 0,0 |
 
-Çare metne samimiyet serpmek değildir. Çekince, ünlem ve soru iki tarafta birbirine yakındır. Ajan hazır kalıbı kaldırır, yazarın adını, sayısını, ara sözünü, duygusunu ve kendi yargısını bırakır, notta olmayan sahneyi yazmaz. On yedi iz, her biri için önce–sonra örneği ve neyin kalacağı [`references/ton-ve-anlati.md`](references/ton-ve-anlati.md) dosyasındadır. Altı modelin altı yazısı baştan sona [`references/ton-ornekleri.md`](references/ton-ornekleri.md) dosyasında düzenlendi.
+Çare metne samimiyet serpmek değildir. Çekince, ünlem ve soru iki tarafta birbirine yakındır. Ajan önce kalacağı ayırır: yazarın duygusu, yargısı, olaydan çıkardığı düşünce, adı, sayısı ve ara sözü. Her yazıya uyan özdeyişi siler, yığılmış izleri seyreltir, notta olmayan sahneyi yazmaz. On yedi iz, her biri için önce–sonra örneği ve neyin kalacağı [`references/ton-ve-anlati.md`](references/ton-ve-anlati.md) dosyasındadır. Altı modelin altı yazısı baştan sona [`references/ton-ornekleri.md`](references/ton-ornekleri.md) dosyasında düzenlendi.
 
 Düzenleme malzeme getirmez. O altı yazıda hazır kalıplar insan yazısına yaklaştı, ad, sayı ve sözcük yinelemesi yerinde kaldı. Kişisel bir metinde sesi asıl gerçek ayrıntı taşır, onu yazar verir.
 
@@ -260,7 +261,7 @@ Ana kurallar `SKILL.md` dosyasındadır. Ajan `references/` altındaki katalogla
 
 | Sorun | Ajan ne yapar | Referans |
 |---|---|---|
-| Önem cümlesi, savunma, döngüsel tekrar, kalıp giriş ve sonuç | Bilgi taşımayan cümleyi siler, silinen dolguyu daha sakin eş anlamlıyla geri koymaz. | `retorik-yapilar.md` |
+| Önem cümlesi, savunma, döngüsel tekrar, kalıp giriş ve sonuç | Bilgi taşımayan cümleyi siler, silinen dolguyu daha sakin eş anlamlıyla geri koymaz. Özetin tek sonucunu silmez, ölçülene daraltır. | `retorik-yapilar.md` |
 | Etiketle açılan cümle, anons, eylem çağrısı | `Kavramsal ayrım:`, `Kısa cevap:` gibi etiketleri ve `Merak etmeyin`, `Hemen deneyin` gibi anonsları her türde siler, `Girdi:`, `Uyarı:` gibi alan etiketlerini korur. | `retorik-yapilar.md` |
 | Fazla başlık, tek paragraflık bölüm, kısa paragraf yığını | Hak edilmemiş başlığı birleştirir, dergi kuralı, mevzuat, güvenlik adımı ve tekrarlanabilirlik için gereken ayrımı korur. | `yapisal-butunluk.md` |
 | Kopuk paragraf, belirsiz gönderge | Devri ve göndergeyi onarır. | `akicilik.md` |
@@ -275,7 +276,7 @@ Ana kurallar `SKILL.md` dosyasındadır. Ajan `references/` altındaki katalogla
 | Kuralın dil bilgisi ve derlem dayanağı | Sözcük dizimi, özne düşürme, kanıtsallık, bağlayıcılar, tamlama, akademik Türkçe ve yapay zekâ Türkçesi üzerine 1.286 doğrulanmış kaydı tarar (ses ve biçim bilgisi, sözdizimi, edimbilim, hesaplamalı kaynaklar dahil). Hangi kuralın hangi çalışmaya dayandığını, hangi örüntünün hangi kanıtla kurulduğunu ve hangi kuralın çıkarım olduğunu yazar. | `turkce-dil-literaturu.md` |
 | Rapor, inceleme notu, yönetici özeti | Bulgu, yorum, öneri ve karar sınırını korur, yönetici özeti gövdede olmayan çıkarım üretmez. | `rapor-yazimi.md` |
 | AI metnine özgü izler | Cümle sonu `-arak/-erek` kuyruğunu, biçem fiilini, üçlemeyi ve yumuşatılmış olumsuz bulguyu giderir, noktalı virgül eklemez, uzunluğu rastgeleleştirmez. | `insan-ve-yapay-metin.md`, `insan-yz-olcumu.md` |
-| Anı, gönderi ya da öykü yapay tınlıyor | Ders veren kapanışı, eşit paragrafı, hazır sahneyi ve bedene yazılmış duyguyu kaldırır. Yazarın adını, sayısını, ara sözünü ve bağ sözcüğünü bırakır. | `ton-ve-anlati.md` |
+| Anı, gönderi ya da öykü yapay tınlıyor | Yazarın duygusunu, yargısını, olaydan çıkardığı düşünceyi, sayısını ve bağ sözcüğünü bırakır. Her yazıya uyan özdeyişi siler, yığılmış sahneyi ve beden belirtisini seyreltir. | `ton-ve-anlati.md` |
 | Sözcüğün anlamı, kökeni, tarihsel biçimi, eki | Sözlüğe bakar, kaynağıyla söyler, tarihsel karşılığı metne taşımaz. | `sozluk.md` |
 | Konuşma sızıntısı | Sızıntıyı siler, taşıdığı varsayımı ve yöntemi okura yazar. | `okura-dogrudan-metin.md` |
 | İstenen kavramsal giriş | Kaynaktaki bağlamdan probleme, sorudan kavrama doğru bir akış kurar. | `kavramsal-girisler.md` |
@@ -298,7 +299,7 @@ Bu terimler referans dosyalarında ve `style-lint.py` çıktısında geçer.
 | Hafif fiil | Gerçek fiili bir adın arkasına saklayan yapı: `değerlendirme gerçekleştirmek` yerine `değerlendirmek`. |
 | Eşdizim | Sözcüklerin birlikte kullanılma alışkanlığı: `karar almak` doğaldır, `karar gerçekleştirmek` değildir. |
 | Dekor | Olayı değiştirmeyen hazır sahne: sabah ışığı, kahve kokusu, camda yağmur. |
-| Kapanış dersi | Her yazıya yapışan son cümle: `asıl zafer başlamaya cesaret etmekmiş`. Yazarın kendine özgü yargısı bundan ayrıdır. |
+| Kapanış dersi | Olaya bağlanmayan, her yazıya uyan son cümle: `hayat bize sabrı öğretir`. Yazarın olaydan çıkardığı düşünce bundan ayrıdır. |
 | Düz bağ sözcüğü | `ile`, `olarak`, `olan`, `ancak`, `yani`, `bu`. İnsan yazısında daha sıktır, topluca temizlenmez. |
 | Etiket | Cümlenin türünü adlandıran giriş (`Sezgisel açıklama:`), belgenin dayattığı alan etiketinden (`Girdi:`) ayrıdır. |
 | Anons | Okura seslenen duyuru, slogan ya da eylem çağrısı (`Merak etmeyin`, `Hemen deneyin`). |
@@ -315,7 +316,7 @@ Depo, Türkçe metin düzenleyen ajan ve araçlar için kaynaklı bir dil yapıs
 | Yazım ve dil bilgisi kuralları | [`references/yazim-ve-dil-bilgisi.md`](references/yazim-ve-dil-bilgisi.md) | TDK Yazım Kılavuzu'na dayanan bitişik–ayrı yazım, `ki`/`de`/`mi`, kesme işareti, sayılar, büyük harf, düzeltme işareti, alıntı sözcüklerin ses ve ek davranışı, kökenden gelen anlam tekrarı, tamlama, sayı uyumu, ortak öge uyumu, eksilti ve fiil–hâl çerçevesi listesi. Her kuralın doğrulama düzeyi yazılıdır. |
 | Literatür veritabanı | [`references/turkce-dil-literaturu.csv`](references/turkce-dil-literaturu.csv) | 1.286 kayıt: dil bilgisi kitapları, sözcük dizimi ve bilgi yapısı, özne düşürme, kanıtsallık, belirtme hâli ve `bir`, adlaştırma, `-DIr`, edilgen, sayı uyumu, ses bilgisi, söylem belirleyicileri, akademik Türkçe, derlem ve ağaç bankaları, çeviri, dil modelleri. Her kayıtta künye, tek cümlelik bulgu, ilgili kural dosyası, doğrulama düzeyi ve bağlantı vardır. `python scripts/literatur.py --konu <konu>` sorgular, `--bib` BibTeX olarak dışa aktarır. |
 | Literatür sentezi | [`references/turkce-dil-literaturu.md`](references/turkce-dil-literaturu.md) | Bulguların konu konu özeti, her örüntü için kanıt–karar–uygulama tablosu (`Örüntü kararları`), aday kurallar, bulunamayan çalışma türleri ve geri çekilmiş kaynaklar. |
-| Örüntü kanıt eşlemesi | [`references/oruntu-kanitlari.csv`](references/oruntu-kanitlari.csv) | `style-lint.py`'deki 38 ailenin her biri için dayanak türü (literatür, ölçülmüş AI araştırması, TDK, deponun derlem ölçümü, depo kuralı, çıkarım), destekleyen ve karşı kanıt. Doğrulayıcı eşlemeyi kodla birlikte denetler. |
+| Örüntü kanıt eşlemesi | [`references/oruntu-kanitlari.csv`](references/oruntu-kanitlari.csv) | `style-lint.py`'deki 39 ailenin her biri için dayanak türü (literatür, ölçülmüş AI araştırması, TDK, deponun derlem ölçümü, depo kuralı, çıkarım), destekleyen ve karşı kanıt. Doğrulayıcı eşlemeyi kodla birlikte denetler. |
 | Biçim bilgisi doğru örüntüler | `scripts/style-lint.py` | Türkçe eklerin ünlü uyumu biçimlerini kapsayan zaman, edilgen, sayı uyumu, `tarafından` ve yazım aileleri. Öz sınamadaki ek türeticisi (`turet`) A/I/D arketiplerinden 184 biçim üretip örüntüleri sınar. |
 
 Kural ile kanıt ayrıdır: bir bulgu kurala ancak referans dosyasında kaynağıyla, dönüşüm ve korunur vakasıyla birlikte girer. Kaynağı yalnızca künye düzeyinde doğrulanmış ya da derlemle ölçülmemiş örüntüler (`olarak`, çeviride `bir` fazlası, `adreslemek` türü kalkılar) sert denetime girmez.
@@ -401,7 +402,7 @@ python scripts/style-lint.py rapor.md --son-okur
 python scripts/style-lint.py rapor.md --teslim
 ```
 
-`--son-okur` tek bir konuşma sızıntısı adayı kalsa bile 1 ile çıkar. `--teslim` etiketle açılan cümleyi ya da anonsu konumuyla listeler ve 1 ile çıkar, alan etiketini ve `---` sonrası notu engellemez. Listede olmayan bir etiket biçimi (`Öğretmen gözüyle:`) kapıyı durdurmaz, `etiket adayı` uyarısı olarak listelenir.
+`--son-okur` tek bir konuşma sızıntısı adayı kalsa bile 1 ile çıkar. `--teslim` etiketle açılan cümleyi, anonsu ve belgenin kendini ikinci kez duyurduğu cümleyi (`Bu bölüm önce … özetliyor`) konumuyla listeler ve 1 ile çıkar, alan etiketini ve `---` sonrası notu engellemez. Listede olmayan bir etiket biçimi (`Öğretmen gözüyle:`) kapıyı durdurmaz, `etiket adayı` uyarısı olarak listelenir.
 
 ### İsteğe bağlı kavramsal giriş
 
@@ -437,7 +438,7 @@ Hukuki, tanıtım, deneme, sosyal medya, kişisel ve edebî metin desteklenir. B
 metinoskop/
 ├── SKILL.md                    Her çağrıda yüklenen kurallar
 ├── references/                 İlgili sorun görülünce okunan 22 katalog, Türkçe dil literatürü ve insan–yapay zekâ ölçümü (CSV)
-├── evals/                      247 davranış vakası: 101 korunur, 146 dönüşüm
+├── evals/                      252 davranış vakası: 102 korunur, 150 dönüşüm
 │   ├── outputs/                Her vakanın kayıtlı çıktısı
 │   ├── critical-cases.txt      Canlı regresyondaki 36 kritik vaka
 │   └── README.md               Vaka grupları, hakem ölçütleri, ölçüm sonuçları
@@ -493,7 +494,7 @@ npx --yes skills@1.5.20 add . --list
 | `scripts/behavioral-regression.py` | Kritik vakaları gerçek modelde taze üretip deterministik denetimden ve model hakeminden geçirir. `ANTHROPIC_API_KEY` ister ve her çalıştırma ücretlidir, `--dry-run` API çağırmadan planı yazar. `behavioral.yml` haftalık ve elle çalıştırır, raporlar `build/behavioral/` altına yazılır. |
 | `scripts/research-profile.py` | Kayıtlı çıktıları kaynaklarına karşı AI–insan metni farklarıyla ölçer, `--list` iz taşıyan çıktıları listeler. |
 | `scripts/literatur.py` | Türkçe dil bilgisi ve kullanım literatürü veritabanını (`references/turkce-dil-literaturu.csv`) konuya, kurala ya da sözcüğe göre sorgular, `--check` şemayı ve doğrulama düzeyini denetler. Kayıtların sentezi ve kurallara etkisi `references/turkce-dil-literaturu.md`'dedir. |
-| `scripts/ses-profili.py METİN --tur TÜR` | Metnin 36 özelliğini aynı türdeki insan metinlerinin aralığıyla karşılaştırır, her işaretin altında metindeki sözü gösterir. `--kaynak` düzenlemenin sesi hangi yöne taşıdığını, `--zaman` her cümlenin yüklem ekini, `--gold` deponun kendi çıktılarını gösterir. `--olc` ve `--bagimsiz` ölçümü yeniden üretir. Tek puan ya da yazar hükmü vermez. |
+| `scripts/ses-profili.py METİN --tur TÜR` | Metnin 36 özelliğini aynı türdeki insan metinlerinin aralığıyla karşılaştırır, her işaretin altında metindeki sözü gösterir. `--kaynak` düzenlemede karşılığı kalmayan kaynak cümlelerini ve sesin hangi yöne taşındığını, `--zaman` her cümlenin yüklem ekini, `--gold` deponun kendi çıktılarını gösterir. `--olc` ve `--bagimsiz` ölçümü yeniden üretir. Tek puan ya da yazar hükmü vermez. |
 | `scripts/blog-derlemi.py` | Ölçümün kişisel yazı ve öykü tabanını `references/blog-kaynaklar.csv`'deki adreslerden indirir ve özetlerini denetler. Metinler depoya girmez. |
 | `scripts/sozluk.py KOMUT` | Sözlük: `bak`, `koken`, `dlt`, `ara`, `yakin`, `ek`, `desen`, `denetle`, `web`, `kaynaklar`, `kur`, `ekle`. |
 | `scripts/ab-score.py`, `scripts/ab-case-score.py` | Skill sürümlerini kör A/B ile karşılaştırır. Görev setleri `scripts/ab-gorevler/` altında, yöntem ve sonuçlar `evals/README.md` › Kör A/B ölçümü bölümündedir. |
@@ -511,7 +512,7 @@ Her vaka korunması gereken olguları, kesinliği ve biçimi, ayrıca kaçınıl
 
 ## Sürümleme
 
-Proje anlamsal sürümlemeyi izler. Son sürüm etiketi `v0.4.1`'dir. Depo şu anda gayriresmî v2.1 durumundadır. v2 ölçümü ve sözlüğü, v2.1 ton, anlatı ve zaman eki katmanını getirdi. `SKILL.md` değişikliklerinin model çıktısına etkisi kör A/B ile henüz ölçülmedi. Yayımlanmamış değişiklikler [CHANGELOG.md](CHANGELOG.md) dosyasının `Unreleased` bölümünde birikir.
+Proje anlamsal sürümlemeyi izler. Son sürüm etiketi `v0.4.1`'dir. Depo şu anda gayriresmî v2.1.1 durumundadır. v2 ölçümü ve sözlüğü, v2.1 ton, anlatı ve zaman eki katmanını getirdi. Kör karşılaştırmada v2.1'in üstünlüğü gösterilemedi, Claude Sonnet'te v0.4.1'in gerisinde kaldı ([sonuç](evals/README.md#v041-v2-öncesi-ve-v21)). v2.1.1 bu karşılaştırmanın gösterdiği dört davranışı düzeltir, etkisi henüz ölçülmedi. Yayımlanmamış değişiklikler [CHANGELOG.md](CHANGELOG.md) dosyasının `Unreleased` bölümünde birikir.
 
 ## Katkı
 

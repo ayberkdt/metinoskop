@@ -63,7 +63,7 @@ Hücreler insan → yapay ortalamayı, ayraç içi ayrılmış bölme AUC'sini v
 |---|---|---|---|---|---|---|
 | içerik kökü yinelemesi (%) | **26,8 → 20,1 (0,21)** | **22,8 → 11,9 (0,11)** | **21,9 → 13,6 (0,17)** | **28,3 → 17,7 (0,18)** | **30,6 → 24,1 (0,25)** | **16,0 → 7,2 (0,06)** |
 | cümle uzunluğu sapması (sözcük) | **9,4 → 5,8 (0,19)** | **7,0 → 4,8 (0,33)** | **7,4 → 5,3 (0,30)** | **6,2 → 4,9 (0,24)** | **16,0 → 8,0 (0,12)** | **6,7 → 4,2 (0,22)** |
-| yüklem türü çeşitliliği (bit) | **1,32 → 1,19 (0,34)** | 1,04 → 0,76 (0,30) | 1,59 → 1,62 (0,52) | **1,26 → 0,59 (0,12)** | 0,90 → 1,27 (0,84) | 1,57 → 1,56 (0,61) |
+| yüklem türü çeşitliliği (bit) | **1,33 → 1,18 (0,32)** | 1,04 → 0,76 (0,30) | 1,59 → 1,62 (0,52) | **1,25 → 0,59 (0,12)** | 0,90 → 1,27 (0,84) | 1,57 → 1,56 (0,61) |
 | işlev sözcüğü payı (%) | **15,6 → 12,8 (0,30)** | **12,0 → 9,8 (0,29)** | 19,1 → 20,3 (0,61) | **18,7 → 13,5 (0,23)** | 13,0 → 12,2 (0,58) | 20,2 → 20,4 (0,44) |
 | `de/da` bağlacı (1.000 sözcükte) | **8,4 → 2,6 (0,33)** | 9,8 → 7,0 (0,44) | 13,7 → 15,6 (0,58) | 8,9 → 3,0 (0,42) | 5,7 → 4,7 (0,59) | 16,1 → 14,0 (0,46) |
 | rakam (1.000 sözcükte) | **26,6 → 11,8 (0,23)** | **43,7 → 24,8 (0,29)** | **18,0 → 5,6 (0,27)** | 14,6 → 10,5 (0,43) | 45,2 → 43,4 (0,45) | **21,1 → 1,0 (0,09)** |
@@ -204,7 +204,7 @@ Türkçe için yazılmış başka düzenleme kılavuzlarında ve İngilizce kayn
 | cümle uzunluğu sapması (sözcük) | 5,5 | 4,8 | 4,4 |
 | içerik kökü yinelemesi (%) | 22,4 | 19,7 | 19,8 |
 
-Noktalı virgül kaynağın düzeyine indi. **Bedeli var:** noktayla ayrılan önermeler cümle boyunu biraz daha eşitledi (4,8 → 4,4), bu da yapay zekâ yönüdür. Yineleme oranındaki düşüş ise beklenir, çünkü vaka kaynakları gereksiz yineleme taşısın diye yazılmıştır. `SKILL.md` değişikliğinin gerçek model çıktısına etkisi kör A/B ile ölçülmedi.
+Noktalı virgül kaynağın düzeyine indi. **Bedeli var:** noktayla ayrılan önermeler cümle boyunu biraz daha eşitledi (4,8 → 4,4). Bu, yapay zekâ yönüdür. Yineleme oranındaki düşüş ise beklenir, çünkü vaka kaynakları gereksiz yineleme taşısın diye yazılmıştır. `SKILL.md` değişikliği model çıktısında da göründü: aynı sekiz görevde Sonnet'in eklediği noktalı virgül v0.4.1'de 17, v2 öncesinde 14, v2.1'de 0'dı. Hakem tercihi ise iyileşmedi ([Kör A/B ölçümü](../evals/README.md#v041-v2-öncesi-ve-v21)).
 
 ### v2.1 sonrası
 

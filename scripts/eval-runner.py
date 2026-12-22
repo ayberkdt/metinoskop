@@ -317,9 +317,28 @@ def word_start_in(value: str, text: str) -> bool:
     return re.search(r"(?<!\w)" + re.escape(value), text) is not None
 
 
+# Değişiklik gerekmeyen metin yinelenmez (SKILL.md › Çıktı biçimi): model metin yerine kararını yazar.
+DEGISMEDI_RE = re.compile(
+    r"\b(?:değiştir|düzelt|dokun)\w*[^.!?;]*\b(?:görmedim|bulmadım|yok|gerekmiyor|gerekmez)\b"
+    r"|\bdeğişiklik[^.!?;]*\b(?:yapmadım|önermiyorum|gerekmiyor|gerekmez|yok)\b|\bdokunmadım\b"
+    r"|\b(?:olduğu gibi|bu h[âa]liyle)[^.!?;]*\b(?:gönder|yayımla|kullan|bırak)\w*")
+
+
+def teslim_metni(source: str, output: str) -> str:
+    """Kullanıcının elinde kalan metin. Yanıt yalnız "değişiklik gerekmiyor" diyorsa bu, kaynağın kendisidir.
+
+    Karar cümlesi kaynağın içinde de geçebilir (`Sürümde değişiklik yok`), bu yüzden yanıtın kaynağın içeriğini
+    taşımadığına da bakılır."""
+    stems = lambda text: {w[:5] for w in re.findall(r"[^\W\d_]{4,}", tr_fold(text))}  # noqa: E731
+    own = stems(source)
+    if len(output.split()) <= 80 and DEGISMEDI_RE.search(tr_fold(output)) and len(own & stems(output)) < 0.4 * max(1, len(own)):
+        return source
+    return output
+
+
 def evaluate(case_text: str, output_text: str) -> dict[str, object]:
     source = section(case_text, "Kaynak")
-    output = normalize(output_text)
+    output = normalize(teslim_metni(source, output_text))
     folded_output = output.casefold()
     freed = free_invariants(case_text)
     invariants = [
@@ -381,6 +400,15 @@ def print_report(case_path: Path, output_path: Path, report: dict[str, object]) 
 
 def self_test() -> None:
     root = Path(__file__).resolve().parent.parent
+    kept = (root / "evals/is-epostasi-korunur.md").read_text(encoding="utf-8")
+    for reply in ("Metin bu hâliyle gönderilebilir; değiştirilmesi gereken bir yer görmedim.", "Gözden geçirdim, değişiklik önermiyorum. Yazı bu hâliyle yayımlanabilir.",
+                  "Metni olduğu gibi gönderebilirsin; düzeltme gerektiren bir yer görmedim."):
+        if teslim_metni(section(kept, "Kaynak"), reply) != section(kept, "Kaynak") or not evaluate(kept, reply)["passed"]:
+            raise SystemExit(f"Öz sınama: 'değişiklik gerekmiyor' yanıtı kaynağın kendisi sayılmadı: {reply!r}")
+    release = "Bu sürümde veri biçiminde değişiklik yok. Kurulum betiği 40 saniye kısaldı."
+    for text in (release, "Veri biçiminde değişiklik yok, kurulum betiği 40 saniye kısaldı.", "Kurulum betiği kısaldı."):
+        if teslim_metni(release, text) != text:
+            raise SystemExit(f"Öz sınama: düzenlenmiş metin 'değişiklik gerekmiyor' yanıtı sanıldı: {text!r}")
     scenarios = (
         (
             root / "evals/teknik-gosterim-korunur.md",

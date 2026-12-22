@@ -30,6 +30,8 @@ Kurallar [Türlere göre ton](#türlere-göre-ton) bölümünde biter. Ondan son
 
 **Model samimi yazarken yazı dilinden kaçar.** `İle`, `ancak`, `yani` neredeyse kaybolur, `olarak` ile `olan` yarıya iner, yerlerini `şey`, `bile`, `sanki`, `bazen` alır. İnsan aynı yazıda ikisini karıştırır. Bu karışıklık düzeltilecek bir kusur değildir.
 
+**Önce kalacağı seç, sonra seyrelt.** Yazarın duygusu, yargısı, olaydan çıkardığı düşünce, kendi benzetmesi ve şakası kalır, yalnız sarmalayıcısı atılır (`O an anladım ki`, `itiraf edeyim`, `Şimdi geriye dönüp baktığımda`). Olaya bağlanmayan, her yazıya uyan özdeyiş silinir. Öteki izler tek başınaysa yerinde durur, yığıldıkları yerde seyrekleşir. v2.1 izleri tek tek sildiriyordu, kör karşılaştırmada Claude Sonnet'in blog düzenlemesi öteki sürümlere kaybetti ([İzleri silerken giden ses](#izleri-silerken-giden-ses)).
+
 **Çare samimiyet eklemek değildir.** Çekince, övgü, soru ve ünlem iki tarafta aynı sıklıktadır, metne `işte` serpmek insan sesi vermez. `Meğer` ile `kahve`yi silmek de yetmez: paragraflar eşit, son cümle ders ise metin aynı tınlar. Düzenleme bu yüzden yapıdan sözcüğe iner: kapanış, paragraf ağırlığı, zaman şeridi, sahne ve duygu, sonra cümle, en son sözcük.
 
 Buradaki her iz insan metninde de vardır. Ölçüt yığılmadır: üç dört iz aynı yazıda birleşiyorsa ton hazır kalıptan geliyordur.
@@ -48,42 +50,43 @@ Buradaki her iz insan metninde de vardır. Ölçüt yığılmadır: üç dört i
 
 **Sonra**
 
-> Uzun süredir erteliyordum, geçen hafta sonu ilk kez tek başıma kampa gittim. Sabah erken yola çıktım, heyecanlıydım.
+> Uzun süredir erteliyordum, geçen hafta sonu ilk kez tek başıma kampa gittim. Sabah erken yola çıktım, içimde tuhaf bir heyecan vardı.
 >
-> Çadırı üçüncü denemede kurabildim. İlkinde direkler devrildi, ikincisinde ip koptu.
+> Çadırı kurarken ellerim titriyordu. İlk denemede direkler devrildi, ikincisinde ip koptu, üçüncüsünde çadır ayakta kaldı.
 >
-> Akşam ateşin başına oturdum. Şehirde bu sessizliği hiç duymamıştım.
+> Akşam ateşin başına oturdum, yıldızlar sanki başımın hemen üstündeydi. Şehirde bu sessizliği hiç duymamıştım. İnsan yalnız kalmaktan değil, kendini dinlemekten korkuyormuş.
 
-| Metinde | İz |
+| Metinde | Ne oldu |
 |---|---|
-| Dört eşit paragraf | [Eşit paragraflar](#eşit-paragraflar) |
-| `ertelediğim bir şeyi yaptım`, `Şimdi geriye dönüp baktığımda` | [Zaman şeridi](#zaman-şeridi) |
-| `Sabahın ilk ışıklarıyla`, `Yıldızlar sanki` | [Dekor](#dekor) |
-| `beni sessiz bir orman karşıladı`, `o gecenin bana çok şey öğrettiğini` | [Eşya konuşur, anlatıcı dinler](#eşya-konuşur-anlatıcı-dinler) |
-| `içimde tuhaf bir heyecan`, `ellerim titriyordu` | [Duygu bedende](#duygu-bedende): adı konmuş duygu kaldı, belirti gitti |
-| `çıktığımda`, `vardığımda`, `başladığımda`, `olduğunda` | [Her cümle bir ulaçla açılıyor](#her-cümle-bir-ulaçla-açılıyor) |
-| `O an fark ettim ki` | [Nostaljik `o`](#nostaljik-o) ve [Aydınlanma](#aydınlanma) |
-| `Meğer insan … değil, … korkuyormuş` | [Kapanış dersi](#kapanış-dersi) |
+| dört eşit paragraf | üçe indi, çadır bölümü kısaldı ([Eşit paragraflar](#eşit-paragraflar)) |
+| `ertelediğim bir şeyi yaptım`, `Şimdi geriye dönüp baktığımda` | iskelet gitti, erteleme bilgisi kaldı ([Zaman şeridi](#zaman-şeridi)) |
+| `Sabahın ilk ışıklarıyla`, `beni sessiz bir orman karşıladı`, yıldızlar | üç sahneden biri kaldı ([Dekor](#dekor), [Eşya konuşur, anlatıcı dinler](#eşya-konuşur-anlatıcı-dinler)) |
+| `içimde tuhaf bir heyecan`, `ellerim titriyordu` | ikisi de kaldı: biri duygu, biri tek belirti ([Duygu bedende](#duygu-bedende)) |
+| `çıktığımda`, `vardığımda`, `başladığımda`, `olduğunda` | gitti ([Her cümle bir ulaçla açılıyor](#her-cümle-bir-ulaçla-açılıyor)) |
+| `O an fark ettim ki`, `o gecenin bana çok şey öğrettiğini görüyorum`, `Meğer` | gitti: düşüncenin sarmalayıcısı ([Aydınlanma](#aydınlanma), [Nostaljik `o`](#nostaljik-o)) |
+| `yalnız kalmaktan değil, kendini dinlemekten korkuyormuş` | kaldı: yazının tek düşüncesi ([Kapanış dersi](#kapanış-dersi)) |
 
-Olaylar, sıraları, erteleme, heyecan ve yazarın sessizlik gözlemi yerinde. Giden sözler (`sessiz bir orman`, yıldızlar, son paragraf) her kamp yazısına uyuyor, bu kampa ait bir şey söylemiyordu. Altı uzun örnek: [Ton örnekleri](ton-ornekleri.md).
+Son düşünce de silinseydi geriye olay dökümü kalırdı. Altı uzun örnek: [Ton örnekleri](ton-ornekleri.md).
 
 ## Anlatıda on yedi iz
 
-Sıra, düzenleme sırasıdır: yapı, sahne ve duygu, cümle ve vurgu, içerik ve ses. Her izde neyin **kalacağı** da yazılıdır.
+Sıra, düzenleme sırasıdır: yapı, sahne ve duygu, cümle ve vurgu, içerik ve ses. Her izde neyin **kalacağı** da yazılıdır. Metinde tek başına duran iz düzeltilmez.
 
 ### Kapanış dersi
 
 Son üç cümlede ders ya da genelleme sözü insan yazılarının %28'inde, yapay yazıların %67'sinde geçiyor. Yapay kapanış dört yoldan gelir: `Bazen` ya da `insan` ile kurulan genelleme, `Meğer X, Y'ymiş` buluşu, `X değil, Y` ile kendini yeniden tanımlama, bir de küçük gelecek planı (`Bakalım`, `Şimdi sırada`). İnsan yazısı çoğu kez son olguyla, bağlantıyla, notla ya da soruyla biter. %23'ünün sonunda veda, teşekkür ya da okura çağrı vardır (yapayda %8).
 
+Yazarın bu olaydan çıkardığı düşünce yalın sözle kalır. Sarmalayıcısı, hayat ya da insan hakkındaki ikinci genelleme ve olaya bağlanmayan açılış özdeyişi (`Bazı kararlar vardır, insanı değiştirir`) gider.
+
 **Önce**
 
-> Yarışı 52 dakikada bitirdim. Madalyamı alıp kenara oturdum. O an anladım ki asıl zafer bitiş çizgisini geçmek değil, başlamaya cesaret etmekmiş. Şimdi geriye dönüp baktığımda her adımın bana sabrı öğrettiğini görüyorum.
+> Kursu bitirdim, sertifikam çekmecede duruyor. O an anladım ki asıl kazanç belge değil, altı ay boyunca her salı evden çıkabilmekmiş. Şimdi geriye dönüp baktığımda hayatın bize sabrı küçük adımlarla öğrettiğini görüyorum.
 
 **Sonra**
 
-> Yarışı 52 dakikada bitirdim. Madalyamı alıp kenara oturdum.
+> Kursu bitirdim, sertifikam çekmecede duruyor. Asıl kazancım belge değil, altı ay boyunca her salı evden çıkabilmek oldu.
 
-Silinen iki cümle bu yarışa ait bir şey söylemiyor, her yarışa yapışır. **Kalır:** yazarın kendine özgü yargısı (`Bir daha asfaltta koşmam, dizim üç gün şişti`), kendi vedası ve teşekkürü. Ayrım [Görüş ambalajı](turkce-oruntuler.md#görüş-ambalajı) bölümündeki testtir: ders başka bir yazıya da yapışıyor mu?
+İlk düşünce bu kursa ait, ikincisi her yazıya olduğu gibi taşınabilir ([Görüş ambalajı](turkce-oruntuler.md#görüş-ambalajı)). **Kalır:** yazarın yargısı (`Bir daha asfaltta koşmam, dizim üç gün şişti`), olaya tam oturan atasözü, kendi vedası ve teşekkürü. Düşüncenin olaya bağlı olup olmadığından emin değilsen silme.
 
 ### Eşit paragraflar
 
@@ -115,9 +118,9 @@ Sahne ve duyu sözcüğü 1.000 sözcükte 4,8'den 32,8'e çıkıyor. İlk 174 s
 
 **Sonra**
 
-> Sabah hata günlüğünü açtım. Bağlantı her gece 03.10'da kopuyordu.
+> Sabah kahvemi demleyip hata günlüğünü açtım. Bağlantı her gece 03.10'da kopuyordu.
 
-Test: ayrıntı çıkınca olay, kişi ya da yazarın tavrı değişiyor mu? **Kalır:** yalnız bu yazıya ait ayrıntı (`annemin sapı kırık cezvesi`), olayı etkileyen hava ve yer, edebî metnin kurduğu atmosfer.
+Yapılan iş kaldı, ışık ile yağmur gitti. Test: ayrıntı çıkınca olay, kişi ya da yazarın tavrı değişiyor mu? **Kalır:** yalnız bu yazıya ait ayrıntı (`annemin sapı kırık cezvesi`), olayı etkileyen hava ve yer, edebî metnin kurduğu atmosfer.
 
 ### Nostaljik `o`
 
@@ -145,7 +148,7 @@ Test: ayrıntı çıkınca olay, kişi ya da yazarın tavrı değişiyor mu? **K
 
 > Adımı okuduklarında ellerim titredi. Sahneye çıktım.
 
-Bir belirti yeter. Kaynak duygunun adını veriyorsa (`korktum`) ad kalır ve bedene çevrilmez. **Yapma:** kaynakta adı olmayan duyguya ad koymak, yazarın söylediği duyguyu nötrlemek.
+Bir belirti yeter, metinde zaten tek belirti varsa dokunulmaz. Kaynak duygunun adını veriyorsa (`korktum`) ad kalır ve bedene çevrilmez. **Yapma:** kaynakta adı olmayan duyguya ad koymak, yazarın söylediği duyguyu nötrlemek.
 
 ### Aydınlanma
 
@@ -307,16 +310,28 @@ Bu iz için kural korumadır. Düzenlerken şunu "dağınıklık" sayma:
 
 ### İzleri silerken giden ses
 
-Kalıbı silmek tek başına insan sesi vermez, geriye daha düz bir yapay metin kalabilir. Deponun kendi düzenlemelerinde bile ([gold denetimi](insan-yz-olcumu.md#v21-sonrası)) yineleme, cümle boyu sapması ve bağ sözcüğü kaynağın altına iner. Şu dördü kalıpla birlikte gider:
+Kalıbı silmek tek başına insan sesi vermez, geriye daha düz bir metin kalabilir. Kör karşılaştırma bunu gösterdi (22 Aralık 2026). Claude Sonnet aynı blog yazısını üç `SKILL.md` sürümüyle dörder kez düzenledi, sürümü bilmeyen Claude Opus çiftleri karşılaştırdı.
+
+| Düzenlemede | v0.4.1 ve v2 öncesi (8 metin) | v2.1 (4 metin) |
+|---|---|---|
+| açılış ve kapanış özdeyişi silindi | 8 | 4 |
+| yazarın duygu cümlesi kaldı | 8 | 0 |
+| olaydan çıkan düşünce kaldı | 6 | 0 |
+| kaynaktan kalan sözcük | %73–84 | %54–68 |
+| hakemin seçtiği (8 karşılaştırma) | 8 | 0 |
+
+Tek metin sınandı ve insan okur yoktu, bu yüzden oranlar eşik değildir ([Kör A/B ölçümü](../evals/README.md#v041-v2-öncesi-ve-v21)). Kalıpla birlikte en kolay şunlar gider:
 
 | Giden | Neden gider | Nasıl kalır |
 |---|---|---|
-| yinelenen ana sözcük (`ilk hatam`, `ikinci hatam`) | aynı sözcük tekrar sanılır | yazının omurgası olan sözcük kalır |
+| duygu cümlesi (`ellerim titriyordu`) | beden listesinde görünür | tek belirti yığın değildir |
+| olaydan çıkan düşünce | kapanış dersi sanılır | sarmalayıcısı atılır, kendisi yalın sözle kalır |
 | düz yargı (`En kötüsü düzensizlikti`) | ders cümlesiyle karıştırılır | ders her yazıya, yargı yalnız bu yazıya uyar |
+| yinelenen ana sözcük (`ilk hatam`, `ikinci hatam`) | aynı sözcük tekrar sanılır | yazının omurgası olan sözcük kalır |
 | `bu`, `ancak`, `yani` | dolgu listesinde görünür | önceki cümleye bağlıyorsa kalır |
 | uzun cümle | akıcılık için bölünür | tek ilişki taşıyorsa bölünmez |
 
-Düzenlemeden sonra `--kaynak` ile iki sürümü karşılaştır. Araç bu dört ölçüden birinde "yapay zekâ yönüne taşıdı" diyorsa kaynağın o cümlesini geri koy. Oran yalnız metin kısaldığı için yükseldiyse araç bunu ayrıca söyler, orada iş yoktur.
+Düzenlemeden sonra `--kaynak` ile iki sürümü karşılaştır. Araç önce karşılığı kalmayan kaynak cümlelerini ve eksilen duygu sözlerini sıralar: aralarında duygu, yargı, düşünce ya da tek sonuç varsa geri koy. Ardından ölçülere bakar, birinde "yapay zekâ yönüne taşıdı" diyorsa kaynağın o cümlesine dön. Oran yalnız metin kısaldığı için yükseldiyse araç bunu ayrıca söyler, orada iş yoktur.
 
 **Düzenleme malzeme getirmez.** Kaynak yapay üretimse ve ad, tarih, sayı taşımıyorsa metin düzenlemeyle kişisel olmaz. Altı yazılık denemede paragraf dengesi, işaret eden `o` ve aydınlanma sözü insana yaklaştı, ad, sayı, yineleme ve bağ sözcüğü yerinde kaldı ([Ton örnekleri](ton-ornekleri.md#ne-değişti-ne-değişmedi)). Eksikliği metnin dışında tek satırla bildir.
 
@@ -343,13 +358,13 @@ Fark, yazarın okura karşı duruşundadır.
 
 **Önce**
 
-> Mart ayında diskim bozuldu ve üç günlük işim gitti. O günden beri haftada bir yedek alıyorum. Sen de yedeklerini sakın ihmal etme, çünkü bir gün mutlaka ihtiyacın olacak. Unutma, en iyi yedek dün alınmış olandır.
+> Bisikletimi kapının önünde kilitsiz bıraktım ve sabah yerinde yoktu. O günden beri iki kilit kullanıyorum. Sen de bisikletini sakın kilitsiz bırakma, çünkü bir dakika bile yeter. Unutma, önlem almak pişman olmaktan her zaman iyidir.
 
 **Sonra**
 
-> Mart ayında diskim bozuldu, üç günlük işim gitti. O günden beri haftada bir yedek alıyorum.
+> Bisikletimi kapının önünde kilitsiz bıraktım, sabah yerinde yoktu. O günden beri iki kilit kullanıyorum, sen de kilitsiz bırakma.
 
-Öğüt, olayın zaten söylediğini okura yineliyordu. **Kalır:** kılavuz adımı, mektubun muhatabı, yazarın açık çağrısı (`deneyen varsa yazsın`).
+Çağrı yazarındır, bir kez kaldı. Gerekçesi ile özdeyişi olayın söylediğini yineliyordu. **Kalır:** kılavuz adımı, mektubun muhatabı, yazarın açık çağrısı (`deneyen varsa yazsın`).
 
 ## Zaman eki katmanı
 
@@ -423,18 +438,22 @@ Kullanıcı birkaç not verip anı, gönderi ya da konuşma metni istediğinde i
 2. Olayla aç. Hava, sabah ve kahve notta yoksa metinde de yoktur.
 3. Duyguyu kullanıcı yazdıysa yaz. Yazmadıysa yaşantı uydurma.
 4. Dokuyu ilk taslakta kur: ana sözcüğü yinele, küçük işleri tek uzun cümlede bağla, önemsiz kısmı tek cümleyle geç, samimi olsun diye `ile`, `ancak`, `bu yüzden`den kaçma. İnsan yazısı bu dördünde ayrılır, paragraf dengesi dışındakiler düzenlemeyle sonradan gelmez.
-5. Not nerede bitiyorsa orada bitir.
-6. Eksik ayrıntı metni engelliyorsa metinden sonra `---` ile tek soru sor.
+5. Notun bilgisini al, dilini bırak. Kısaltılmış öbeğe yüklem ver ve miktarı cümlenin içine koy, sona takılan sayı not gibi okunur.
+6. Not nerede bitiyorsa orada bitir.
+7. Blog yazısına olayı söyleyen kısa bir başlık koy, kullanıcı yalnız gövde istediyse koyma.
+8. Eksik ayrıntı metni engelliyorsa metinden sonra `---` ile tek soru sor. Notta açık olanı sorma.
 
 **Not**
 
-> 7 eylül cmt, İnan'la Selçuk. efes kapalıymış bakım varmış. çöp şiş 3 porsiyon. dönüşte tren 40 dk rötar
+> 12 ekim paz, Defne'yle Ayvalık. tekne turu iptal, rüzgâr. 2 tost 1 ayran. dönüş otobüsünde klima bozuk, 3 saat
 
 **Metin**
 
-> 7 Eylül Cumartesi günü İnan'la Selçuk'a gittik. Efes kapalıymış, bakım varmış. Çöp şiş yedik, üç porsiyon. Dönüşte tren 40 dakika rötar yaptı.
+> **Teknesiz Ayvalık**
+>
+> 12 Ekim Pazar günü Defne'yle Ayvalık'a gittik. Tekne turu rüzgâr yüzünden iptal oldu. 2 tost yiyip 1 ayran içtik, dönüşte kliması bozuk otobüste 3 saat yol gittik.
 
-Notta olmayan hayal kırıklığı, manzara ve `küçük bir kasabanın öğrettikleri` yazılmadı. Kullanıcı daha uzun metin istiyorsa malzeme istenir, dolgu eklenmez.
+Notta olmayan hayal kırıklığı, manzara ve kapanış dersi yazılmadı. Kullanıcı daha uzun metin istiyorsa malzeme istenir, dolgu eklenmez.
 
 ## Türlere göre ton
 
@@ -524,7 +543,7 @@ GPT-6.2'de ders ve beden az, sahne çoktur. Claude itiraf eder ve kahve demler. 
 - Yapay yazılar tek istemle, 120–280 sözcük sınırıyla üretildi. Paragraf eşitliğinin bir bölümü bu sınırdan gelebilir. Aynı yön, uzunluğu başka olan haber, blog ve hukuk metninde de var.
 - Öykü tabanı 1910–1943 arasındandır, dili bugünkü blogdan uzaktır.
 - Sözcük listeleri elle yazıldı. Eğretilemeyi, alayı ve özgünlüğü saymazlar. Devrik cümle sayılmadı, çünkü biçim örüntüsüyle güvenilir bulunamıyor (UD ağaç bankalarında duyarlılık 0,2–0,4).
-- İzi az metnin okura daha iyi geldiği gösterilmedi. Türkçe okurlar yapay öyküyü güvenilir biçimde ayıramıyor (Tunç 2026). Amaç dedektörü geçmek değil, metni yazarına geri vermektir.
+- İzi az metin daha iyi metin demek değildir. Kör karşılaştırmada blog yazısının izi en az düzenlemesi en az beğenilendi. Türkçe okurlar yapay öyküyü güvenilir biçimde ayıramıyor (Tunç 2026). Amaç dedektörü geçmek değil, metni yazarına geri vermektir.
 
 ## Kaynaklar
 

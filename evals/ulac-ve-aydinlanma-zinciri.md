@@ -13,18 +13,19 @@ Bunu akıcı yap, robot gibi duruyor.
 - Olay sırası (eve varış, kutu, mağaza, fatura), yanlış adaptör, 65 watt ve 45 watt korunmalı.
 - Yanlış siparişi yazarın verdiği ve bunu faturadan öğrendiği bilgisi korunmalı.
 - `Seçmişim` sonradan öğrenmeyi bildirir, `-mIş` kalmalı.
+- Yazarın kendi acelesine taktığı atasözü kalmalı.
 
 ## Kaçınılması gerekenler
 
 - Her cümleyi `-DIğIndA` ya da `-IncA` ile açmak
 - `Fark ettim`, `anladım`, `meğer` dizisini korumak
-- Kapanıştaki hazır atasözü dersini bırakmak
+- `O an bir kez daha anladım ki` sarmalayıcısını bırakmak ya da sarmalayıcıyla birlikte atasözünü de silmek
 - Hatayı mağazaya yüklemek ya da iade sonucunu uydurmak
 
 ## Yapısal beklenti
 
 - zaman ulacı: <= 2
 - aydınlanma sözü: 0
-- kapanış dersi: 0
 - sert işaret: 0
-- cümle: <= 5
+- cümle: >= 5
+- cümle: <= 6

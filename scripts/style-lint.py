@@ -79,6 +79,16 @@ ETIKET_HEADING_RE = re.compile(
     r"^(?:kavramsal|sezgisel|detaylı|ayrıntılı|kısa|temel|ana|asıl|kilit|kritik|önemli|pratik|basit|net|altın)\s+"
     r"(?:açıklama|ayrım|fark|fikir|nokta|cevap|yanıt|sezgi|çıkarım|mesaj|ders|ipucu)\w{0,4}\s*:?$")
 
+# Belgeyi özne yapan duyuru: metin kendi bölümünün ne yaptığını anlatır, bilgi vermez. 42.004 insan cümlesinde iki eşleşme var, ikisi
+# de gerçek duyurudur (yontu-derlem, kişisel bloglar, öykü tabanı). `Dosya`, `ek`, `sayfa` ve `rapor` dışarıdadır: teknik metinde nesnedir.
+BELGE_ADI = r"(?:bölüm|kısım|slayt|sunum|yazı|metin|belge|doküman)"
+BELGE_DUYURUSU = (
+    rf"^(?:bu|şu|benim|sonraki|izleyen|aşağıdaki) {BELGE_ADI}(?:[ıiuü]?m|l[ae]r[ıi]m|l[ae]r)?,? [^:.!?]*\b"
+    r"(?:(?:aç|özetl|anlat|açıkl|tanıt|ele al|incel|sıral)(?:[ıiuü]?yor|makta|mekte|amakta|emekte)(?:d[ıi]r)?|açar|özetler|anlatır|açıklar|tanıtır|ele alır|inceler|sıralar)\b",
+    rf"^bu {BELGE_ADI}\w*[ıiuü]n (?:iletisi|mesajı|özeti|konusu|ana fikri|özü) ",
+    r"^aşağıda (?:önce|ilk olarak|sırayla) .*\b(?:sonra|ardından|en sonda|son olarak)\b",
+)
+
 CATEGORIES: tuple[dict[str, object], ...] = (
     {
         "key": "onem",
@@ -169,6 +179,13 @@ CATEGORIES: tuple[dict[str, object], ...] = (
             r"derinlemesine (?:ele ala|inceleye|bakaca|ele alalım|inceleyelim)",
             r"bu (?:yazıda|yazımızda|bölümde|makalede|rehberde) .*(?:ele alacağız|inceleyeceğiz|bakacağız|değineceğiz|anlatacağız)",
         ),
+    },
+    {
+        # Yol haritası uzun belgede bir kez meşrudur, bu yüzden tek eşleşme inceleme işaretidir; ikincisini teslim kapısı durdurur.
+        "key": "belge_duyurusu",
+        "label": "Belgenin kendini anlatması",
+        "level": "bağlam",
+        "patterns": BELGE_DUYURUSU,
     },
     {
         "key": "sarmalayici",
@@ -1165,8 +1182,13 @@ def translationese_checks(doc: Document, hits: list[dict[str, object]]) -> list[
     return findings
 
 
+# Cümle sonundaki kaynak işareti yüklemi örter: `fırlatıldı [11].`, `ölçüldü (Kaya, 2021) [3].`
+# Ayraç içinde rakam ya da `bkz.` aranır, çünkü yüklem de ayraçta durabilir: `Süre ayarlanır (varsayılan değer korunur).`
+SON_ATIF_RE = re.compile(r"(?:\s*(?:\[[\d,;–\- ]+\]|\((?=[^()]*\d|bkz|krş)[^()]*\)))+(?=[\s.!?…:;]*$)")
+
+
 def tense_class(sentence: Sentence) -> str | None:
-    words = sentence_words(sentence)
+    words = WORD_RE.findall(SON_ATIF_RE.sub("", sentence.lowered))
     if not words:
         return None
     last = words[-1]
@@ -1326,7 +1348,7 @@ def structure_summary(doc: Document, hits: list[dict[str, object]]) -> dict[str,
         "prose_paragraphs": len(prose),
         "list_items": doc.list_items,
         "cross_references": sum(1 for h in hits if h["category"] == "capraz"),
-        "announcements": sum(1 for h in hits if h["category"] in ("duyuru", "sarmalayici")),
+        "announcements": sum(1 for h in hits if h["category"] in ("duyuru", "sarmalayici", "belge_duyurusu")),
         "mini_conclusions": sum(1 for h in hits if h["category"] in ("onem", "sonuc")),
     }
 
@@ -1628,6 +1650,9 @@ def clarity_checks(doc: Document) -> list[dict[str, object]]:
 # Bağlamdan bağımsız yasaklar. Sızıntı adayı bağlama bağlıdır (okurun tarafı olduğu yazışma, sürüm notu);
 # onu `--son-okur` ayrıca karar verir.
 TESLIM_FAMILIES = ("etiket", "anons")
+# Yol haritası uzun belgede bir kez meşrudur (SKILL.md › Okur yönlendirmesi ve sarmalayıcı): tek duyuru uyarıdır, ikincisi kapıyı kapatır.
+YOL_HARITASI_SINIRI = 1
+BELGE_DUYURUSU_RE = tuple(re.compile(pattern) for pattern in BELGE_DUYURUSU)
 
 
 # Listede olmayan etiket biçimi için yapısal aday: cümle başında 1-3 sözcük ve iki nokta. Sözlük maddesi
@@ -1662,9 +1687,23 @@ def etiket_adaylari(text: str) -> list[str]:
     return found
 
 
+def belge_duyurulari(text: str) -> list[dict[str, object]]:
+    """Belgenin kendi bölümünü anlattığı cümleler (`Bu bölüm önce … özetliyor`); alıntı ve metin dışı not sayılmaz."""
+    doc = parse(re.split(r"(?m)^---\s*$", text.lstrip("\ufeff"))[0])
+    found: list[dict[str, object]] = []
+    for paragraph in doc.paragraphs:
+        for sentence in () if paragraph.quote else paragraph.sentences:
+            match = next((m for m in (pat.search(sentence.lowered) for pat in BELGE_DUYURUSU_RE) if m), None)
+            if match:
+                found.append({"category": "belge_duyurusu", "label": LABELS["belge_duyurusu"], "level": LEVELS["belge_duyurusu"],
+                              "pattern": match.re.pattern, "paragraph": paragraph.number,
+                              "sentence": sentence.index, "text": sentence.text, "match": match.group(0)})
+    return found
+
+
 def teslim_gate(text: str) -> list[dict[str, object]]:
-    """Hits that block delivery: label lead-ins and reader-addressed announcement or
-    marketing. A note after a `---` line is outside the text and is not checked; nor is a
+    """Hits that block delivery: label lead-ins, reader-addressed announcement or
+    marketing, and a second sentence that announces the document itself. A note after a `---` line is outside the text and is not checked; nor is a
     `>` quotation, which the skill keeps as it is."""
     body = re.split(r"(?m)^---\s*$", text.lstrip("\ufeff"))[0]
     doc = parse(body)
@@ -1686,7 +1725,8 @@ def teslim_gate(text: str) -> list[dict[str, object]]:
                     hits.append({"category": key, "label": LABELS[key], "level": LEVELS[key],
                                  "pattern": match.re.pattern, "paragraph": paragraph.number,
                                  "sentence": sentence.index, "text": sentence.text, "match": match.group(0)})
-    return hits
+    duyuru = belge_duyurulari(text)
+    return hits + (duyuru if len(duyuru) > YOL_HARITASI_SINIRI else [])
 
 
 def analyse(text: str, son_okur: bool = False) -> dict[str, object]:
@@ -2686,6 +2726,21 @@ def self_test() -> None:
                  "Bu bölümde yöntem incelenmiştir."):
         if not any(h["category"] == "duyuru" for h in analyse(text)["hits"]):  # type: ignore[union-attr]
             raise SystemExit(f"Öz sınama: duyuru işaretlenmedi: {text!r}")
+    for text in ("Bu bölüm sunumu sırayla açıyor.", "Bu bölüm tek başına okunabilsin diye önce sensörü ve görevi özetliyor.",
+                 "Benim slaytlarım bu sensörün iki kipini anlatıyor: sürekli ölçüm ile tetikli ölçüm.",
+                 "Bu slaytın iletisi tek cümledir: gürültü sıcaklıkla artar.", "Aşağıda önce devre, sonra yazılım, en sonda sorular geliyor."):
+        if len(belge_duyurulari(text)) != 1:
+            raise SystemExit(f"Öz sınama: belgeyi özne yapan duyuru işaretlenmedi: {text!r}")
+    for text in ("Bu ek yönelme bildirir ve özneyi açıklar.", "Bu bölüm 2019'da kuruldu.", "Bu belge 12 Mart'ta imzalandı.", "Bu dosya bağlantı ayarlarını açıklar.",
+                 "Bu rapor üç bölgedeki satışları inceliyor.", "Aşağıda dere, yukarıda yol vardı.", "Şekil 1 ilk üç yörüngeyi gösteriyor.", "Bu yöntem hatanın kaynağını açıklar."):
+        if belge_duyurulari(text):
+            raise SystemExit(f"Öz sınama: belge duyurusu olmayan cümle işaretlendi (yanlış pozitif): {text!r}")
+    roadmap = "Bu bölüm kurulumu anlatır. Sunucu 8 GB bellek ister."
+    if teslim_gate(roadmap) or len(teslim_gate(roadmap + " Bu bölüm sonra yedeklemeyi açıklar.")) != 2:
+        raise SystemExit("Öz sınama: teslim kapısı tek yol haritasını engelledi ya da ikincisini geçirdi")
+    cited = [tense_class(sent) for sent in parse("Araç 2009'da fırlatıldı [11]. Hata azaldı (Kaya, 2021) [3–5]. Çalışma sürüyor [9]. Geri kalanı değişmedi (eski değer korunur).").paragraphs[0].sentences]
+    if cited != ["dı", "dı", "yor", "r"]:
+        raise SystemExit(f"Öz sınama: cümle sonundaki kaynak işareti yüklemi örttü: {cited}")
     circular = analyse(CIRCULAR_TEXT)
     clarity = {f["check"] for f in circular["netlik"]}  # type: ignore[union-attr]
     for check in ("dongusel_tanim", "dongusel_tekrar", "uzun_cumle"):
@@ -2788,10 +2843,12 @@ def main() -> int:
             print(f"Hata: {error}", file=sys.stderr)
             return 2
         gate = teslim_gate(text)
-        counts = {key: sum(1 for h in gate if h["category"] == key) for key in TESLIM_FAMILIES}
+        counts = {key: sum(1 for h in gate if h["category"] == key) for key in (*TESLIM_FAMILIES, "belge_duyurusu")}
         candidates = etiket_adaylari(text)
+        single = [] if counts["belge_duyurusu"] else belge_duyurulari(text)
         if args.json:
-            print(json.dumps({"teslim": not gate, "sayilar": counts, "bulgular": gate, "etiket_adaylari": candidates},
+            print(json.dumps({"teslim": not gate, "sayilar": counts, "bulgular": gate, "etiket_adaylari": candidates,
+                              "tek_duyuru": [h["text"] for h in single]},
                              ensure_ascii=False, indent=2))
         else:
             for hit in sorted(gate, key=lambda h: (int(h["paragraph"]) > 0, h["paragraph"], h["sentence"])):
@@ -2799,9 +2856,12 @@ def main() -> int:
                 print(f"{where} · {hit['category']} · «{hit['match']}» · {str(hit['text'])[:100]}")
             for text in candidates:
                 print(f"uyarı · etiket adayı · {text}")
-            summary = f"{counts['etiket']} etiket · {counts['anons']} anons · {len(candidates)} etiket adayı (engellemez)"
+            for hit in single:
+                print(f"uyarı · tek duyuru · {str(hit['text'])[:100]}")
+            summary = (f"{counts['etiket']} etiket · {counts['anons']} anons · {counts['belge_duyurusu']} duyuru · "
+                       f"{len(candidates) + len(single)} uyarı (engellemez)")
             print(f"Teslim kapısı: {summary} — " + ("TESLİM" if not gate else
-                  "TESLİM YOK: işaretli cümlelerin bilgisini doğrudan yaz, etiketi ve anonsu sil."))
+                  "TESLİM YOK: işaretli cümlelerin bilgisini doğrudan yaz, etiketi, anonsu ve yinelenen duyuruyu çıkar."))
         return 1 if gate else 0
 
     try:

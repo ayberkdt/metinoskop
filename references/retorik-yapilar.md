@@ -294,6 +294,9 @@ Ana işlevi içerik vermek değil, metni duyurmak olan cümleler.
 
 - Bu bölümde ... ele alınacaktır.
 - Aşağıda ... incelenecektir.
+- Bu bölüm önce ... özetliyor.
+- Bu slaytın iletisi şudur: ...
+- Aşağıda önce ..., sonra ..., en sonda ... geliyor.
 - Şimdi ... bakalım.
 - Öncelikle ... anlamak gerekir.
 - Bunu anlamak için önce ...
@@ -308,6 +311,7 @@ Ana işlevi içerik vermek değil, metni duyurmak olan cümleler.
 ### Karar
 
 - Sonraki cümle konuyu zaten açıkça başlatıyorsa duyuruyu sil.
+- Özne belgenin kendisiyse (`Bu bölüm aracı ve görevi özetliyor`) cümle okura bilgi değil, metnin iş akışını verir. Taşıdığı önerme varsa yalnız o kalır: `Bu slaytın iletisi tek cümledir: pil ömrünü ölçüm sıklığı belirler` → `Pil ömrünü ölçüm sıklığı belirler` (`belge-duyurusu-yigini`).
 - Belge uzun veya yapısı alışılmadıksa, girişte bir kez belge yapısını anlatan kısa bir yönlendirme kalabilir.
 - "Daha sonra döneceğiz" ve "bir sonraki bölümde göreceğimiz üzere" göndermeleri, ana metin olguyu doğrudan söyleyebiliyorsa silinir; olgu burada söylenir.
 - Tablo, şekil, ek ve kaynak göndermeleri yol haritası değildir; korunur.
@@ -415,6 +419,7 @@ Kesinti, belgenin somut gerekçesidir ve kaynakta vardır. İlk üç cümle hiç
 
 - Sonuç bölümü sentez yapabilir: bulguları birbirine bağlayabilir, kaynakta bulunan yorumu ve sınırlılığı bir arada verebilir.
 - Özeti, girişi ve son paragrafı başka sözcüklerle tekrarlayan sonuç silinir veya kaynakta kalan tek özgün önermeye indirilir.
+- Özetin ya da raporun **tek** sonuç cümlesi şişmişse silinmez, ölçülene daraltılır. Ölçülen boyut kalır, ölçülmeyen boyut (`ekonomi`, `sürdürülebilirlik`) ve pekiştirici (`açıkça`, `hayati`) gider. Silinirse metin sonuçsuz kalır, okur bulgunun neyi gösterdiğini kendisi çıkarmak zorunda kalır.
 - Gelecek çalışma cümlesi yalnızca kaynakta varsa veya kullanıcı açıkça istediyse kalır. Metin akademik diye eklenmez.
 - "Sonuç olarak" bağlacı gerçek bir çıkarımı başlatıyorsa kalabilir; tekrarı başlatıyorsa tekrarla birlikte gider.
 
@@ -424,9 +429,9 @@ Kesinti, belgenin somut gerekçesidir ve kaynakta vardır. İlk üç cümle hiç
 
 **Sonra**
 
-> Hata 20 °C'de %3, 40 °C'de %11, 60 °C'de %24 olarak ölçülmüştür. Ölçümler tek bir sensör modeliyle yapılmıştır; başka modellerle tekrar edilmemiştir.
+> Hata 20 °C'de %3, 40 °C'de %11, 60 °C'de %24 olarak ölçülmüştür. Bulgular, hatanın bu aralıkta sıcaklıkla arttığını göstermektedir. Ölçümler tek bir sensör modeliyle yapılmıştır; başka modellerle tekrar edilmemiştir.
 
-Altı cümleden ikisi kaldı. "Ölçülen üç sıcaklıkta hata arttı" biçiminde bir betimleme, sayılarla doğrudan desteklendiği için eklenebilir; "önemli etki", "boşluk", "temel" ve "gelecek çalışma" cümleleri hiçbir kaynak dayanağı taşımaz. Sınırlılık cümlesi yorumu değiştirdiği için kalır.
+Altı cümleden üçü kaldı. Sonuç cümlesi ölçülen aralığa daraltıldı: "önemli bir etki" yerine sayıların desteklediği artış geldi. "Sıcaklık kontrolünün önemi", "boşluk", "temel" ve "gelecek çalışma" cümleleri kaynakta dayanak taşımadığı için gitti. Sınırlılık cümlesi yorumu değiştirdiği için kalır.
 
 ## Soyut yüklem sisi
 

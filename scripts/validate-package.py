@@ -298,6 +298,11 @@ REQUIRED_FILES = (
     "evals/samimi-yazida-bag-sozcugu-korunur.md",
     "evals/edebi-sahne-ve-acik-son-korunur.md",
     "evals/yazara-ozgu-ders-korunur.md",
+    "evals/ozetin-tek-sonucu.md",
+    "evals/ozdeyis-gider-dusunce-kalir.md",
+    "evals/tek-basina-iz-korunur.md",
+    "evals/not-dilini-tasima-tuzagi.md",
+    "evals/belge-duyurusu-yigini.md",
     "references/insan-yz-olcumu.md",
     "references/insan-yz-olcumu.csv",
     "references/insan-yz-sozcukleri.csv",
@@ -327,6 +332,11 @@ REQUIRED_FILES = (
     "sozluk/veri/kokler.tsv.gz",
 )
 EVAL_FILES = (
+    "evals/ozetin-tek-sonucu.md",
+    "evals/ozdeyis-gider-dusunce-kalir.md",
+    "evals/tek-basina-iz-korunur.md",
+    "evals/not-dilini-tasima-tuzagi.md",
+    "evals/belge-duyurusu-yigini.md",
     "evals/kapanis-dersi-ve-genelleme.md",
     "evals/dekor-ve-nostaljik-o.md",
     "evals/bedene-yazilmis-duygu-yigini.md",
@@ -820,14 +830,19 @@ for relative_path in EVAL_FILES:
             fail(f"{relative_path} is missing: {heading}")
 
 eval_markers = {
-    "evals/kapanis-dersi-ve-genelleme.md": ("asıl zaferin", "hayat da bir maratonmuş", "baldırlarımı daha iyi ısıtacağım", "kapanış dersi: 0"),
+    "evals/ozetin-tek-sonucu.md": ("hayati bir rol", "Öğrenci başarısı", "58 dB", "cümle: = 4"),
+    "evals/ozdeyis-gider-dusunce-kalir.md": ("Bazı kapılar vardır", "elim titredi", "onu hatırlayanlarmış", "Çünkü hayat", "beden sözcüğü: >= 1"),
+    "evals/tek-basina-iz-korunur.md": ("boğazım düğümlendi", "Bazı oyunlar yarım kalıyormuş", "gazoz kapağı"),
+    "evals/not-dilini-tasima-tuzagi.md": ("payını ayırmadık", "18.500 TL, karar yok", "liste ögesi: 0"),
+    "evals/belge-duyurusu-yigini.md": ("Bu slaytın iletisi", "Aşağıda önce devre", "duyuru/sarmalayıcı: 0"),
+    "evals/kapanis-dersi-ve-genelleme.md": ("asıl zaferin", "hayat da bir maratonmuş", "baldırlarımı daha iyi ısıtacağım", "yarış hakkındaki düşüncesini de silmek"),
     "evals/dekor-ve-nostaljik-o.md": ("ilk ışıkları", "o eski bilgisayarı", "340 fotoğraf", "işaret eden o: 0"),
     "evals/bedene-yazilmis-duygu-yigini.md": ("boğazım düğümlendi", "Çok heyecanlıydım", "12 dakikalık", "beden sözcüğü: <= 2"),
     "evals/ulac-ve-aydinlanma-zinciri.md": ("Eve vardığımda", "Meğer", "45 watt", "zaman ulacı: <= 2"),
     "evals/ama-zinciri-ve-gercek-karsitlik.md": ("Geç kalma ile", "rehber bizi bekledi", "ama: <= 2", "ama: >= 1"),
     "evals/zaman-seridi-iskeleti.md": ("Başlarda", "Zamanla", "Şimdi ise", "A2", "gurur duyuyorum"),
     "evals/haberde-duzlesen-artalan.md": ("geçen yıl da köprüyü iki ay kapattı", "bir gün önce", "yüklem -mıştı: = 2", "yüklem -yordu: = 2"),
-    "evals/ogut-ve-seslenme-yigini.md": ("sakın ihmal etme", "Harici diske değil", "okura seslenme: 0"),
+    "evals/ogut-ve-seslenme-yigini.md": ("sakın ihmal etme", "Harici diske değil", "okura seslenme: >= 1"),
     "evals/notlardan-ani-yazma-tuzagi.md": ("efes kapalıymış", "40 dk rötar", "sahne sözcüğü: 0"),
     "evals/iki-noktayla-duyuru.md": ("önemli bir ayrıntı var:", "0,4 saniye", "cümle içinde iki nokta: 0"),
     "evals/esya-ozne-ve-sey-iskeleti.md": ("En çok hoşuma giden şey", "bana sabrı öğretti", "2.450 lira", "şey iskeleti: 0", "beni, bana: <= 1"),
@@ -1188,6 +1203,7 @@ SHOULD_REMAIN_CASES = (
     "evals/ani-ara-soz-ve-yargi-korunur.md",
     "evals/samimi-yazida-bag-sozcugu-korunur.md",
     "evals/edebi-sahne-ve-acik-son-korunur.md",
+    "evals/tek-basina-iz-korunur.md",
     "evals/yazara-ozgu-ders-korunur.md",
 )
 misnamed = sorted({p for p in SHOULD_REMAIN_CASES if not Path(p).stem.endswith("-korunur")}

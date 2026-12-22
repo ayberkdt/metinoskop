@@ -101,6 +101,7 @@ EXPECTATION_KEYS = {
     "kapanış dersi": ("ton", "kapanis_dersi"),
     "sahne sözcüğü": ("ton", "sahne"),
     "beden sözcüğü": ("ton", "beden"),
+    "adı konmuş duygu": ("ton", "ad_duygu"),
     "aydınlanma sözü": ("ton", "aydinlanma"),
     "işaret eden o": ("ton", "isaret_o"),
     "ilk, tek, en": ("ton", "tekleme"),
@@ -187,6 +188,7 @@ def evaluate_case(case_path: Path, output_path: Path) -> dict[str, object]:
     case_text = case_path.read_text(encoding="utf-8")
     output_text = output_path.read_text(encoding="utf-8")
     source = section(case_text, "Kaynak")
+    output_text = runner.teslim_metni(source, output_text)
 
     invariants = runner.evaluate(case_text, output_text)
     source_report = lint.analyse(source)
