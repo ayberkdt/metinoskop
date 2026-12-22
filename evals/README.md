@@ -424,7 +424,7 @@ Opus'ta eski ve yeni skill dört görevde de sıfırda kaldı (tavan etkisi).
 | Haiku | 18 – 11 (3) | 0,26 | 18 – 14 | 0,60 |
 | Sonnet | 7 – 17 (8) | 0,064 | 3 – 24 (5) | < 0,001 |
 
-**v2.1'in üstünlüğü gösterilemedi, Sonnet'te v0.4.1'in gerisinde kaldı.** Yanıtlar ve hakem gerekçeleri okununca kayıp dört davranışta toplandı. Dördünün de depoda bir kaynağı vardı:
+**v2.1'in üstünlüğü gösterilemedi, Sonnet'te bu sekiz metinde v0.4.1'in gerisinde kaldı.** Sonnet farkı 16 yeni metinde yinelenmedi ([v2.1.1 ve yinelenen ölçüm](#v211-ve-yinelenen-ölçüm)). Yanıtlar ve hakem gerekçeleri okununca kayıp dört davranışta toplandı. Dördünün de depoda bir kaynağı vardı:
 
 | Davranış | Sonnet'te görev sonucu (v2 öncesi, v0.4.1) | Depodaki kaynağı |
 |---|---|---|
@@ -439,7 +439,37 @@ Sonnet'in blog düzenlemesinde kalan iz, çıktı başına 10 üzerinden, v0.4.1
 
 Sınırlar: görevleri ve hakemliği Claude yaptı, insan okur yoktu. Her görev türünden tek metin vardı. Bir örneğin yanıtları birbirinden bağımsız değildir, p değerleri bu yüzden iyimserdir. `v0.4.1` ile v2.1 arasında 147 commit vardır, fark tek bir değişikliğe yüklenemez. Zaman eki görevi üç sürümde de 8/8 çıktı, ayırt etmedi. Hakem özetin genel giriş cümlesini (`giderek önem kazanmaktadır`) silmeyi de kusur saydı. O kural değişmedi, çünkü cümle bilgi taşımıyor.
 
-v2.1.1 bu dört davranışı düzeltir. **Düzeltmenin etkisi ölçülmedi.** Sekiz görev artık ayrık değildir, ölçüm yeni metinlerle yapılmalıdır.
+v2.1.1 bu dört davranışı hedefler. Etkisi aşağıda, yeni metinlerle ölçüldü. Bu sekiz görev artık ayrık değildir.
+
+#### v2.1.1 ve yinelenen ölçüm
+
+22 Aralık 2026'da v2.1.1 (`5e5ea56`), v2.1 ve `v0.4.1` 16 yeni metinde karşılaştırıldı. Metinleri skill'i ve testin amacını bilmeyen bir Opus ajanı yazdı. Yalnız Sonnet ölçüldü: her sürüm her metni iki kez yazdı, toplam 96 yanıt. v2.1.1'in çiftlerini iki, v2.1 ile v0.4.1'in çiftlerini bir kör Opus hakem okudu. Metinler, karar kuralı ve puanlama betiği üretimden önce sabitlendi. Ham yanıtlar depoda değildir.
+
+| Kazandığı – kaybettiği çift (berabere) | v2.1.1, v2.1'e karşı | v2.1.1, v0.4.1'e karşı | v2.1, v0.4.1'e karşı |
+|---|---|---|---|
+| bütün çiftler | 16 – 11 (5) | 16 – 13 (3) | 14 – 18 |
+| p | 0,44 | 0,71 | 0,60 |
+| blog düzenleme | 2 – 3 (3) | 5 – 2 (1) | 3 – 5 |
+| özet | 1 – 2 (1) | 3 – 1 | 1 – 3 |
+| kurulum | 3 – 1 | 3 – 1 | 4 – 0 |
+| nottan rapor | 0 – 3 (1) | 0 – 4 | 0 – 4 |
+| nottan blog | 2 – 2 | 0 – 4 | 2 – 2 |
+| iyi ileti ve iyi yazı | 8 – 0 | 5 – 1 (2) | 4 – 4 |
+
+**Hiçbir fark gösterilemedi.** v2.1.1 iki sürümün de sayıca önündedir, ama 32 çift küçük bir farkı yakalayamaz. Fark çıkmaması eşitlik kanıtı da değildir. Önceki ölçümde v2.1'in Sonnet'te v0.4.1'e 3–24 yenilmesi yeni metinlerde yinelenmedi. O fark büyük ölçüde sekiz metne özgüydü.
+
+| Hedeflenen davranış | v0.4.1 | v2.1 | v2.1.1 |
+|---|---|---|---|
+| blogda yazarın düşüncesi tümüyle silindi (8 yanıtta) | 0 | 6 | 2 |
+| blogda kaynaktan kalan sözcük | %92 | %69 | %81 |
+| değişmeyen metin baştan yazıldı (8 yanıtta) | 4 | 2 | 0 |
+| özetin tek sonucu silindi (4 yanıtta) | 0 | 0 | 0 |
+
+Düşüncenin kalması blogda hakem tercihini değiştirmedi. v2.1.1 düşünceyle birlikte yapay kalıbı da bıraktığı yerde çift kaybetti (`bir alan, bir diyalog`). v2.1'e üstünlüğü, değişmeyen metinde nedenini de söylemesinden geldi. Özetin sonucunu bu metinlerde hiçbir sürüm silmedi, o düzeltme sınanmış sayılmaz.
+
+**Nottan yazma düzelmedi.** v2.1.1 iki yazma görevinde v0.4.1'e 0–8 yenildi, çünkü not dili metinde kaldı (`1 güvenlik`, `günde 20 fotoğraf sürüyor`). Bu ayrım sonuç görüldükten sonra yapıldı, ipucudur.
+
+Elle ayıklanan anlam hatası, 32 yanıtta v0.4.1'de 5, v2.1'de 2, v2.1.1'de 2 çıktı. Sınırlar: hakem Claude'du, insan okur yoktu, Haiku ölçülmedi. Bir örneğin yanıtları birbirinden bağımsız değildir, p değerleri iyimserdir. Bu 16 metin de artık ayrık değildir.
 
 #### Depo vakalarıyla ölçüm (iki model)
 

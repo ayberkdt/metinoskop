@@ -320,7 +320,7 @@ Kalıbı silmek tek başına insan sesi vermez, geriye daha düz bir metin kalab
 | kaynaktan kalan sözcük | %73–84 | %54–68 |
 | hakemin seçtiği (8 karşılaştırma) | 8 | 0 |
 
-Tek metin sınandı ve insan okur yoktu, bu yüzden oranlar eşik değildir ([Kör A/B ölçümü](../evals/README.md#v041-v2-öncesi-ve-v21)). Kalıpla birlikte en kolay şunlar gider:
+Tek metin sınandı ve insan okur yoktu, bu yüzden oranlar eşik değildir ([Kör A/B ölçümü](../evals/README.md#v041-v2-öncesi-ve-v21)). Dört yeni blog metninde hakem tercihi bu kadar ayrışmadı: v2.1, v0.4.1'e 3–5 yenildi. Düşünceyi tutan v2.1.1 de yanında yapay kalıbı bıraktığı yerde çift kaybetti ([yinelenen ölçüm](../evals/README.md#v211-ve-yinelenen-ölçüm)). Kalıpla birlikte en kolay şunlar gider:
 
 | Giden | Neden gider | Nasıl kalır |
 |---|---|---|
@@ -543,7 +543,7 @@ GPT-6.2'de ders ve beden az, sahne çoktur. Claude itiraf eder ve kahve demler. 
 - Yapay yazılar tek istemle, 120–280 sözcük sınırıyla üretildi. Paragraf eşitliğinin bir bölümü bu sınırdan gelebilir. Aynı yön, uzunluğu başka olan haber, blog ve hukuk metninde de var.
 - Öykü tabanı 1910–1943 arasındandır, dili bugünkü blogdan uzaktır.
 - Sözcük listeleri elle yazıldı. Eğretilemeyi, alayı ve özgünlüğü saymazlar. Devrik cümle sayılmadı, çünkü biçim örüntüsüyle güvenilir bulunamıyor (UD ağaç bankalarında duyarlılık 0,2–0,4).
-- İzi az metin daha iyi metin demek değildir. Kör karşılaştırmada blog yazısının izi en az düzenlemesi en az beğenilendi. Türkçe okurlar yapay öyküyü güvenilir biçimde ayıramıyor (Tunç 2026). Amaç dedektörü geçmek değil, metni yazarına geri vermektir.
+- İzi az metin daha iyi metin demek değildir. İlk kör karşılaştırmada blog yazısının izi en az düzenlemesi en az beğenilendi. Türkçe okurlar yapay öyküyü güvenilir biçimde ayıramıyor (Tunç 2026). Amaç dedektörü geçmek değil, metni yazarına geri vermektir.
 
 ## Kaynaklar
 
