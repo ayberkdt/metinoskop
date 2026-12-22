@@ -27,9 +27,9 @@ Sözlük **kanıt** verir, **karar** vermez. Bir kaydın varlığı metindeki s�
 | Ek nasıl gelir? | `python scripts/sozluk.py ek hat`, `ek 2024` |
 | Bulmaca ya da kafiye için kalıp | `python scripts/sozluk.py desen "k?l?ç"` |
 | Metindeki ek uyumu ve sözlükte olmayan biçim | `python scripts/sozluk.py denetle metin.md` |
-| Türkçe tanım (110 bin kayıt, ayrı indirilir) | `python scripts/sozluk.py kur kenet` |
+| Türkçe tanım (88 bin madde, yalnız sizin bilgisayarınıza iner) | `python scripts/sozluk.py kur vikisozluk`, ikinci kaynak `kur kenet` |
 
-`--json` makine çıktısı, `--tam` kısaltılmamış kayıt verir. Tarayıcıda çalışan tek dosyalık sürüm: `python scripts/sozluk.py web`.
+`--json` makine çıktısı, `--tam` kısaltılmamış kayıt verir. Tarayıcıda çalışan tek dosyalık sürüm: `python scripts/sozluk.py web`. `web --yerel` kurduğunuz ve eklediğiniz kaynakları da sayfaya katar, bu sayfa kişisel kullanım içindir.
 
 ## Kaynaklar ve kapsam
 
@@ -39,7 +39,7 @@ Sözlük **kanıt** verir, **karar** vermez. Bir kaydın varlığı metindeki s�
 | Tarihsel biçimler: Ana Türkçe, Eski Türkçe, Eski Uygurca, Karahanlı, Kıpçakça, Çağatayca, Eski Anadolu Türkçesi, Osmanlı Türkçesi | 12.896 | Vikisözlük köken metinleri | — |
 | Osmanlı Türkçesi maddeleri, Arap harfli | 2.501 | İngilizce Vikisözlük | anlamlar İngilizce |
 | Ana Türkçe, yeniden kurulmuş biçim | 260 | İngilizce Vikisözlük | anlamlar İngilizce |
-| Dîvânu Lugâti't-Türk seçkisi | 310 | üç hakemli makale | anlamlar Türkçe |
+| Dîvânu Lugâti't-Türk seçkisi | 760 | sekiz dergi makalesi | anlamlar Türkçe |
 | 32 Türk dilinde 254 temel kavram | 8.360 | Savelyev ve Robbeets 2020 | — |
 | Macarcadaki Batı Eski Türkçesi alıntıları | 512 | Róna-Tas ve Berta 2011 | anlamlar İngilizce |
 | Kök, tür ve köke bağlı ses davranışı | 29.180 | Zemberek | — |
@@ -47,7 +47,7 @@ Sözlük **kanıt** verir, **karar** vermez. Bir kaydın varlığı metindeki s�
 ## Sözlük sorusuna cevap verirken
 
 1. **Önce çalıştır, sonra yaz.** Köken, tarihsel biçim ve Dîvân göndermesi bellekten yazılmaz. Kayıt yoksa "sözlükte bulunmadı" denir.
-2. **Kaynağı adıyla ver.** Çağdaş anlam için Vikisözlük, Dîvân maddesi için cilt ve sayfa (`DLT I:68`, Atalay ya da Ercilasun–Akkoyunlu yayını), Türk dilleri için Savelyev ve Robbeets.
+2. **Kaynağı adıyla ver.** Çağdaş anlam için Vikisözlük, Dîvân maddesi için çıktının verdiği yer (`DLT I:68`, Atalay yayını; `DLT dizin 743`, Ercilasun–Akkoyunlu yayını), Türk dilleri için Savelyev ve Robbeets.
 3. **Statüyü koru.** Yıldızlı biçim (`*köŋül`) tanıklı değil, yeniden kurulmuştur. `yalnız makale` işaretli Dîvân kaydı ikinci bir listeyle karşılaştırılmamıştır. Vikisözlük kökeni tartışmalı olabilir; kaynaklar ayrışıyorsa ikisi de söylenir.
 4. **İngilizce anlamı çevirirken anlamı daraltma ya da genişletme.** Birden çok anlam varsa hangisinin sorulduğunu bağlamdan seç, seçilemiyorsa hepsini say.
 5. **Benzerlik köken değildir.** Ses benzerliğinden ya da halk etimolojisinden köken kurma.
@@ -88,9 +88,13 @@ Sözlük **kanıt** verir, **karar** vermez. Bir kaydın varlığı metindeki s�
 
 ## Dîvânu Lugâti't-Türk seçkisi
 
-Yapıt 1070'lerde yazıldı ve kamu malıdır, ama Türkçeye çevirileri değildir. Besim Atalay 1965'te öldüğü için çevirisi 2035 sonuna kadar korunur, Ercilasun ve Akkoyunlu yayını (2014) da korunmaktadır. İnternette açık lisansla dağıtılan Atalay listeleri bu durumu değiştirmez. Bu yüzden depoya tam metin değil, hakemli makalelerin madde, kısa anlam ve sayfa göndermesi olarak verdiği **310 olgu** alındı. Anlamlar yeniden yazıldı.
+Yapıt 1070'lerde yazıldı ve kamu malıdır, ama Türkçeye çevirileri değildir. Besim Atalay 1965'te öldüğü için çevirisi 2035 sonuna kadar korunur, Ercilasun ve Akkoyunlu yayını (2014) da korunmaktadır. İnternette açık lisansla dağıtılan Atalay listeleri bu durumu değiştirmez. Bu yüzden depoya tam metin değil, dergi makalelerinin madde, kısa anlam ve yer göndermesi olarak verdiği **760 olgu** alındı. Anlamlar yeniden yazıldı.
 
-`dogrulama` alanı iki düzey kullanır. `aktarım denetlendi` (244 kayıt): madde ve yeri ikinci bir listeyle karşılaştırıldı. `yalnız makale` (66 kayıt): tek kaynaktan alındı. Çelişen üç kayıt alınmadı. Bitkilerin bilimsel adı makale yazarının tür belirlemesidir.
+Alanlar: hayvan 189, ev ve mutfak 99, beden 94, zaman 77, bitki 76, su 66, tarım 38, savaş 27, sayı 24, toplum 19, kalan on alanda 51. Seçki makalelerin konusuna göre büyür: `göz`, `yürek`, `su`, `gece`, `at` vardır, eylemlerin ve soyut adların çoğu yoktur. Bir sözcüğün burada bulunmaması Dîvân'da olmadığını göstermez.
+
+Makaleler ayrı yayınlara ve ayrı biçimlerde gönderir (`I:68`, `30/16`, `dizin 743`, `107-4`). Hangisinin ne anlama geldiği [`sozluk/README.md`](../sozluk/README.md#dltcsv-alanları) dosyasındadır. 28 kayıtta yer yoktur ve çıktı bunu yazar.
+
+`dogrulama` alanı iki düzey kullanır. `aktarım denetlendi` (244 kayıt): madde ve yeri ikinci bir listeyle karşılaştırıldı. `yalnız makale` (516 kayıt): tek kaynaktan alındı. Çelişen üç kayıt alınmadı. Bitkilerin bilimsel adı makale yazarının tür belirlemesidir.
 
 Tam kapsam için iki yol vardır: elinizdeki yayını kendi bilgisayarınıza ekleyin ya da Brockelmann'ın *Mitteltürkischer Wortschatz*'ını (1928) işleyin. Brockelmann 1956'da öldüğü için yapıtı 2027 başında kamu malı olur.
 
@@ -105,7 +109,7 @@ JSON (`{"word": …, "meaning": …}` listesi ya da `{madde: anlam}`), wiktextra
 
 ## Sınırlılıklar
 
-- Çağdaş anlamlar İngilizcedir. Türkçe tanım için KeNet kurulur (GPL-3.0, tanımları TDK kökenlidir), TDK'nin kendisi için `bak` çıktısındaki bağlantı açılır.
+- Depodaki çağdaş anlamlar İngilizcedir. Türkçe tanım iki kaynaktan kurulabilir: Türkçe Vikisözlük (CC BY-SA 4.0) ve KeNet (GPL-3.0, tanımları TDK kökenlidir). Vikisözlük'ten örneklenen tanımların bir bölümü telifli sözlüklerin tanımlarıyla örtüşüyor göründüğü için bu veri depoda dağıtılmaz. TDK'nin kendisi için `bak` çıktısındaki bağlantı açılır.
 - Ekli biçimden maddeye indirme ağaç bankalarının sınama bölümünde sözcüklerin %86'sında ilk sırada, %97'sinde aday listesinde doğru maddeyi bulur. Eş yazımlı biçimde (`yüzün`, `gelin`) bağlama bakmaz.
 - Çekim tablosu yalnız ad çekimini üretir. Kök dizininde olmayan sözcükte biçim kuralla tahmin edilir ve bu çıktıda yazar.
 - Vikisözlük topluluk ürünüdür: köken bilgisi eksik ya da tartışmalı olabilir. Akademik metinde atıf için Clauson, Nişanyan, Eren, Tietze ya da TDK gibi asıl kaynağa gidilir.
