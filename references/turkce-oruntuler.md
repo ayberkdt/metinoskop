@@ -48,7 +48,7 @@ Her cümle aynı özne-yüklem düzeninde ve benzer uzunlukta ilerlediğinde met
 
 İkinci sürüm aynı işlemleri korur; yeni özellik eklemez.
 
-Ölçüm bu izlenimi doğrular: yapay metinde cümle uzunluğunun standart sapması akademik türde 9,4'ten 5,8 sözcüğe, hukukta 16,0'dan 8,0'a iner ([ölçüm](insan-yz-olcumu.md#bulgular)). Çare uzunluğu rastgele oynatmak değildir. Aynı ilişkiyi taşıyan cümleler birleşir, tek başına duran ana bulgu kısa kalır, uzunluk bilgiden doğar.
+Ölçüm bu izlenimi doğrular: yapay metinde cümle uzunluğunun standart sapması akademik türde 9,4'ten 5,8 sözcüğe, hukukta 16,0'dan 8,0'a iner ([ölçüm](insan-yz-olcumu.md#bulgular)). Çare uzunluğu rastgele oynatmak değildir. Aynı ilişkiyi taşıyan cümleler birleşir, tek başına duran ana bulgu kısa kalır, uzunluk bilgiden doğar. Paragrafta fark daha keskindir: [Eşit paragraflar](ton-ve-anlati.md#eşit-paragraflar).
 
 ### Üçlü sıralama alışkanlığı
 
@@ -314,6 +314,8 @@ Yüksek riskli girişler:
 
 > Kurul bütçeyi reddetti.
 
+Aynı işi tek sözcük de görür: `tam da`, `tek bir`, `ilk kez`, `en çok`. Blogda ve kişisel yazıda yapay metin bunları insanın iki katı kullanır ([Her şey ilk, tek ve en](ton-ve-anlati.md#her-şey-ilk-tek-ve-en)).
+
 ### Olumsuz karşıtlık kalıpları
 
 **Önce**
@@ -324,7 +326,7 @@ Yüksek riskli girişler:
 
 > Yazılım, stok ve sipariş kayıtlarını aynı veritabanında tutuyor.
 
-`Yalnızca ... değil` yapısı gerçek bir karşıtlık kuruyorsa korunabilir. `X değil, Y` blog metninde yapay zekâda insandakinin on katından sıktır (1.000 sözcükte 2,7'ye karşı 0,2), haber ve teknik belgede fark yoktur. "X değil, Y", "X'ten ziyade Y", "bir yandan ... öte yandan" gibi diğer karşıtlık kalıpları ve reddedilen tarafın uydurulup uydurulmadığı testi için [Retorik yapılar › Üretilmiş karşıtlık](retorik-yapilar.md#üretilmiş-karşıtlık) bölümüne bak.
+`Yalnızca ... değil` yapısı gerçek bir karşıtlık kuruyorsa korunabilir. `X değil, Y` yapay blog metninde insandakinin dokuz katıdır (1.000 sözcükte 0,3 → 2,7), kişisel yazıda dört katıdır (0,6 → 2,5), haber ve teknik belgede fark yoktur. "X değil, Y", "X'ten ziyade Y", "bir yandan ... öte yandan" gibi diğer karşıtlık kalıpları ve reddedilen tarafın uydurulup uydurulmadığı testi için [Retorik yapılar › Üretilmiş karşıtlık](retorik-yapilar.md#üretilmiş-karşıtlık) bölümüne bak.
 
 ### Vecize üretimi
 
@@ -359,7 +361,7 @@ Gerçekten cevabı açık olmayan soru, konuşma veya denemede kalabilir. Retori
 
 ## Görüş ambalajı
 
-Deneme, köşe yazısı, kişisel blog ve sosyal medya gönderisinde yazarın görüşü ve çıkardığı ders metnin içeriğidir; silinmez. Ama görüşü taşıyan hazır kalıp yazarın sesi değildir. Model bu iki şeyi karıştırdığında kalıbı "yazarın görüşü" diye olduğu gibi bırakır ya da aynı imgeyi daha sakin sözcüklerle yeniden kurar. Sonuç, düzenlenmiş ama hâlâ yapay okunan bir metindir.
+Deneme, köşe yazısı, kişisel blog ve sosyal medya gönderisinde yazarın görüşü ve çıkardığı ders metnin içeriğidir; silinmez. Ama görüşü taşıyan hazır kalıp yazarın sesi değildir. Kalıp en çok son üç cümlede toplanır ([Kapanış dersi](ton-ve-anlati.md#kapanış-dersi)). Model bu iki şeyi karıştırdığında kalıbı "yazarın görüşü" diye olduğu gibi bırakır ya da aynı imgeyi daha sakin sözcüklerle yeniden kurar. Sonuç, düzenlenmiş ama hâlâ yapay okunan bir metindir.
 
 Karar sorusu: bu ifade yalnızca bu yazara ve bu konuya mı ait, yoksa başka herhangi bir konunun yazısına da yapıştırılabilir mi? Yapıştırılabiliyorsa ambalajdır. Ambalajın altındaki önermeyi (varsa) ve gücünü koru; imgeyi, formülü ve süsü at.
 
@@ -523,7 +525,7 @@ Her maddeyi `**Hız:**`, `**Güvenlik:**`, `**Verimlilik:**` biçiminde kurmak s
 
 ### Emoji ve ünlem
 
-Emoji ve ünlem tek başına yapaylık göstergesi değildir. Kurumsal veya bilgi verici metinde heyecan üretmek için eklenmişse çıkar; kişisel veya sosyal medya metninde yazarın sesinin parçası olabilir.
+Emoji ve ünlem tek başına yapaylık göstergesi değildir. Türkçe ölçümde ünlemli cümle ayırmaz, gülücük insan yazısında kalmıştır ([Tavır](ton-ve-anlati.md#tavır-sözcük-değil-duruş)). Kurumsal veya bilgi verici metinde heyecan üretmek için eklenmişse çıkar; kişisel veya sosyal medya metninde yazarın sesinin parçası olabilir.
 
 ### Başlık sonrası boş cümle
 
@@ -543,9 +545,9 @@ Emoji ve ünlem tek başına yapaylık göstergesi değildir. Kurumsal veya bilg
 
 ### Noktalama ve biçim koruması
 
-Uzun çizgi, parantez ve iki nokta tek başına yapaylık kanıtı değildir. Uzun çizgi İngilizcede yapay zekâ izi sayılır, Türkçe ölçümde hiçbir düzyazı türünde ayırmaz. Kaynak işaretlerini, dipnotları, URL'leri, Markdown bağlantılarını, kodu ve tablo yapısını kullanıcı istemedikçe değiştirme.
+Uzun çizgi, parantez ve iki nokta tek başına yapaylık kanıtı değildir. Ayraç insan yazısında daha sıktır. Uzun çizgi İngilizcede yapay zekâ izi sayılır, Türkçe ölçümde hiçbir düzyazı türünde ayırmaz. Kaynak işaretlerini, dipnotları, URL'leri, Markdown bağlantılarını, kodu ve tablo yapısını kullanıcı istemedikçe değiştirme.
 
-Noktalı virgülün anlamı türe bağlıdır: akademik, teknik ve blog metninde yapay zekâ insandan 1,6–7 kat sık kullanır, haber ve hukukta artmaz ([ölçüm](insan-yz-olcumu.md#yaygın-inançlar-ve-ölçüm)). Kaynaktaki noktalı virgül kalabilir. Düzenleme kaynakta olmayan noktalı virgülü iki cümleyi yapıştırmak için eklemez.
+Noktalı virgülün anlamı türe bağlıdır: akademik, teknik, blog ve kişisel metinde yapay zekâ insandan 1,6–5 kat sık kullanır, haber ve hukukta artmaz ([ölçüm](insan-yz-olcumu.md#yaygın-inançlar-ve-ölçüm)). Kaynaktaki noktalı virgül kalabilir. Düzenleme kaynakta olmayan noktalı virgülü iki cümleyi yapıştırmak için eklemez.
 
 **Önce**
 
@@ -556,6 +558,18 @@ Noktalı virgülün anlamı türe bağlıdır: akademik, teknik ve blog metninde
 > Sistem iki bölgede kullanılıyor. Veri doğrulama sürüyor, sonuçlar günlük izleniyor.
 
 Üç bağımsız durum bildirimi arasında noktalı virgülün taşıdığı bir ilişki yoktur. İlişki varsa adıyla kurulur (`ise`, `ama`, `-ken`, `-dığı için`) ve kaynağın kurduğundan güçlü olmaz. İçinde virgül bulunan sıralama ve ondalık sayı listesi noktalı virgülünü korur.
+
+**Cümle içinde iki nokta** yalnız blogda ayırır (1.000 sözcükte 3,5 → 8,0). Yapay yazı bilgiyi önce duyurur, sonra verir.
+
+**Önce**
+
+> Asıl fark başka yerde yatıyor: yeni sürüm veriyi diske yazmadan önce sıkıştırıyor.
+
+**Sonra**
+
+> Asıl fark, yeni sürümün veriyi diske yazmadan önce sıkıştırması.
+
+Listeyi, alıntıyı, kodu ve alan etiketini açan iki nokta kalır.
 
 ## Yanlış pozitifler
 
@@ -639,4 +653,4 @@ Soyut değerlendirme yeni bir değerlendirme ifadesiyle yeniden kurulmaz; kaynak
 
 > İstanbul'da sabah vapuru beni sakinleştiriyor, akşam trafiği ise yoruyor.
 
-Birinci kişi ve kişisel deneyimler kaynakta bulunduğu için korunur.
+Birinci kişi ve kişisel deneyimler kaynakta bulunduğu için korunur. Anı, gönderi ve öyküde kapanış dersi, dekor, bedene yazılmış duygu ve nostaljik `o` için [Ton ve anlatı](ton-ve-anlati.md) dosyasına bak.

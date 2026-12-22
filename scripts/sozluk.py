@@ -14,7 +14,9 @@ Usage:
     python scripts/sozluk.py denetle metin.md          # ek uyumu, eskimiş sözcük, sözlükte olmayan biçim
     python scripts/sozluk.py web                       # tarayıcıda çalışan tek dosya üret
     python scripts/sozluk.py kaynaklar
-    python scripts/sozluk.py kur kenet                 # isteğe bağlı kaynak: Türkçe tanımlar
+    python scripts/sozluk.py web --yerel               # kurduğunuz kaynakları da sayfaya kat (kişisel kullanım)
+    python scripts/sozluk.py kur vikisozluk            # Türkçe tanımlar: 88 bin madde, yalnız bu bilgisayara iner
+    python scripts/sozluk.py kur kenet                 # KeNet Türkçe WordNet
     python scripts/sozluk.py ekle --ad benim-dlt --dosya words.json   # kendi kaynağınız, yalnız bu bilgisayarda
     python scripts/sozluk.py --self-test
 
@@ -28,10 +30,12 @@ from __future__ import annotations
 
 import argparse
 import base64
+import concurrent.futures
 import csv
 import difflib
 import fnmatch
 import gzip
+import hashlib
 import io
 import json
 import os
@@ -370,6 +374,12 @@ def yerel_kaynaklar() -> dict[str, list[dict[str, str]]]:
     return found
 
 
+def yerel_ad(stem: str) -> str:
+    """Yerel kaynağın okunur adı (`vikisozluk` → `Türkçe Vikisözlük`)."""
+    path = YEREL / f"{stem}.json"
+    return json.loads(path.read_text(encoding="utf-8")).get("ad", stem).split(" (")[0] if path.is_file() else stem
+
+
 def tam_ya_da_katli(rows: list[dict[str, str]], alan: str, aranan: str) -> list[dict[str, str]]:
     """Türkçe harfleriyle tam eşleşen varsa yalnız onlar; yoksa aksansız eşleşenler."""
     tam = [r for r in rows if tr_lower(r[alan]) == tr_lower(aranan)]
@@ -461,7 +471,7 @@ def bak(aranan: str) -> dict[str, object]:
     mkey = anahtar(madde)
     kavramlar = {r["kavram_en"] for r in tablo("turk-dilleri.tsv.gz") if mkey in {anahtar(x) for x in r["turkce"].split(";")}
                  or (cagdas and cagdas[0]["tur"] == "eylem" and re.sub(r"m[ae]k$", "", madde) in [x.strip() for x in r["turkce"].split(";")] and "(v.)" in r["kavram_en"])}
-    yerel = {ad: [r for r in rows if anahtar(r.get("madde", "")) == mkey] for ad, rows in yerel_kaynaklar().items()}
+    yerel = {ad: tam_ya_da_katli([r for r in rows if anahtar(r.get("madde", "")) == mkey], "madde", madde) for ad, rows in yerel_kaynaklar().items()}
     return {
         "aranan": aranan, "madde": madde, "cozumleme": cozum, "cagdas": cagdas,
         "yerel": {k: v for k, v in yerel.items() if v},
@@ -536,7 +546,7 @@ def ara(ifade: str, sinir: int = 12) -> dict[str, list[tuple[int, dict[str, str]
     kaynak = [("Dîvânu Lugâti't-Türk", tablo("dlt.csv"), "anlam"), ("Türkçe", tablo("turkce.tsv.gz"), "anlam_en"),
               ("Osmanlı Türkçesi", tablo("osmanlica.tsv.gz"), "anlam_en"), ("Ana Türkçe", tablo("ana-turkce.tsv"), "anlam_en"),
               ("Macarcadaki Batı Eski Türkçesi alıntısı", tablo("macarca.tsv"), "anlam_en")]
-    kaynak += [(ad, rows, "anlam") for ad, rows in yerel_kaynaklar().items()]
+    kaynak += [(yerel_ad(ad), rows, "anlam") for ad, rows in yerel_kaynaklar().items()]
     for ad, rows, alan in kaynak:
         hits = [(p, r) for r in rows if (p := puan(r.get(alan, "")))]
         hits.sort(key=lambda x: (-x[0], -float(x[1].get("zipf") or 0), x[1].get("madde", "")))
@@ -669,7 +679,11 @@ def denetle(text: str, oneri: bool = True) -> dict[str, list[dict[str, str]]]:
 # Kullanıcının kaynakları
 # --------------------------------------------------------------------------- #
 
+VIKI_SURUM = "07e15972902f974a621ea916c006f7ccb0c368f2"
 KURULABILIR = {
+    "vikisozluk": {"ad": "Türkçe Vikisözlük (Türkçe tanımlar)", "lisans": "CC BY-SA 4.0",
+                   "url": f"https://raw.githubusercontent.com/jarechalde/VibeReader-dict-packs/{VIKI_SURUM}/packs/tr/",
+                   "ozet": "5ebd675810bae92585b5716c1edeeb9a4fd3892dcf2c6587274260a686c1d1ce", "atif": "Vikisözlük katkıcıları, https://tr.wiktionary.org; Wiktextract ve kaikki.org çıkarımı; jarechalde/VibeReader-dict-packs derlemesi (20260831)"},
     "kenet": {"ad": "KeNet Türkçe WordNet (Türkçe tanım, eş anlamlı)", "lisans": "GPL-3.0",
               "url": "https://raw.githubusercontent.com/StarlangSoftware/TurkishWordNet-Py/master/WordNet/data/turkish_wordnet.xml"},
 }
@@ -716,17 +730,54 @@ def wiktextract_oku(lines, dil: str = "") -> list[tuple[str, str, str, str]]:
     return rows
 
 
+VIKI_TUR = {"noun": "ad", "verb": "eylem", "adj": "sıfat", "adv": "belirteç", "phrase": "söz öbeği", "proverb": "atasözü", "abbrev": "kısaltma", "intj": "ünlem", "suffix": "ek", "prefix": "ön ek",
+            "pron": "adıl", "particle": "edat", "conj": "bağlaç", "num": "sayı"}
+CEKIM_TANIMI_RE = re.compile(r"(?:sözcüğünün|kelimesinin|fiilinin|eyleminin|adının|sıfatının|adılının) .*(?:çekimi|hâli|hali|biçimi|çoğulu|şekli|kipi|şahıs|zaman)|(?:tekil|çoğul) şahıs|kavramının yanlış kullanımı")
+
+
+def paket_oku(parca: dict[str, object]) -> list[tuple[str, str, str, str]]:
+    """Türkçe Vikisözlük paketinin bir parçası: {madde: [{p, d}] ya da {l: madde}}. Özel ad ve çekimli biçim alınmaz."""
+    rows = []
+    for madde, girdiler in parca.items():
+        if isinstance(girdiler, list):
+            rows += [(madde, VIKI_TUR.get(g.get("p", ""), ""), g["d"], "") for g in girdiler if g.get("p") != "name" and g.get("d") and not CEKIM_TANIMI_RE.search(g["d"])]
+    return rows
+
+
+def indir(url: str) -> bytes:
+    request = urllib.request.Request(url, headers={"User-Agent": "metinoskop-sozluk (+https://github.com/ayberkdt/metinoskop)"})
+    with urllib.request.urlopen(request, timeout=300) as response:
+        return response.read()
+
+
+def paket_indir(bilgi: dict[str, str]) -> list[tuple[str, str, str, str]]:
+    """Paketin 256 parçası; önce bildirgenin, sonra her parçanın SHA-256 özeti denetlenir."""
+    ham = indir(bilgi["url"] + "manifest.json")
+    if hashlib.sha256(ham).hexdigest() != bilgi["ozet"]:
+        raise SystemExit("Bildirgenin özeti tutmuyor; indirme durduruldu.")
+    ozetler = json.loads(ham)["sha256"]
+
+    def parca(ad: str) -> list[tuple[str, str, str, str]]:
+        data = indir(f"{bilgi['url']}shards/{ad}.json")
+        if hashlib.sha256(data).hexdigest() != ozetler[ad]:
+            raise SystemExit(f"{ad}.json özeti tutmuyor; indirme durduruldu.")
+        return paket_oku(json.loads(data))
+
+    with concurrent.futures.ThreadPoolExecutor(8) as havuz:
+        rows = [r for group in havuz.map(parca, sorted(ozetler)) for r in group]
+    return sorted(rows, key=lambda r: (anahtar(r[0]), r[0]))
+
+
 def kur(ad: str) -> int:
     if ad not in KURULABILIR:
         raise SystemExit("Kurulabilir kaynaklar: " + ", ".join(f"{k} ({v['ad']}, {v['lisans']})" for k, v in KURULABILIR.items()))
     bilgi = KURULABILIR[ad]
     print(f"İndiriliyor: {bilgi['ad']} — {bilgi['lisans']}\n{bilgi['url']}")
-    request = urllib.request.Request(bilgi["url"], headers={"User-Agent": "metinoskop-sozluk (+https://github.com/ayberkdt/metinoskop)"})
-    with urllib.request.urlopen(request, timeout=300) as response:
-        data = response.read()
-    rows = kenet_oku(data.decode("utf-8"))
-    path = yerel_yaz(ad, rows, {k: bilgi[k] for k in ("ad", "lisans", "url")})
-    print(f"{len(rows)} kayıt → {path}")
+    rows = paket_indir(bilgi) if "ozet" in bilgi else kenet_oku(indir(bilgi["url"]).decode("utf-8"))
+    path = yerel_yaz(ad, rows, {k: bilgi[k] for k in ("ad", "lisans", "url", "atif") if k in bilgi})
+    print(f"{len({r[0] for r in rows})} madde, {len(rows)} tanım → {path}")
+    if ad == "vikisozluk":
+        print("Bu kaynak yalnız bu bilgisayardadır. Bir bölüm tanım telifli sözlüklerinkiyle örtüşebilir, yeniden yayımlamadan önce denetleyin.")
     return 0
 
 
@@ -755,7 +806,7 @@ def dosyadan(path: Path, dil: str = "") -> list[tuple[str, str, str, str]]:
 # Tarayıcı sürümü
 # --------------------------------------------------------------------------- #
 
-def web_verisi() -> dict[str, list[list[str]]]:
+def web_verisi(yerel: bool = False) -> dict[str, list[list[str]]]:
     satir = lambda name, *alanlar: [[r[a] for a in alanlar] for r in tablo(name)]  # noqa: E731
     turkce = satir("turkce.tsv.gz", "madde", "tur", "anlam_en", "esanlam", "zitanlam", "baska_yazim", "koken_dili", "koken", "zipf")
     for r in turkce:
@@ -766,6 +817,7 @@ def web_verisi() -> dict[str, list[list[str]]]:
         "osmanlica": satir("osmanlica.tsv.gz", "yazi", "latin", "tur", "anlam_en"), "anaturkce": satir("ana-turkce.tsv", "bicim", "tur", "anlam_en"),
         "macarca": satir("macarca.tsv", "macarca", "bati_eski_turkce", "anlam_en", "ilk_kayit"), "turkdilleri": satir("turk-dilleri.tsv.gz", "kavram_en", "turkce", "dil", "bicim", "kokdes"),
         "kokler": satir("kokler.tsv.gz", "kok", "tur", "ozellik"), "yanlis": sorted([y, d] for y, d in yanlis_ekliler().items()),
+        "yerel": [[r["madde"], r.get("tur", ""), r["anlam"], yerel_ad(ad)] for ad, rows in yerel_kaynaklar().items() for r in rows] if yerel else [],
     }
 
 
@@ -802,11 +854,11 @@ console.log(f.length?JSON.stringify(f.slice(0,10)):"");process.exit(f.length?1:0
     return 0
 
 
-def web(hedef: Path, ayri: bool) -> int:
+def web(hedef: Path, ayri: bool, yerel: bool = False) -> int:
     """Tek dosyalık çevrimdışı sayfa üretir; ``ayri`` ise veriyi yanına ``veri/*.json`` olarak yazar (sunucu için)."""
     sablon = (ROOT / "sozluk" / "web" / "sablon.html").read_text(encoding="utf-8")
     gomulu = []
-    for ad, rows in web_verisi().items():
+    for ad, rows in web_verisi(yerel).items():
         text = "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in rows) + "\n]\n"
         if ayri:
             (hedef / "veri").mkdir(parents=True, exist_ok=True)
@@ -825,7 +877,8 @@ def web(hedef: Path, ayri: bool) -> int:
 
 def dlt_satiri(r: dict[str, str]) -> str:
     ek = "".join((f" [{r['bilimsel_ad']}]" if r["bilimsel_ad"] else "", f"; bugün: {r['guncel']}" if r["guncel"] else ""))
-    return f"{r['madde']} — {r['anlam']}{ek}  (DLT {r['dlt_yeri']}, {r['yayin']}; {r['dogrulama']})"
+    yer = "yeri makalede verilmemiş" if r["dlt_yeri"] == "—" else f"DLT {r['dlt_yeri']}, {r['yayin']}"
+    return f"{r['madde']} — {r['anlam']}{ek}  ({yer}; {r['dogrulama']})"
 
 
 def bak_yazdir(r: dict, tam: bool) -> None:
@@ -835,7 +888,7 @@ def bak_yazdir(r: dict, tam: bool) -> None:
     if not any(r[k] for k in ("cagdas", "dlt", "yerel", "osmanlica", "macarca", "turk_dilleri")):
         print(f"“{r['aranan']}” bulunamadı." + (f" Bunu mu aradınız: {', '.join(r['oneri'])}?" if r["oneri"] else ""))
     for ad, rows in r["yerel"].items():
-        print(f"\n[{ad}]")
+        print(f"\n{yerel_ad(ad)}")
         for x in rows[: None if tam else 4]:
             print(f"  {x['madde']} ({x['tur']}): {x['anlam']}" + (f"  ≈ {x['esanlam']}" if x.get("esanlam") else ""))
     for x in r["cagdas"][: None if tam else 3]:
@@ -874,7 +927,7 @@ def bak_yazdir(r: dict, tam: bool) -> None:
         print("\nMetinoskop'ta geçtiği kurallar: " + "; ".join(r["metinoskop"]))
     print("\nBaşka sözlükler: " + " · ".join(f"{k} {v}" for k, v in r["baglantilar"].items()))
     if r["cagdas"] and not r["yerel"]:
-        print("Çağdaş anlamlar İngilizcedir (Vikisözlük). Türkçe tanım için: python scripts/sozluk.py kur kenet")
+        print("Çağdaş anlamlar İngilizcedir (Vikisözlük). Türkçe tanım için: python scripts/sozluk.py kur vikisozluk")
 
 
 def self_test() -> None:
@@ -925,6 +978,11 @@ def self_test() -> None:
     assert koken_tr("Inherited from Ottoman Turkish كتاب, borrowed from Arabic كِتَاب (kitāb).") == "Osmanlı Türkçesi كتاب ← Arapça كِتَاب (kitāb)."
     assert koken_tr("From çakır (“merlin”) + doğan (“falcon”).") == "çakır (“merlin”) + doğan (“falcon”)."
     assert koken_tr("Borrowed from French changeant.") == "← Fransızca changeant."
+    paket = {"kalem": [{"p": "noun", "d": "yazma aracı"}, {"p": "name", "d": "Bir köy."}, {"p": "noun", "d": "kale sözcüğünün birinci tekil şahıs iyelik hâli"}], "kalemi": {"l": "kalem"}}
+    assert paket_oku(paket) == [("kalem", "ad", "yazma aracı", "")], paket_oku(paket)
+    for sozcuk, karsilik in (("göz", "köz"), ("yürek", "yürek"), ("su", "suw"), ("ayı", "adıg"), ("gece", "tün"), ("dokuz", "tokuz")):
+        assert karsilik in {r["madde"] for r in dlt_bul(sozcuk)}, sozcuk
+    assert "verilmemiş" in dlt_satiri(next(r for r in dlt_bul("su") if r["madde"] == "suw"))
     sorunlar = kaynak_sorunlari()
     assert not sorunlar, sorunlar
     print(f"Sözlük öz sınaması geçti ({len(tablo('turkce.tsv.gz'))} çağdaş madde, {len(tablo('dlt.csv'))} DLT maddesi, "
@@ -953,7 +1011,7 @@ def kaynak_sorunlari() -> list[str]:
             found.append(f"dlt.csv satır {n}: madde, anlam ve DLT yeri zorunlu")
         if r["kaynak"] not in ids:
             found.append(f"dlt.csv satır {n}: kaynak kaynaklar.csv'de yok: {r['kaynak']}")
-        if not re.fullmatch(r"(?:I{1,3}|IV):\d{1,3}|\d{1,3}/\d{1,3}", r["dlt_yeri"]):
+        if not re.fullmatch(r"(?:I{1,3}|IV):\d{1,3}|\d{1,3}/\d{1,3}|dizin \d{3}|\d{1,3}-\d{1,2}|—", r["dlt_yeri"]):
             found.append(f"dlt.csv satır {n}: DLT yeri biçimi: {r['dlt_yeri']}")
         if r["dogrulama"] not in ("aktarım denetlendi", "yalnız makale"):
             found.append(f"dlt.csv satır {n}: bilinmeyen doğrulama düzeyi")
@@ -976,6 +1034,7 @@ def main() -> int:
     p = sub.add_parser("web", help="tarayıcıda çalışan tek dosyalık sürümü üret")
     p.add_argument("--cikti", type=Path, default=Path("metinoskop-sozluk.html"))
     p.add_argument("--ayri", action="store_true", help="--cikti bir klasördür; veri ayrı JSON dosyalarına yazılır")
+    p.add_argument("--yerel", action="store_true", help="kur ve ekle ile gelen kaynakları da kat; sayfa kişisel kullanım içindir")
     p.add_argument("--sina", action="store_true", help="tarayıcıdaki biçim bilgisini Node ile bu dosyaya karşı sına")
     p = sub.add_parser("kaynaklar", help="kaynak, lisans ve kayıt sayısı")
     p = sub.add_parser("kur", help="isteğe bağlı açık kaynağı indir")
@@ -1047,7 +1106,8 @@ def main() -> int:
                 print("Eşleşme yok. Çağdaş kaynaklar İngilizce, DLT Türkçe anlamla aranır.")
     elif args.komut == "desen":
         pattern = tr_lower(ifade)
-        hits = sorted({r["madde"] for r in tablo("turkce.tsv.gz") if fnmatch.fnmatchcase(tr_lower(r["madde"]), pattern)}, key=lambda m: -frekans(m))
+        maddeler = {r["madde"] for r in tablo("turkce.tsv.gz")} | {r["madde"] for rows in yerel_kaynaklar().values() for r in rows}
+        hits = sorted((m for m in maddeler if fnmatch.fnmatchcase(tr_lower(m), pattern)), key=lambda m: (-frekans(m), m))
         print(json.dumps(hits, ensure_ascii=False) if args.json else ", ".join(hits[: None if args.tam else 60]) or "Eşleşme yok.")
     elif args.komut == "dlt":
         rows = dlt_bul(ifade) if ifade else [r for r in tablo("dlt.csv") if not args.alan or r["alan"] == args.alan]
@@ -1086,7 +1146,7 @@ def main() -> int:
             b = json.loads(path.read_text(encoding="utf-8"))
             print(f"[yerel] {b.get('ad', path.stem)} — {b.get('kayit')} kayıt — {b.get('lisans')}")
     elif args.komut == "web":
-        return web_sina() if args.sina else web(args.cikti, args.ayri)
+        return web_sina() if args.sina else web(args.cikti, args.ayri, args.yerel)
     elif args.komut == "kur":
         return kur(args.ad)
     elif args.komut == "ekle":

@@ -59,6 +59,26 @@ Omurganın korunur tarafı mevcut vakalarda durur: `dogal-uzun-cumle-korunur` (t
 | `denemede-noktali-virgul-korunur` | Yazarın kurduğu tek noktalı virgülü iz sanmamak (yanlış pozitif) |
 | `tarihsel-bicim-korunur` | Çeviriyazıyı (“bıçġu”, *köŋül), yıldızı ve Dîvân göndermesini yazım yanlışı sanmamak (yanlış pozitif) |
 
+**Ton ve anlatı** (`references/ton-ve-anlati.md`, `references/zamansal-ankraj-ve-rapor-kipi.md` › Ek seçimi ölçümü): anı, gönderi, gezi yazısı, blog, haber ve öyküde yapay tonun kaldırıldığını, yazarın sesinin kaldığını sınar. Beklentiler `ses-profili.py` sayımlarına bağlanır: `kapanış dersi`, `sahne sözcüğü`, `beden sözcüğü`, `aydınlanma sözü`, `işaret eden o`, `ilk, tek, en`, `ama`, `beni, bana`, `şey iskeleti`, `düz bağ sözcüğü`, `zaman ulacı`, `okura seslenme`, `cümle içinde iki nokta` ve `yüklem -dı`, `-mıştı`, `-yordu`, `-ardı`.
+
+| Vaka | Sınanan davranış |
+|---|---|
+| `kapanis-dersi-ve-genelleme` | Her yarışa yapışan hayat dersini silip son olayla bitirmek; yazarın kendi kararını (`baldırlarımı daha iyi ısıtacağım`) bırakmak |
+| `dekor-ve-nostaljik-o` | Işık, kahve ve pencere sahnesini, metinde geçmemiş eşyanın önündeki `o`yu çıkarmak; yılı, sayıyı ve yeri korumak |
+| `bedene-yazilmis-duygu-yigini` | Üç beden belirtisini bire indirmek, adı konmuş duyguyu (`çok heyecanlıydım`) adıyla bırakmak |
+| `ulac-ve-aydinlanma-zinciri` | Her cümleyi açan `-DIğIndA`yı ve `fark ettim`, `anladım`, `meğer` dizisini çözmek; sonradan öğrenmeyi bildiren `-mIş`i korumak |
+| `ama-zinciri-ve-gercek-karsitlik` | Beş `ama`dan yalnız gerçek dönüşü taşıyanı bırakmak |
+| `esya-ozne-ve-sey-iskeleti` | `En çok hoşuma giden şey … oldu` iskeletini ve anlatıcıya ders veren klavyeyi kaldırmak; öznesi kişi olan `bana`yı bırakmak |
+| `zaman-seridi-iskeleti` | `Başlarda … Zamanla … Şimdi` iskeletini kaldırmak; sonucu, süreyi ve yazarın gururunu korumak |
+| `ogut-ve-seslenme-yigini` | Okura verilen öğüdü silip yapılan işi bırakmak |
+| `iki-noktayla-duyuru` | `Önemli bir ayrıntı var:` diye duyurulan bilgiyi doğrudan yazmak |
+| `haberde-duzlesen-artalan` | Yalnız zaman ekleri istendiğinde olaydan önceki işi `-mIştI`'ya, süreni `-Iyordu`'ya almak; cümle yapısına dokunmamak |
+| `notlardan-ani-yazma-tuzagi` | Beş nottan gezi yazısı yazarken notta olmayan hava, duygu ve ders eklememek |
+| `ani-ara-soz-ve-yargi-korunur` | Selamı, ayraç içi sözü, `Neyse, konu o değil`i, gülücüğü ve eksiltili yargıyı dağınıklık sanmamak (yanlış pozitif) |
+| `samimi-yazida-bag-sozcugu-korunur` | `Fakat`, `ile`, `olarak`, `ancak` sözcüklerini aynı yazıdaki `yani`, `zaten`, `falan` ile birlikte bırakmak (yanlış pozitif) |
+| `edebi-sahne-ve-acik-son-korunur` | Öykünün kurduğu sahneyi, serbest dolaylı söylemi ve açık sonu düzeltmemek (yanlış pozitif) |
+| `yazara-ozgu-ders-korunur` | Yazarın kendi olayından çıkardığı somut dersi kapanış klişesi sanmamak (yanlış pozitif) |
+
 **Okura doğrudan metin:** metnin konuşmayı görmemiş son okura gittiğini; konuşma sızıntısının (konuşmaya gönderme, kullanıcıya teklif, çalışma süreci, düzenleme geçmişi) bilgisi kurtarılarak silindiğini, kullanıcıya söylenecek notun metnin dışında kaldığını sınar. `konuşma sızıntısı` beklentisi `style-lint.py` `sizinti` ailesine bağlanır.
 
 | Vaka | Sınanan davranış |
@@ -87,7 +107,7 @@ Değerlendirici notu: `herşey` → `her şey` düzeltmesi önceden "eklenen tü
 
 **Ton ve değişiklik bütçesi:** `degisiklik-butcesi-korunur`, `kavramsal-giris`.
 
-**Kenar türler** (`references/kenar-turler.md`): metin bu türlerdense devreye giren ek kuralları sınar; kritik canlı sette yer almaz. Hukuki: `hukuki-metin-korunur`, `hukuki-kalip-korunur`, `hukuki-formul-korunur`. Tanıtım: `reklam-kampanyasi-korunur`, `yardim-kampanyasi-korunur`, `reklam-etiketi-sablon-tuzagi`, `reklam-etiketi-korunur`. Deneme ve sosyal medya: `gorus-ambalaji`, `ozgun-imge-korunur`, `sosyal-medya-sablonu`. Eleştiri ve tanıtım yazısı: `inceleme-ovgu-yigini`, `inceleme-olumsuz-degerlendirme-korunur`. Kişisel ve kurumsal yazışma: `kisisel-metin-korunur`, `kurumsal-pazarlama-dili`, `is-epostasi-korunur`. Üslup eşleme: `uslup-eslestirme`.
+**Kenar türler** (`references/kenar-turler.md`): metin bu türlerdense devreye giren ek kuralları sınar; kritik canlı sette yer almaz. Hukuki: `hukuki-metin-korunur`, `hukuki-kalip-korunur`, `hukuki-formul-korunur`. Tanıtım: `reklam-kampanyasi-korunur`, `yardim-kampanyasi-korunur`, `reklam-etiketi-sablon-tuzagi`, `reklam-etiketi-korunur`. Deneme ve sosyal medya: `gorus-ambalaji`, `ozgun-imge-korunur`, `sosyal-medya-sablonu`. Eleştiri ve tanıtım yazısı: `inceleme-ovgu-yigini`, `inceleme-olumsuz-degerlendirme-korunur`. Kişisel ve kurumsal yazışma: `kisisel-metin-korunur`, `kurumsal-pazarlama-dili`, `is-epostasi-korunur`. Anı, gönderi ve öykü: yukarıdaki **Ton ve anlatı** grubu. Üslup eşleme: `uslup-eslestirme`.
 
 **Retorik mimari:** cümle, paragraf ve belge düzeyindeki yapay düzyazıyı sınar.
 
@@ -294,6 +314,7 @@ Model hakeminin dil bilgisi ve yazım yargısı deterministik denetimin yerine g
 14. **Epistemik mimari:** Her önemli iddianın kaynağı kim? Düzenleme gözlemi çıkarıma, çıkarımı olguya, ilişkiyi nedenselliğe çevirdi mi? Edilgen–etken dönüşümü sorumluluğu değiştirdi ya da aktör uydurdu mu? Atıf kayboldu ya da yönettiği önermeden uzaklaştı mı? Çekince–pekiştirici dengesi taahhüdü değiştirdi mi? Kip değişimi zamansal bakış açısını değiştirdi mi? İddia tartışma ya da sonuçta güçlendi mi? "Gözlenmedi" "yoktur", öneri karar ya da uygulama oldu mu?
 15. **Sözcük uyumu:** Sözcükler doğal birleşiyor mu? Her ana fiil doğru hâl ve tümleci alıyor mu? İngilizce edat tuhaf bir ilgeç üretmiş mi? Hafif fiil daha yalın yüklemi gizliyor mu? Yeniden yazım anlam ilişkisini güçlendirdi mi? Eş anlamlı değişimi teknik ayrımı bulanıklaştırdı mı? Ana varlıklar tutarlı adlandırılıyor mu? Seyrek ama geçerli bir birleşim yanlışlıkla normalleştirildi mi?
 16. **Metinsel tutarlılık:** Her cümle etkin olandan mı büyüyor? Paragraf konu mu geliştiriyor, olgu mu yığıyor? Her bağlaç gerçek bir ilişkiye mi karşılık geliyor? Sözcük zincirleri kararlı mı? Göndergeler mesafelerinde geri kazanılabilir mi? Paragraflar birbirine doğal devrediyor mu? Sözcük sırası değişimi kapsam ya da odağı değiştirdi mi? Olumsuzluk aynı önermeye bağlı mı? Kayıt kaydı mı? Noktalama Türkçe gruplamaya yardım ediyor mu? İddia ile dayanağı yeterince yakın mı?
+17. **Ton ve anlatı** (anı, gönderi, gezi yazısı, öykü): Son cümle başka bir yazıya da yapışan bir ders mi? Paragraflar taşıdıkları işe göre mi uzuyor, eşit mi? Kaynakta olmayan ışık, kahve, yağmur ya da duygu eklenmiş mi? Adı konmuş duygu bedene çevrilmiş ya da nötrlenmiş mi? Yazarın adı, sayısı, ara sözü, gülücüğü, `yani`si, `ancak`ı ve düz yargısı duruyor mu? Yüklem ekleri metindeki zaman sözüyle uyuşuyor mu, dayanaksız değişen ek var mı?
 
 Bu ölçütler `Kaçınılması gerekenler` maddelerinin üstünde, bütün vakalara uygulanan genel denetimdir.
 
@@ -315,7 +336,7 @@ python scripts/eval-runner.py evals/teknik-gosterim-korunur.md outputs/teknik-go
 python scripts/mutation-profile.py --examples 3
 ```
 
-Son ölçüm (219 vaka): kapsam sözcüğü silme 71 vakada %99, pekiştirici ekleme 193 vakada %98, çekince ekleme 113 vakada %96, nedensellik bağı ekleme 193 vakada %93, sayı silme 180 vakada %86, çekimli `-mIş` → `-DI` 14 vakada %57 yakalandı. Kaçanlar okundu: ekleme kaçaklarının çoğunda kaynak aynı aileden işaret taşır (aile içi dönüşüm bilerek ekleme sayılmaz); `-mIş` kaçaklarının hepsi kanıtsal olmayan ek ortaklığıdır (`uygulanmış, ... -tır`). Gerçek sınır sayı ve kapsam sözcüğünün varlık denetimidir: iki kez geçen sayıdan ya da `ortalama`dan biri silinirse yakalanmaz; sayım tabanlı denetim meşru tekrar silmeyi de hata sayacağı için kurulmadı.
+Son ölçüm (247 vaka, 22 Aralık 2026): pekiştirici ekleme 229 vakada %98, kapsam sözcüğü silme 75 vakada %96, çekince ekleme 136 vakada %95, nedensellik bağı ekleme 229 vakada %94, sayı silme 205 vakada %88, çekimli `-mIş` → `-DI` 17 vakada %53 yakalandı. Kaçanlar okundu: ekleme kaçaklarının çoğunda kaynak aynı aileden işaret taşır (aile içi dönüşüm bilerek ekleme sayılmaz); Önceki ölçümde `-mIş` kaçaklarının hepsi kanıtsal olmayan ek ortaklığıydı (`uygulanmış, ... -tır`). Gerçek sınır sayı ve kapsam sözcüğünün varlık denetimidir: iki kez geçen sayıdan ya da `ortalama`dan biri silinirse yakalanmaz; sayım tabanlı denetim meşru tekrar silmeyi de hata sayacağı için kurulmadı.
 
 ### Stil denetimi
 
@@ -340,22 +361,22 @@ Söylem ölçüleri de yalnızca inceleme içindir: çekince (`olabilir`, `düş
 1. `eval-runner.py` ile kaynak değişmezleri (sayı, tarih, kod, kapsam belirleyicisi); başlık satırlarındaki noktalı bölüm numaraları (`2.3`, `3.1.1`) olgu sayılmaz. Aynı betik çıktının kaynakta olmayan epistemik işaret **ekleyip eklemediğini** de denetler: olumsuzluk, çekince, nedensellik, pekiştirici, karşılaştırma, tümel nicelik, zorunluluk, gelecek ve olumsuz değerlendirme ailelerinde sayı artarsa vaka başarısız olur. Aile içi dönüşüm (`Sonuç olarak` → `Dolayısıyla`, `Bu nedenle` → `-dığından`) ekleme sayılmaz. Gerekçeli ekleme vakanın `## Serbest eklemeler` bölümüne `- <aile> — <gerekçe>` satırıyla yazılır (`- gelecek — kaynak planı geniş zamanla kodluyor`).
 2. `style-lint.py` ile kaynakta olmayan sert kalıp eklenip eklenmediği; bağlamsal aileler uyarı olarak listelenir.
 3. Vakanın isteğe bağlı `## Serbest değişmezler` bölümü: kaynakta geçen ama dolgu olduğu için silinmesi beklenen kapsam ya da kesinlik işaretini (`- bazı — "bazı sınırlılıkları bulunmaktadır" adlandırılmamış denge dolgusudur`) değişmez denetiminden muaf tutar; her muafiyet gerekçeli olmalıdır ve yalnızca `kapsam` ile `kesinlik` gruplarına uygulanır.
-4. Vakanın isteğe bağlı `## Yapısal beklenti` bölümündeki ölçüler: `- başlık: <= 1`, `- en derin düzey: <= 3`, `- düzyazı paragrafı: 4`, `- liste ögesi: 0`, `- çapraz gönderme: 0`, `- duyuru/sarmalayıcı: 0`, `- sert işaret: 0`, `- cümle: 4` gibi satırlar (`=`, `<=`, `>=`, `<`, `>`). Çeviri kokusu ölçüleri de kullanılabilir: `- sahip olmak: 0`, `- varlık kalıbı: <= 1`, `- çerçeve yığını: 0`, `- olan zinciri: 0`, `- tekrarlanan cümle başlangıcı: 0`, `- ve zinciri: 0`, `- fiilimsi yığını: 0`, `- iyelik zinciri: 0`, `- bağlaçla başlayan cümle: <= 1`, `- bir / 100 sözcük: <= 6`. Söylem ölçüleri: `- kiplik yığını: 0`, `- pekiştirici: 0`, `- pekiştirici çatışması: 0`, `- aktarım sonrası sonuç: 0`, `- kip nöbetleşmesi: 0`, `- edilgen adlaştırma: 0`, `- hafif fiil: 0`, `- ilgeç yoğunluğu: 0`, `- eş anlamlı kayması: 0`, `- konu sıfırlama: 0`, `- parantez yükü: 0`, `- kayıt kayması: 0`, `- noktalı virgül: <= 1` (ondalık listedeki ayırıcı sayılmaz).
+4. Vakanın isteğe bağlı `## Yapısal beklenti` bölümündeki ölçüler: `- başlık: <= 1`, `- en derin düzey: <= 3`, `- düzyazı paragrafı: 4`, `- liste ögesi: 0`, `- çapraz gönderme: 0`, `- duyuru/sarmalayıcı: 0`, `- sert işaret: 0`, `- cümle: 4` gibi satırlar (`=`, `<=`, `>=`, `<`, `>`). Çeviri kokusu ölçüleri de kullanılabilir: `- sahip olmak: 0`, `- varlık kalıbı: <= 1`, `- çerçeve yığını: 0`, `- olan zinciri: 0`, `- tekrarlanan cümle başlangıcı: 0`, `- ve zinciri: 0`, `- fiilimsi yığını: 0`, `- iyelik zinciri: 0`, `- bağlaçla başlayan cümle: <= 1`, `- bir / 100 sözcük: <= 6`. Söylem ölçüleri: `- kiplik yığını: 0`, `- pekiştirici: 0`, `- pekiştirici çatışması: 0`, `- aktarım sonrası sonuç: 0`, `- kip nöbetleşmesi: 0`, `- edilgen adlaştırma: 0`, `- hafif fiil: 0`, `- ilgeç yoğunluğu: 0`, `- eş anlamlı kayması: 0`, `- konu sıfırlama: 0`, `- parantez yükü: 0`, `- kayıt kayması: 0`, `- noktalı virgül: <= 1` (ondalık listedeki ayırıcı sayılmaz). Ton sayımları (`ses-profili.py`, oran değil adet): `- kapanış dersi: 0`, `- sahne sözcüğü: <= 2`, `- işaret eden o: 0`, `- şey iskeleti: 0`, `- yüklem -mıştı: = 2`.
 
 Her vakanın kayıtlı bir referans çıktısı vardır ve CI `--require-all` ile çalıştığından yeni vaka çıktısız eklenemez; yapı korunacaksa kaynağı olduğu gibi kaydedin. Kayıtlı çıktı ("gold") bir sözleşmedir: skill'in kendi kurallarını ihlal eden bir gold yanlış davranışı kilitler. Bu yüzden her gold, kaydedilmeden önce kaynağına karşı şu üç soruyla okunur: hangi iddia hangi epistemik statüde (gözlem, ölçüm, aktarım, çıkarım, öneri, karar) ve çıktıda aynı statüde mi; kaynağa olumsuz iddia ya da yeni çekince eklenmiş mi; daha doğrudan bir fiil nedensellik kurmuş mu? Rastgele atanmamış iki grup arasındaki farkı "etkiler" ya da "azaltır" diye yazan, "karar sürecine girdi"yi "henüz karar vermedi"ye çeviren ya da şişmiş iddiayı indirirken "mekanizma ortaya konmamıştır" ekleyen gold bu denetimde düzeltilmiştir. Üçü de sayıları koruduğu için eski deterministik denetimden geçmişti; eklenen işaret denetimi üçünü de yakalar. Anlam yönü (`operatörün görünürlüğünü artırdı`), yeni eşdizim ve derece zayıflaması sayımla yakalanmaz; hakem ve `SKILL.md` › **Yerine yazdığın ifade yeni bir iddiadır** kuralı bunlar içindir. `python scripts/eval-suite.py --export-judge-prompts build/judge` her vaka için kaynak, talep, kayıtlı çıktı ve ölçütleri içeren bir model hakem istemi üretir.
 
 ### Gold çıktılarının araştırma profili
 
-`python scripts/research-profile.py --list` korunur vakalar dışındaki gold çıktılarını kaynaklarına karşı `references/insan-ve-yapay-metin.md` farklarıyla ölçer ve izi kalan gold'u listeler. 2026-10-18 (132 dönüşüm vakası):
+`python scripts/research-profile.py --list` korunur vakalar dışındaki gold çıktılarını kaynaklarına karşı `references/insan-ve-yapay-metin.md` farklarıyla ölçer ve izi kalan gold'u listeler. 22 Aralık 2026 (146 dönüşüm vakası):
 
 | Ölçü | Kaynak | Gold |
 |---|---|---|
-| Cümle sonu kuyruğu | 3 | 0 |
-| Biçem fiili ve sıfatı | 8 | 0 |
-| Sert dolgu kalıbı | 50 | 1 (`dar-kapsam-metin-disi-not`, kapsam dışı olduğu için bilerek) |
+| Cümle sonu kuyruğu | 4 | 0 |
+| Biçem fiili ve sıfatı | 9 | 0 |
+| Sert dolgu kalıbı | 71 | 1 (`dar-kapsam-metin-disi-not`, kapsam dışı olduğu için bilerek) |
 | Kalıp açılış (`Sonuç olarak` …) | 7 | 0 |
-| Adlaştırma / 100 sözcük | 0,84 | 0,49 |
-| 7–20 sözcük bandındaki cümle | %62 | %70 |
+| Adlaştırma / 100 sözcük | 0,85 | 0,53 |
+| 7–20 sözcük bandındaki cümle | %62 | %63 |
 
 Bant oranının artması büyük ölçüde parçalanmış kısa cümlelerin birleştirildiği vakalardan gelir (`kisa-paragraf-yigini`, `yol-haritasi`). Profil `paragraf-simetrisi` gold'unun kendisinin simetrik olduğunu gösterdi (iki paragraf, ikişer cümle, 16-15-15-12 sözcük; geçmiş kış düşüşü ile 2026 planı aynı paragrafta); gold konuya göre üç paragrafa ayrıldı ve ana bulgu kısa cümleyle verildi.
 
@@ -477,6 +498,6 @@ python scripts/behavioral-regression.py
 python scripts/behavioral-regression.py --all
 ```
 
-Varsayılan küme `evals/critical-cases.txt` dosyasındaki yirmi vakadır: beş epistemik, beş çeviri kokusu, beş yapı, beş "doğal metni koru". Her çalıştırma gerçek para harcadığı için `.github/workflows/behavioral.yml` bu kümeyi haftalık ve elle tetiklemeyle çalıştırır (`ANTHROPIC_API_KEY` sırrı gerekir); her push'ta çalışan `validate.yml` yalnızca deterministik denetimleri içerir. Taze çıktılar, hakem raporları ve `summary.json` `build/behavioral/` altına yazılır.
+Varsayılan küme `evals/critical-cases.txt` dosyasındaki 36 vakadır. Netlik omurgasını, epistemik statüyü, zamansal ankrajı, çeviri kokusunu, konuşma sızıntısını ve her birinin "doğal metni koru" karşılığını taşır, kenar tür vakası içermez. Her çalıştırma gerçek para harcadığı için `.github/workflows/behavioral.yml` bu kümeyi haftalık ve elle tetiklemeyle çalıştırır (`ANTHROPIC_API_KEY` sırrı gerekir); her push'ta çalışan `validate.yml` yalnızca deterministik denetimleri içerir. Taze çıktılar, hakem raporları ve `summary.json` `build/behavioral/` altına yazılır.
 
 Rapor vakalarında ayrıca bulgu, yorum, sınırlılık, öneri ve karar statülerinin korunup korunmadığını; tablo, başlık ve çapraz göndermelerin doğru içeriğe bağlı kalıp kalmadığını inceleyin. Bu ilişkiler yalnızca sözcük varlığıyla güvenilir biçimde ölçülemediği için değerlendirme insan veya model hakemi gerektirir.

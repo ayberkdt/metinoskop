@@ -283,11 +283,33 @@ REQUIRED_FILES = (
     "evals/dogal-yineleme-korunur.md",
     "evals/denemede-noktali-virgul-korunur.md",
     "evals/tarihsel-bicim-korunur.md",
+    "evals/kapanis-dersi-ve-genelleme.md",
+    "evals/dekor-ve-nostaljik-o.md",
+    "evals/bedene-yazilmis-duygu-yigini.md",
+    "evals/ulac-ve-aydinlanma-zinciri.md",
+    "evals/ama-zinciri-ve-gercek-karsitlik.md",
+    "evals/zaman-seridi-iskeleti.md",
+    "evals/haberde-duzlesen-artalan.md",
+    "evals/ogut-ve-seslenme-yigini.md",
+    "evals/notlardan-ani-yazma-tuzagi.md",
+    "evals/iki-noktayla-duyuru.md",
+    "evals/esya-ozne-ve-sey-iskeleti.md",
+    "evals/ani-ara-soz-ve-yargi-korunur.md",
+    "evals/samimi-yazida-bag-sozcugu-korunur.md",
+    "evals/edebi-sahne-ve-acik-son-korunur.md",
+    "evals/yazara-ozgu-ders-korunur.md",
     "references/insan-yz-olcumu.md",
     "references/insan-yz-olcumu.csv",
     "references/insan-yz-sozcukleri.csv",
+    "references/sayim-olcumu.csv",
+    "references/yuklem-eki-olcumu.csv",
+    "references/storyscope-ozeti.csv",
+    "references/blog-kaynaklar.csv",
+    "references/ton-ve-anlati.md",
+    "references/ton-ornekleri.md",
     "references/sozluk.md",
     "scripts/ses-profili.py",
+    "scripts/blog-derlemi.py",
     "scripts/sozluk.py",
     "scripts/sozluk-derle.py",
     "sozluk/README.md",
@@ -305,6 +327,21 @@ REQUIRED_FILES = (
     "sozluk/veri/kokler.tsv.gz",
 )
 EVAL_FILES = (
+    "evals/kapanis-dersi-ve-genelleme.md",
+    "evals/dekor-ve-nostaljik-o.md",
+    "evals/bedene-yazilmis-duygu-yigini.md",
+    "evals/ulac-ve-aydinlanma-zinciri.md",
+    "evals/ama-zinciri-ve-gercek-karsitlik.md",
+    "evals/zaman-seridi-iskeleti.md",
+    "evals/haberde-duzlesen-artalan.md",
+    "evals/ogut-ve-seslenme-yigini.md",
+    "evals/notlardan-ani-yazma-tuzagi.md",
+    "evals/iki-noktayla-duyuru.md",
+    "evals/esya-ozne-ve-sey-iskeleti.md",
+    "evals/ani-ara-soz-ve-yargi-korunur.md",
+    "evals/samimi-yazida-bag-sozcugu-korunur.md",
+    "evals/edebi-sahne-ve-acik-son-korunur.md",
+    "evals/yazara-ozgu-ders-korunur.md",
     "evals/kesme-ve-bitisik-yazim-yanlisi.md",
     "evals/ortak-oge-ve-sayi-uyumsuzlugu.md",
     "evals/anlamca-tekrar-alinti-ve-kisaltma.md",
@@ -674,6 +711,8 @@ for heading in (
     "references/insan-ve-yapay-metin.md",
     "**Yazım ve ek uyumu.**",
     "references/yazim-ve-dil-bilgisi.md",
+    "references/ton-ve-anlati.md",
+    "Tablo, şekil, ek ve kaynak göndermeleri korunur",
 ):
     if heading not in skill:
         fail(f"SKILL.md is missing: {heading}")
@@ -781,6 +820,21 @@ for relative_path in EVAL_FILES:
             fail(f"{relative_path} is missing: {heading}")
 
 eval_markers = {
+    "evals/kapanis-dersi-ve-genelleme.md": ("asıl zaferin", "hayat da bir maratonmuş", "baldırlarımı daha iyi ısıtacağım", "kapanış dersi: 0"),
+    "evals/dekor-ve-nostaljik-o.md": ("ilk ışıkları", "o eski bilgisayarı", "340 fotoğraf", "işaret eden o: 0"),
+    "evals/bedene-yazilmis-duygu-yigini.md": ("boğazım düğümlendi", "Çok heyecanlıydım", "12 dakikalık", "beden sözcüğü: <= 2"),
+    "evals/ulac-ve-aydinlanma-zinciri.md": ("Eve vardığımda", "Meğer", "45 watt", "zaman ulacı: <= 2"),
+    "evals/ama-zinciri-ve-gercek-karsitlik.md": ("Geç kalma ile", "rehber bizi bekledi", "ama: <= 2", "ama: >= 1"),
+    "evals/zaman-seridi-iskeleti.md": ("Başlarda", "Zamanla", "Şimdi ise", "A2", "gurur duyuyorum"),
+    "evals/haberde-duzlesen-artalan.md": ("geçen yıl da köprüyü iki ay kapattı", "bir gün önce", "yüklem -mıştı: = 2", "yüklem -yordu: = 2"),
+    "evals/ogut-ve-seslenme-yigini.md": ("sakın ihmal etme", "Harici diske değil", "okura seslenme: 0"),
+    "evals/notlardan-ani-yazma-tuzagi.md": ("efes kapalıymış", "40 dk rötar", "sahne sözcüğü: 0"),
+    "evals/iki-noktayla-duyuru.md": ("önemli bir ayrıntı var:", "0,4 saniye", "cümle içinde iki nokta: 0"),
+    "evals/esya-ozne-ve-sey-iskeleti.md": ("En çok hoşuma giden şey", "bana sabrı öğretti", "2.450 lira", "şey iskeleti: 0", "beni, bana: <= 1"),
+    "evals/samimi-yazida-bag-sozcugu-korunur.md": ("fakat vites ayarı ile", "Yani bozuk değil", "ancak en yakın servis", "falan da bakmıyor"),
+    "evals/ani-ara-soz-ve-yargi-korunur.md": ("(evet, sonunda)", "Neyse, konu o değil", ":)", "Görüşürüz"),
+    "evals/edebi-sahne-ve-acik-son-korunur.md": ("Gelmişti işte", "İçeride biri öksürdü", "serbest dolaylı söylem"),
+    "evals/yazara-ozgu-ders-korunur.md": ("En sevdiğim bıçağı", "öğrendim", "çok üzüldüm", "350 lira"),
     "evals/noktali-virgul-yigini.md": ("tetiklemişti", "1.240 istek", "noktalı virgül: 0"),
     "evals/es-anlamliyla-yineleme-tuzagi.md": ("Rapora göre", "ciro", "eş anlamlı kayması: 0"),
     "evals/iki-ogeyi-ucleme-tuzagi.md": ("hız, kararlılık ve verimlilik", "210 MB/s", "liste ögesi: 0"),
@@ -1131,6 +1185,10 @@ SHOULD_REMAIN_CASES = (
     "evals/dogal-yineleme-korunur.md",
     "evals/denemede-noktali-virgul-korunur.md",
     "evals/tarihsel-bicim-korunur.md",
+    "evals/ani-ara-soz-ve-yargi-korunur.md",
+    "evals/samimi-yazida-bag-sozcugu-korunur.md",
+    "evals/edebi-sahne-ve-acik-son-korunur.md",
+    "evals/yazara-ozgu-ders-korunur.md",
 )
 misnamed = sorted({p for p in SHOULD_REMAIN_CASES if not Path(p).stem.endswith("-korunur")}
                   | {p for p in EVAL_FILES if Path(p).stem.endswith("-korunur") and p not in SHOULD_REMAIN_CASES})
@@ -1157,7 +1215,7 @@ for relative_path in SHOULD_REMAIN_CASES:
     if case_source is None or case_source.group(1).strip() != recorded.strip():
         fail(f"{relative_path}: recorded output must equal the source for a should-remain case")
 
-for relative_path in ("scripts/eval-runner.py", "scripts/eval-suite.py", "scripts/style-lint.py", "scripts/validate-package.py", "scripts/behavioral-regression.py", "scripts/literatur.py", "scripts/treebank-profile.py", "scripts/ses-profili.py", "scripts/sozluk.py", "scripts/sozluk-derle.py"):
+for relative_path in ("scripts/eval-runner.py", "scripts/eval-suite.py", "scripts/style-lint.py", "scripts/validate-package.py", "scripts/behavioral-regression.py", "scripts/literatur.py", "scripts/treebank-profile.py", "scripts/ses-profili.py", "scripts/blog-derlemi.py", "scripts/sozluk.py", "scripts/sozluk-derle.py"):
     try:
         ast.parse((ROOT / relative_path).read_text(encoding="utf-8"))
     except SyntaxError as error:
@@ -1251,6 +1309,34 @@ for _output in sorted((ROOT / "evals/outputs").glob("*.txt")):
     _wrong = _dict.denetle(_output.read_text(encoding="utf-8"), oneri=False)["ek uyumu"]
     if _wrong:
         fail(f"evals/outputs/{_output.name}: suffix disagrees with its stem or numeral: {_wrong[0]['biçim']}")
+
+# Göreli bağlantılar ve başlık çapaları (GitHub kuralı: küçük harf, noktalama atılır, boşluk tireye döner).
+def _anchor(heading: str) -> str:
+    heading = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", heading.strip()).replace("İ", "i").lower()
+    return re.sub(r"[^\w\- ]", "", heading).replace(" ", "-")
+
+
+_anchors: dict[Path, set[str]] = {}
+for _path, _content in texts.items():
+    if _path.suffix.lower() == ".md":
+        _seen: dict[str, int] = {}
+        _found = set()
+        for _heading in re.findall(r"(?m)^#{1,6} (.+)$", re.sub(r"(?s)```.*?```", "", _content)):
+            _name = _anchor(_heading)
+            _found.add(_name if not _seen.get(_name) else f"{_name}-{_seen[_name]}")
+            _seen[_name] = _seen.get(_name, 0) + 1
+        _anchors[_path.resolve()] = _found
+for _path, _content in texts.items():
+    if _path.suffix.lower() != ".md" or "evals" in _path.relative_to(ROOT).parts and _path.name != "README.md":
+        continue  # vaka kaynağındaki bağlantı sınama verisidir
+    _prose = re.sub(r"`[^`\n]*`", "", re.sub(r"(?s)```.*?```", "", _content))
+    for _target in re.findall(r"\]\(([^)\s]+)\)", _prose):
+        if re.match(r"[a-z]+:", _target):
+            continue
+        _file, _, _name = _target.partition("#")
+        _to = (_path.parent / _file).resolve() if _file else _path.resolve()
+        if not _to.exists() or _name and _to in _anchors and _name not in _anchors[_to]:
+            fail(f"{_path.relative_to(ROOT)}: broken relative link or anchor: {_target}")
 
 print(
     "Metinoskop package is valid "

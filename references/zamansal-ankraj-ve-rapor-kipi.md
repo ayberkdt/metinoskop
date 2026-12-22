@@ -19,9 +19,10 @@
 15. [Aktörlük ve kip](#aktörlük-ve-kip)
 16. [Rapor geneli kip doygunluğu](#rapor-geneli-kip-doygunluğu)
 17. [Paragraf düzeyinde zamansal tutarlılık](#paragraf-düzeyinde-zamansal-tutarlılık)
-18. [Türe göre kip davranışı](#türe-göre-kip-davranışı)
-19. [Karşı örnekler](#karşı-örnekler)
-20. [Aşırı düzeltme belirtileri](#aşırı-düzeltme-belirtileri)
+18. [Ek seçimi ölçümü](#ek-seçimi-ölçümü)
+19. [Türe göre kip davranışı](#türe-göre-kip-davranışı)
+20. [Karşı örnekler](#karşı-örnekler)
+21. [Aşırı düzeltme belirtileri](#aşırı-düzeltme-belirtileri)
 
 ## Kullanım ilkesi
 
@@ -218,7 +219,7 @@ Aynı biçimde, kaynakta süreklilik yoksa `-yordu`, düzenlilik yoksa `-ardı` 
 
 Üç kip üç ilişki taşır: artalan, ana olay dizisi, önceki olay.
 
-`scripts/style-lint.py` `-yordu` ve `-mıştı` biçimlerini ayrı kip sınıfı sayar. `-ardı` biçimini saymaz: `yapardı` ile `sardı` biçim bilgisiyle ayrılamaz, kararı hakem verir.
+`scripts/style-lint.py` `-yordu` ve `-mıştı` biçimlerini ayrı kip sınıfı sayar. `-ardı` biçimini saymaz: `yapardı` ile `sardı` yalnız biçime bakılarak ayrılamaz. `scripts/ses-profili.py --zaman` ikisini sözlükteki fiil kökleriyle ayırır.
 
 ## `-mıştır` biçimi
 
@@ -445,6 +446,54 @@ Rapor benzeri düzyazıda baskın zaman çizgisini sessizce kur: veri toplandı,
 Tamamlanmış olay biçim bilgisi raporda anlatı sürekliliği kurar: her yüklem aynı sınırlı diziyi ilerletir, yöntemin ne "yaptığını" tekrar tekrar tanımlamaz. `Veriler toplandı, temizlendi ve modele aktarıldı. Eğitim tamamlandıktan sonra test kümesi üzerinde doğrulama yapıldı.` dizisinde okur ilerleme yaşar; `Sistem verileri toplar, temizler ve modele aktarır. Ardından eğitim gerçekleştirir ve test kümesi üzerinde doğrulama yapar.` dizisi prosedürel durur.
 
 Çeşitliliği kip ilkesi yapma. Bir paragraf haklı olarak `incelendi`, `ölçüldü`, `karşılaştırıldı`, `doğrulandı` biçimlerini art arda taşıyabilir. Tekrarlanan geçmiş biçim bilgisi üslup başarısızlığı değildir; zamansal tutarlılığı sağlayan şey tam olarak o olabilir. Bir cümleyi `inceler`, ötekini `incelenmiştir`, bir başkasını `incelenmektedir` yaparak "güzelleştirme".
+
+## Ek seçimi ölçümü
+
+Türkçede insan ile yapay zekâ yüklem ekini farklı dağıtır. Tablo, cümlenin son sözcüğündeki ekin payını verir (%, insan → yapay). Kalın hücrede fark iki bölmede de aynı yöndedir ve en az beş model ailesinde görülür. Veri ve yöntem [İnsan–yapay zekâ ölçümü](insan-yz-olcumu.md) ile aynıdır, sayılar [`yuklem-eki-olcumu.csv`](yuklem-eki-olcumu.csv) dosyasındadır. Eki bulan sınıflandırıcı kök dizinine bakar, bu yüzden `Hava soğuktu` ve `Bu ilk işimdi` ad yüklemi, `İçeri girdi` yalın geçmiş sayılır. UD BOUN ve IMST'nin 13.495 cümlesinde (`treebank-profile.py --morph`) kesinliği `-DI`, `-Ir` ve ad yükleminde 0,96–0,98, `-mIştI`, `-Iyordu` ve `-mIş`'te 0,98–1,00, duyarlılığı hepsinde 0,96 ve üstüdür. `-ArdI`'da duyarlılık IMST'de 0,91'dir, BOUN'da ağaç bankası `bildirdi`, `getirdi` gibi yalın geçmişleri geniş zaman işaretlediği için ölçülemiyor. En zayıf sınıflar `-mAktA` (0,87) ve `-DIr`'dır (0,89).
+
+| Ek | akademik | haber | blog | teknik | hukuk | kişisel | öykü (insan) |
+|---|---|---|---|---|---|---|---|
+| `-DI` | 1,1 → 0,0 | **59,6 → 75,0** | 11,1 → 11,7 | 5,0 → 2,5 | 0,1 → 0,0 | **25,7 → 41,6** | 22,1 |
+| `-mIştI` | 0,0 → 0,0 | **5,9 → 0,5** | 1,5 → 1,0 | 0,6 → 0,0 | 0,0 → 0,0 | 3,7 → 2,9 | 5,1 |
+| `-Iyordu` | 0,0 → 0,0 | 0,9 → 0,3 | **1,0 → 2,7** | 0,2 → 0,1 | 0,0 → 0,0 | **3,5 → 6,7** | 8,9 |
+| `-ArdI` | 0,1 → 0,0 | 0,1 → 0,0 | 0,6 → 1,1 | 0,0 → 0,0 | 0,0 → 0,0 | 1,2 → 1,8 | 4,0 |
+| `-mIş` | 0,0 → 0,0 | 0,1 → 0,0 | 2,1 → 0,6 | 0,0 → 0,0 | 0,0 → 0,0 | 1,8 → 3,2 | 1,2 |
+| `-mIştIr` | **43,1 → 56,5** | 1,2 → 0,1 | 1,1 → 0,1 | 4,0 → 1,6 | 22,9 → 18,6 | 0,2 → 0,0 | 0,4 |
+| `-Iyor` | 0,0 → 0,0 | 13,7 → 10,4 | **16,6 → 26,4** | **5,4 → 0,4** | 0,0 → 0,0 | 13,1 → 14,3 | 3,8 |
+| `-Ir` | **7,0 → 1,8** | 0,8 → 0,3 | **15,1 → 22,5** | **34,1 → 67,6** | 48,9 → 40,4 | **6,3 → 2,1** | 8,3 |
+| `-mAktA` | **20,2 → 30,3** | 1,7 → 0,0 | **2,3 → 0,0** | **9,3 → 1,2** | 2,2 → 7,1 | 0,6 → 0,0 | 0,0 |
+| `-DIr` | **18,9 → 10,5** | 0,9 → 0,2 | 6,0 → 3,8 | **15,7 → 3,6** | 10,1 → 12,2 | 1,9 → 0,2 | 3,2 |
+| `-AcAk` | 2,6 → 0,0 | 4,9 → 7,8 | **4,7 → 2,2** | **7,2 → 1,3** | 0,7 → 0,0 | 2,6 → 1,2 | 1,8 |
+| `-mAlI` | 0,4 → 0,4 | 0,1 → 0,1 | 0,9 → 1,3 | 2,3 → 12,9 | 0,9 → 1,6 | 0,4 → 0,2 | 0,2 |
+| ad yüklemi, emir, eksilti | **6,4 → 0,5** | 10,1 → 5,4 | **36,6 → 26,5** | **16,1 → 8,8** | 14,4 → 20,0 | **38,7 → 25,4** | 39,8 |
+
+En uzun aynı ek dizisi, insan metinlerinin %95'inde en çok (cümle): akademik, haber, blog, teknik, hukuk, kişisel ve öykü sırasıyla 7, 8, 6, 4, 15, 6, 5.
+
+**Yapay metin eki teke indirir.** Üç kayma karar değiştirir:
+
+- **Haberde artalan kaybolur.** `-mIştI` %5,9'dan %0,5'e iner. Olaydan önce olmuş iş (`şirket geçen yıl da başvurmuştu`) ana olayın yanına `-DI` ile dizilir ve okur sırayı kaybeder. Kaynakta öncelik varsa `-mIştI` kalır.
+- **Teknik metinde her cümle geniş zaman olur.** `-Ir` %34,1'den %67,6'ya çıkar, tanımı kuran `-DIr`, süren durumu veren `-Iyor` ve beklentiyi veren `-AcAk` neredeyse silinir. `Varsayılan süre 30 saniyedir` cümlesi `Süre 30 saniye olarak ayarlanır`a dönmez.
+- **Kişisel yazıda yorum olaya döner.** `-DI` %25,7'den %41,6'ya çıkar, ad yüklemi azalır ([Ton ve anlatı](ton-ve-anlati.md#olay-var-yorum-yok)).
+
+Akademik özette yön başkadır: yapay metin `-mIştIr` ve `-mAktAdIr`'ı artırır, `-DIr`'ı ve ad yüklemini azaltır. `-mAktAdIr` haberde, blogda ve teknik metinde ise insanda daha sıktır.
+
+**"Zaman eklerini düzelt" dendiğinde:**
+
+1. `python scripts/ses-profili.py metin.md --tur haber --zaman` ile cümlelerin ek haritasını çıkar.
+2. Ana çizgiyi bul: tamamlanmış iş mi, genel bilgi mi, süren durum mu? Baskın ek odur.
+3. Çizgiden ayrılması gereken cümleyi zaman sözüyle bul: `daha önce`, `bir yıl önce`, `çoktan` → `-mIştI`. `O sırada`, `hâlâ` → `-Iyordu`. `Her sabah`, `genelde` → `-ArdI`. Aktarım → `-mIş`. Tanım → `-DIr` ya da ad yüklemi. Plan → `-AcAk`.
+4. Türün gerektirmediği `-mAktAdIr` ve `-mIştIr` yığınını yalın biçime indir. Ders notunda ve öğretici metinde genel bilgi `-Ir` ya da ad yüklemiyle verilir (bu tür ölçülmedi, çıkarımdır).
+5. Dayanağı olmayan cümleye dokunma. Dağılımı tutturmak için ek değiştirilmez.
+
+**Önce**
+
+> Belediye köprüyü salı günü trafiğe kapattı. Belediye geçen yıl da köprüyü iki ay kapattı. O sırada onarım ekipleri ayakları güçlendirdi. Köprüden her gün 40 bin araç geçti.
+
+**Sonra**
+
+> Belediye köprüyü salı günü trafiğe kapattı. Köprü geçen yıl da iki ay kapatılmıştı. O sırada onarım ekipleri ayakları güçlendiriyordu. Köprüden her gün 40 bin araç geçiyordu.
+
+`Geçen yıl` öncelik, `o sırada` süren iş, `her gün` yinelenen durum bildiriyor. Ana olay `-DI`'da kaldı.
 
 ## Türe göre kip davranışı
 

@@ -1,6 +1,6 @@
 # Kenar türler
 
-Metinoskop'un öncelikli alanı bilimsel ve teknik metindir. Bu dosya, ana alanın dışında kalan türlerin **ek** kurallarını toplar: hukuki metin, tanıtım ve pazarlama, deneme, köşe yazısı ve sosyal medya, eleştiri ve tanıtım yazısı (kitap ve film), kişisel yazışma, edebî metin ve üslup eşleme.
+Metinoskop'un öncelikli alanı bilimsel ve teknik metindir. Bu dosya, ana alanın dışında kalan türlerin **ek** kurallarını toplar: hukuki metin, tanıtım ve pazarlama, deneme, köşe yazısı ve sosyal medya, anı ve kişisel anlatı, eleştiri ve tanıtım yazısı (kitap ve film), kişisel yazışma, edebî metin ve üslup eşleme.
 
 **Ne zaman okunur.** Yalnızca düzenlenen metin bu türlerden biriyse. Bilimsel ya da teknik metinde bu dosyayı okuma; tek istisna, düzenlenen metin kullanım kılavuzu, talimat ya da arayüz dizesiyse okunan [Arayüz, yerelleştirme ve kullanım kılavuzu](#arayüz-yerelleştirme-ve-kullanım-kılavuzu) bölümüdür. Buradaki istisnalar (hukuki kalıbı koruma, ikna amacını koruma, yazara özgü imgeyi koruma, kişisel düzyazıda serbest sıra) bilimsel metne taşınmaz. Bilimsel metindeki alıntılanmış yasa maddesi, sözleşme formülü ya da reklam metni alıntı kuralıyla korunur; bunun için bu dosya gerekmez.
 
@@ -54,7 +54,21 @@ Soyut ifade her zaman gereksiz değildir; yazarın değerlendirmesini ya da ikna
 - Görüşü öneriye (`önemlidir` → `genişletilmeli`) ya da daha güçlü yargıya çevirme.
 - Sosyal medyada art arda retorik sorular, `Sonuç mu?` ile açılan açıklama, `Gelin birlikte bakalım`, tek cümlelik dramatik paragraflar, bilgi vermeyen süs emojisi ve her maddeyi `**Etiket:**` ile açan liste şablondur. Tek bir emoji, hashtag ya da yerleşik `çekinmeyin` kapanışı tek başına işaret değildir.
 - Ayrıntılı katalog: [Türkçe örüntüler › Görüş ambalajı](turkce-oruntuler.md).
+- Kişisel gönderi olay anlatıyorsa [Anı ve kişisel anlatı](#anı-ve-kişisel-anlatı) da geçerlidir.
 - Eval: `gorus-ambalaji`, `ozgun-imge-korunur`, `sosyal-medya-sablonu`.
+
+## Anı ve kişisel anlatı
+
+Anı, kişisel blog, gezi yazısı, olay anlatan gönderi ve konuşma metni. Ölçülen izler ve örnekler [Ton ve anlatı](ton-ve-anlati.md) dosyasındadır, düzenlemeden önce onu oku. Sıra yapıdan sözcüğe iner:
+
+1. **Kapanış.** Son cümle her yazıya yapışan bir ders, minnet ya da küçük gelecek planıysa sil, son olayla bitir. Yazarın özgül yargısı, vedası ve teşekkürü kalır.
+2. **Paragraf.** Eşit boylu paragrafları işine göre ayarla: geçiştirilen şey bir cümle, asıl olay uzun.
+3. **Açılış ve zaman.** `Başta`, `zamanla`, `şimdi` iskeletini kaldır, yazıyı okurun merak edeceği şeyle aç.
+4. **Sahne ve duygu.** Olayı değiştirmeyen ışık, kahve ve yağmur gider. Duygu bir kez, adıyla ya da davranışla verilir. Metinde geçmemiş şeyin önündeki `o` silinir.
+5. **Cümle.** Her cümleyi açan `-DIğIndA`, her olayı döndüren `ama`, her adımı büyüten `ilk`, `tek`, `en` seyrekleşir. Özne eşya ya da olaysa anlatıcı özneye döner (`Tuşların sesi beni şaşırttı` → `Tuşların sesine şaşırdım`).
+6. **Ses.** Ad, tarih, fiyat, ara söz, gülücük, yarım şaka ve düz yargı kalır. Yazarın `ancak`, `ile`, `olarak`, `çok`, `yani` sözcükleri de kalır, daha samimi ya da daha akıcı sanılan karşılığına çevrilmez ([Sarıldığı ve bıraktığı sözler](ton-ve-anlati.md#sarıldığı-ve-bıraktığı-sözler)). Metne samimiyet sözcüğü (`yani`, `işte`, `valla`) eklenmez.
+
+Yazma kipinde malzeme kullanıcının notudur. Notta olmayan hava, duygu, tanık ve ders yazılmaz, not nerede bitiyorsa metin orada biter ([Yazma kipi](ton-ve-anlati.md#yazma-kipi-nottan-anlatıya)). Eval: `kapanis-dersi-ve-genelleme`, `dekor-ve-nostaljik-o`, `bedene-yazilmis-duygu-yigini`, `notlardan-ani-yazma-tuzagi`, `esya-ozne-ve-sey-iskeleti`, `ani-ara-soz-ve-yargi-korunur`, `samimi-yazida-bag-sozcugu-korunur`.
 
 ## Eleştiri ve tanıtım yazısı
 
@@ -76,9 +90,15 @@ Kitap incelemesi, kitap tanıtımı ve film eleştirisi değerlendirme türlerid
 
 ## Edebî ve anlatı metni
 
+**Düzenlerken**
+
 - Anlatı yapısını yeniden kurmak bu skill'in kapsamı dışındadır: olay sırasını, sahneyi, bakış açısını ve sonucu değiştirme.
 - Bilinçli tekrar, ritim ve imge edebî metinde işlevdir; netlik omurgasının tekrar kuralı yalnızca açık dolgu ve sohbet kalıntısına uygulanır.
-- Edebî bağlamda işlev taşıyan, bilgi metninde klişe sayılacak ifadeyi koru.
+- Edebî bağlamda işlev taşıyan, bilgi metninde klişe sayılacak ifadeyi koru. Sahne sözcüğü edebî anlatıda olağandır (1.000 sözcükte 17), dekor kuralı burada uygulanmaz.
+- Kişinin konuşma biçimi, yanlış söyleyişi ve ağzı sestir, ölçünlü Türkçeye çevrilmez. Açık kalan uç kapatılmaz, söylenmemiş duyguya ad konmaz.
+- Anlatıcının sesine karışan kişi sesi (`Gelmeyecekti işte. Hiç gelmeyecekti.`) serbest dolaylı söylemdir, tırnağa ya da `diye düşündü`ye çevrilmez.
+
+**Yazarken** (kullanıcı öykü istediğinde) tema söylenmez, herkes aynı düzgün cümleyle konuşmaz, bir beklenti boşa çıkabilir, son ders vermez. Gerekçe ve ölçüm: [Öykü ve kurgu](ton-ve-anlati.md#öykü-ve-kurgu). Eval: `edebi-sahne-ve-acik-son-korunur`.
 
 ## Üslup eşleme
 

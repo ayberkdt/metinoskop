@@ -1,0 +1,1 @@
+Mart ayında diskim bozuldu, üç günlük işim gitti. O günden beri her cuma yedek alıyorum. Yedeği harici diske değil, ağdaki sunucuya yazıyorum. Kurulum 20 dakika sürdü.

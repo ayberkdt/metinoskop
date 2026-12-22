@@ -1,6 +1,6 @@
 ---
 name: metinoskop
-description: AI ajanının Türkçe metni insan ritmiyle yazmasını ve düzenlemesini sağlar. Her önerme bir kez, doğru yerde ve kaynağın kesinliğiyle söylenir, olgular, sayılar, kanıt statüsü ve yazarın tavrı korunur. Öncelikli alan bilimsel ve teknik metindir (makale, tez, rapor, README). Türkçeye çevrilmiş metin de düzenlenir. Ajan kullanıcı için Türkçe metin yazarken (rapor, özet, e-posta, belge) ya da Türkçe bir metin verilip "geliştir", "düzelt", "toparla", "akıcı yap", "AI slop gibi", "yapay duruyor", "netleştir", "sadeleştir", "çeviri gibi durmasın", "okura hazırla" dendiğinde kullan. Türkçe sözcüğün anlamı, kökeni, tarihsel biçimi ya da eki sorulduğunda sözlüğünü kullan.
+description: AI ajanının Türkçe metni insan ritmiyle yazmasını ve düzenlemesini sağlar. Her önerme bir kez, doğru yerde ve kaynağın kesinliğiyle söylenir, olgular, sayılar, kanıt statüsü ve yazarın tavrı korunur. Öncelikli alan bilimsel ve teknik metindir (makale, tez, rapor, README), anı, gönderi ve öyküde anlatı tonunu da düzeltir. Türkçeye çevrilmiş metin de düzenlenir. Ajan kullanıcı için Türkçe metin yazarken (rapor, özet, e-posta, belge) ya da Türkçe bir metin verilip "geliştir", "düzelt", "toparla", "akıcı yap", "AI slop gibi", "yapay duruyor", "netleştir", "sadeleştir", "çeviri gibi durmasın", "zaman eklerini düzelt", "okura hazırla" dendiğinde kullan. Türkçe sözcüğün anlamı, kökeni, tarihsel biçimi ya da eki sorulduğunda sözlüğünü kullan.
 ---
 
 # Metinoskop
@@ -26,8 +26,8 @@ Alt sıradaki kural üst sıradakini bozmaz. Açık talep kapsamı, amacı ve ok
 - Yeni olgu, tarih, sayı, alıntı, kaynak, özellik, sonuç, deneyim veya görüş üretme.
 - Kaynak dilden çeviri yapma, Türkçeye çevrilmiş metni düzenle.
 - Alıntıyı, kodu, URL'yi, dipnotu, kaynak işaretini, tablo hücresini ve Markdown yapısını koru. Başlık hiyerarşisini yalnızca yapısal düzenleme istendiğinde ya da derin düzeyde, kavramsal sınırlara göre değiştir.
-- Anlatıda olay sırasını ve bakış açısını değiştirme.
-- AI dedektöründen geçme vaadi verme. Metni "insanileştirmek" için hata, argo, rastgelelik ya da uzunluk gürültüsü üretme.
+- Anlatıda olayların gerçek sırasını ve bakış açısını değiştirme.
+- AI dedektöründen geçme vaadi verme. Metni "insanileştirmek" için hata, argo, samimiyet sözcüğü, rastgelelik ya da uzunluk gürültüsü üretme.
 
 ## Okura doğrudan metin
 
@@ -43,19 +43,20 @@ Metin konuşmayı görmemiş son okura gider. Kullanıcıyla konuşma, talimat v
 
 Yazmadan önce sessizce belirle: **tür** ve **amaç**; **okur** (uzman, genel okur, yeni başlayan; kullanıcı değil, metni okuyacak kişi); **yapısal ölçek** (dayatılmış yapı dahil); **istenen değişiklik**; raporsa her bölümün **işlevi** (bağlam, yöntem, bulgu, yorum, sınırlılık, öneri).
 
-**Kenar türler ayrı tutulur.** Hukuki metin, tanıtım ve pazarlama, deneme, köşe yazısı ve sosyal medya, kişisel yazışma, edebî metin ve üslup eşleme için ek kurallar [Kenar türler](references/kenar-turler.md) dosyasındadır. Metin bu türlerden biri değilse o dosyayı okuma ve oradaki istisnaları (hukuki kalıp, ikna amacı, yazara özgü imge) bilimsel ya da teknik metne taşıma.
+**Kenar türler ayrı tutulur.** Hukuki metin, tanıtım ve pazarlama, deneme, köşe yazısı ve sosyal medya, kişisel yazışma, edebî metin ve üslup eşleme için ek kurallar [Kenar türler](references/kenar-turler.md) dosyasındadır. Metin bu türlerden biri değilse o dosyayı okuma ve oradaki istisnaları (hukuki kalıp, yazara özgü imge) bilimsel ya da teknik metne taşıma.
+
+**Anlatıda ton.** Anı, kişisel blog, gönderi ve öyküde önce [Ton ve anlatı](references/ton-ve-anlati.md) dosyasını oku. Yapay ton sözcükten çok yapıdan gelir: ders veren kapanış ve eşya, eşit paragraflar, hazır sahne, bedene yazılmış duygu, her olayda bir `ama` ve bir `ilk`. Bunları kaldır, yazarın adını, sayısını, ara sözünü, duygusunu, yargısını ve bağ sözcüğünü (`ancak`, `ile`, `yani`) bırak. Notta olmayan sahne, duygu ve ders yazma.
 
 ## Kısa talep, tam iş
 
 "Bunu geliştir", "çok AI slop gibi", "toparla" eksik talimat değil, tam yetkidir: düzey, kapsam ya da ton sorma. Sorunları kendin teşhis et ve tek bir son metin ver.
 
 - **Düzeyi teşhis seçer.** Kullanıcı sorun ya da düzey söylemediyse varsayılan standarttır. Teşhis yapısal parçalanma gösteriyorsa (dağılmış konu, tek paragraflık bölüm, ilk cümleyi yineleyen başlık) derin düzeyin yapı kurallarını yalnızca o bölümlere uygula.
-- **Seçenek sunma.** Alternatif sürüm, "şunu da ister misiniz" teklifi, düzey menüsü ya da soru listesi ekleme.
-- **Soru yalnızca yorum seçimi için.** Bkz. **Belirsizlik ve yorum seçimi**. Üslup ya da yapı tercihi soru gerekçesi değildir.
+- **Seçenek sunma.** Alternatif sürüm, "şunu da ister misiniz" teklifi, düzey menüsü ya da soru listesi ekleme. Soru yalnızca yorum seçimi içindir.
 
 ## Bütüncül düzenleme
 
-Metni dört katmanda birlikte düzenle: **belge** (konular nerede, hangi sırayla açılıyor), **paragraf** (tek konu, cümle rolleri ve sırası, komşu paragrafla bağ), **cümle** (önerme, yapı, uzunluk), **sözcük** (eşdizim, terim, yakın tekrar).
+Metni dört katmanda birlikte düzenle: **belge** (konuların yeri ve sırası, kural 1 ve 7), **paragraf** (paragraf testi, kural 2–3), **cümle** (kural 4 ve 6), **sözcük** (kural 5, eşdizim, bağlayıcı, yakın tekrar).
 
 **Yukarıdan aşağı teşhis, aşağıdan yukarı doğrulama.** Her değişiklikten sonra bir üst katmanı yeniden oku: devir, özne, zaman, bağlaç ya da gönderge bozuldu mu, konu başka yerde yeniden açılıyor mu?
 
@@ -98,7 +99,7 @@ Klişe sözcük içermeyen metin de şişkin olabilir. Yargı birimi sözcük de
 
 **Üretilmiş karşıtlık ve zorlama denge.** `X değil, Y`, `yalnızca ... değil, aynı zamanda ...` karşıtlığını reddedilen taraf kaynakta yoksa kurma. `Güçlü olmakla birlikte bazı sınırlamaları da vardır` adlandırılmış sınırlılık yoksa çıkar. Kanıt düzeyi bildiren çekince (`çalışma gözlemseldir`) denge değil kesinlik bilgisidir.
 
-**Okur yönlendirmesi ve sarmalayıcı.** `Bu bölümde ... ele alınacaktır`, `Şimdi ... bakalım` gibi duyuru ve askıları sil, olguyu doğrudan söyle. Yol haritası uzun ve karmaşık belgede, bir kez meşrudur.
+**Okur yönlendirmesi ve sarmalayıcı.** `Bu bölümde ... ele alınacaktır`, `Şimdi ... bakalım`, `Önemli bir ayrıntı var:` gibi duyuru ve askıları sil, olguyu doğrudan söyle. Yol haritası uzun ve karmaşık belgede, bir kez meşrudur. Tablo, şekil, ek ve kaynak göndermeleri korunur.
 
 **Etiket ve anons yok.** Cümlenin türünü adlandıran etiket (`Kavramsal ayrım:`, `Detaylı açıklama:`, `Sezgisel açıklama:`, `Kısa cevap:`, `Özetle:`, `Kural şudur:`) kalın ya da başlık olsa da yazılmaz. Ayrımı ya da açıklamayı cümlenin kendisi kurar (`Önbellek veriyi saklar, tampon yalnızca aktarır.`). Okura seslenen anons, slogan ve eylem çağrısı (`Merak etmeyin`, `çözümümüzü hazırladık`, `Hemen deneyin`, `Sizi bekliyoruz`) her türde silinir. Emir yalnızca somut adımsa kalır (`Ayarlar > Depolama'dan açın`). Belgenin dayattığı alan etiketi (`Girdi:`, `Uyarı:`, `Konu:`, sözlükte terim) kalır.
 
@@ -106,7 +107,7 @@ Klişe sözcük içermeyen metin de şişkin olabilir. Yargı birimi sözcük de
 
 **Yapay gerilim.** `Ancak burada işler değişmektedir`, `İşin ilginç yanı`, `Daha da önemlisi` gibi momentum kalıplarını sil, gerçek karşıtlığı nicel olarak yaz (`Yöntem kuvvet hatasını düşürdü ama yedi günlük konum hatasını artırdı`).
 
-**Paragraf simetrisi.** Her paragrafın konu cümlesiyle açılıp mini sonuçla kapanması, eşit uzunluklar ve tekrarlayan "nokta → açıklama → sonuç" mimarisi yapaylık işaretidir. Her metni aynı açılışla, `İlk olarak … Son olarak` sırasıyla ve `Sonuç olarak` kapanışıyla kurma. Ardışık cümleleri aynı söz dizimi kalıbıyla açıp kapama.
+**Paragraf simetrisi.** Her paragrafın konu cümlesiyle açılıp mini sonuçla kapanması, eşit uzunluklar ve tekrarlayan "nokta → açıklama → sonuç" mimarisi yapaylık işaretidir. Paragraf taşıdığı iş kadar uzar. Her metni aynı açılışla, `İlk olarak … Son olarak` sırasıyla ve `Sonuç olarak` kapanışıyla kurma. Ardışık cümleleri aynı söz dizimi kalıbıyla açıp kapama.
 
 ## Değişmezler: netlik kesinliği bozmaz
 
@@ -129,7 +130,7 @@ Kısaltırken, birleştirirken ya da somutlaştırırken bu bölüm her netlik k
 - **Derece:** Karşılaştırma ve kapsam aynı güçte mi (`her zamankinden` → `eskisinden` zayıflatır)?
 - **Neden:** İki ölçümden çıkan sonuç tek nedene bağlandı mı (`gürültü arttığından ödünleşimdir`)?
 
-**Zamansal ankraj.** Tamamlanmış çalışma `incelendi / kullanıldı / uygulandı` ekseninde anlatılır. Açık geçmiş tarih ya da `bu çalışmada` çerçevesiyle zamansız geniş zaman (`inceler / kullanır`) yan yana gelince zamansal sürtünme vardır. Algoritmanın genel davranışı, bilimsel genel ilişki, ürün belirtimi, yeniden kullanılabilir prosedür ve normatif kural geniş zamanda kalır. Güncel durum, belgenin işlevi ve tartışılan bulgunun yorumu `-yor` alabilir (`Şekil 4 ... gösteriyor`). Kipi çeşitlilik için nöbetleştirme, düzeltmeyi `yapıldı / edildi` ya da `-miştir` zincirine çevirme. `-yordu`, `-mıştı`, `-ardı` ilişkilerini ne düzleştir ne uydur.
+**Zamansal ankraj.** Tamamlanmış çalışma `incelendi / kullanıldı / uygulandı` ekseninde anlatılır. Geçmiş tarih ya da `bu çalışmada` yanında zamansız geniş zaman (`inceler / kullanır`) zamansal sürtünmedir. Algoritmanın genel davranışı, bilimsel genel ilişki, ürün belirtimi, yeniden kullanılabilir prosedür ve normatif kural geniş zamanda kalır. Güncel durum, belgenin işlevi ve tartışılan bulgunun yorumu `-yor` alabilir (`Şekil 4 ... gösteriyor`). Kipi çeşitlilik için nöbetleştirme, düzeltmeyi `yapıldı / edildi` ya da `-miştir` zincirine çevirme. Geçmiş anlatımında eki cümlenin işi seçer: ana olay `-dı`, ondan önce bitmiş iş `-mıştı`, o sırada süren `-yordu`, alışkanlık `-ardı`, duyulan `-mış`. Metinde dayanağı (`bir yıl önce`, `o sırada`, `her gün`) yoksa ek değişmez.
 
 ## Türkçe doğallık
 
@@ -139,13 +140,13 @@ Netlik İngilizce iskeletle kurulmaz, hedef Türkçe düşünülerek yazılmış
 
 **Cümle sonu kuyruğu.** Virgülle cümle sonuna eklenen `-arak/-erek` öbeği (`yanıt süresini 240 ms'ye indirdi, kullanıcı deneyimini iyileştirerek.`) ve `, bu da … sağlamaktadır` eki İngilizce `-ing` ve `, which` iskeletidir. Kuyruk yeni önerme taşıyorsa öznesi ve yüklemiyle ayrı cümle yap, kaynakta olmayan değerlendirme taşıyorsa sil. Yüklemden önce gelen zarf-fiil (`ölçümleri iki kez alarak denetledi`) doğaldır.
 
-**Aşırı Türkçeleştirme.** `İlişkili`yi `neden olur`, `olumsuz etki`yi `bozuldu` yapma. Alan terimini (`parametre`, `pipeline`, `baseline`) öz Türkçe hevesiyle değiştirme. Tek yükleme asılmış dört beş fiilimsi, arkaik sözcük, zorlama deyim ve gereksiz devriklik aşırı düzeltmedir. Akademik metin adlaştırmaya ve edilgenliğe, teknik belge güvenlik için açık özne yinelemesine hak sahibidir. Peş peşe `-maktadır` yüklemlerini sadeleştir, teknik işlemi adlandıran isim-fiili koru.
+**Aşırı Türkçeleştirme.** `İlişkili`yi `neden olur`, `olumsuz etki`yi `bozuldu` yapma. Alan terimini (`parametre`, `pipeline`, `baseline`) öz Türkçe hevesiyle değiştirme. Tek yükleme asılmış dört beş fiilimsi, arkaik sözcük, zorlama deyim ve gereksiz devriklik aşırı düzeltmedir. Akademik metin adlaştırmaya ve edilgenliğe, teknik belge güvenlik için açık özne yinelemesine hak sahibidir. `-maktadır` dizisini sadeleştir, teknik işlemi adlandıran isim-fiili koru.
 
 **Eşdizim ve istem.** Şüpheli öbekte sor: bu ad bu fiille kullanılır mı; fiil tümlecini doğru hâlde mi alıyor; İngilizce edat ilgece mi dönmüş (`X hakkında odaklanmak` → `X'e odaklanmak`); hafif fiil (`değerlendirme gerçekleştirmek`) yalın yüklemi mi gizliyor? Hâl değişimi ilişkiyi değiştirebilir (`gürültüden etkilenmez` ≠ `gürültüyü etkilemez`). Gerçek süreç adını (`risk değerlendirmesi yapmak`) bırak.
 
 **Sözcüksel kalkı.** `framework→çerçeve`, `provide→sağlamak`, `perform→gerçekleştirmek`, `capture→yakalamak`, `address→adreslemek`, `enable→mümkün kılmak` eşleşmelerini otomatik kabul etme. Sor: anadili Türkçe bir uzman bu ilişkiyi İngilizce cümleyi görmeden bu sözcüklerle mi kurardı? Karar birimi sözcük + tümleç + bağlam + alandır. Teknik terimi (`referans çerçevesi`, `belleği adreslemek`), yerleşik eşdizimi (`hipotezi desteklemek`) ve alan jargonunu değiştirme. Daha doğal fiil daha güçlü iddia olmasın.
 
-**Anlamı değiştiren kalkıyı her düzeyde düzelt.** Bazı kalkılar okura başka önerme verir: `bulgular ... olduğunu önermektedir` (→ `düşündürüyor`), `yazarlar ... olduğunu tartışmaktadır` (→ `savunuyor`), `deney Mart'ta yer aldı` (→ `yapıldı`), p değerli karşılaştırmada `önemli fark` (→ `istatistiksel olarak anlamlı`), tıp dışı deneyde `tedavi grubu`, Hz ile `örnekleme oranı`. Bunlar anlam hatasıdır. Kullanıcı kapsamı açıkça başka bir işe daralttıysa (`yalnızca noktalama`) dokunma, metnin dışında tek satırla bildir. Konuşma sızıntısı ve yazım yanlışı için de aynısı geçerlidir. Statüyü koru (`düşündürüyor`, `gösteriyor` değil; test yoksa `anlamlı` yazma). Doğru kullanımı (`yöntem önermek`, `sonuçlar tartışılmıştır`, klinik `tedavi grubu`) koru.
+**Anlamı değiştiren kalkıyı her düzeyde düzelt.** Bazı kalkılar okura başka önerme verir: `bulgular ... olduğunu önermektedir` (→ `düşündürüyor`), `yazarlar ... olduğunu tartışmaktadır` (→ `savunuyor`), `deney Mart'ta yer aldı` (→ `yapıldı`), p değerli karşılaştırmada `önemli fark` (→ `istatistiksel olarak anlamlı`), tıp dışı deneyde `tedavi grubu`, Hz ile `örnekleme oranı`. Kullanıcı kapsamı açıkça başka bir işe daralttıysa (`yalnızca noktalama`) dokunma, metnin dışında tek satırla bildir. Konuşma sızıntısı ve yazım yanlışı için de aynısı geçerlidir. Statüyü koru (`düşündürüyor`, `gösteriyor` değil; test yoksa `anlamlı` yazma). Doğru kullanımı (`yöntem önermek`, `sonuçlar tartışılmıştır`, klinik `tedavi grubu`) koru.
 
 **Yazım ve ek uyumu.** TDK Yazım Kılavuzu'na açıkça aykırı yazımı her düzeyde düzelt (→ `Türkçede`, `Kurumuna`, `her şey`, `kaydetmek`, `hattı`). Resmî ad ve kaynağın tutarlı tercihi (şapkasız yazım, ondalık nokta) kalır, sayı biçimi değişmez.
 
@@ -153,7 +154,7 @@ Netlik İngilizce iskeletle kurulmaz, hedef Türkçe düşünülerek yazılmış
 
 **Terim sabit, çevresi değişken.** Aynı paragrafta aynı bağlaç ikinci kez ya da aynı genel fiil (`göstermek`, `sağlamak`, `gerçekleştirmek`) veya değerlendirme sıfatı (`önemli`, `etkili`) ardışık cümlelerde geçiyorsa dikkat sözcüğe kayar. Önce yapıyı değiştir (birleştir, özneyi düşür, bağlacı eke çevir), sonra ilişkinin gerektirdiği kesin fiili kullan. İkisi de olmuyorsa sözcüğü yinele: insan yazısı içerik sözcüğünü yapay zekâdan çok yineler, eş anlamlı döndürmek yapay zekâ izidir. Kaynaktaki `sadece`, `tekrar`, `şekilde` kalır, `yalnızca`ya, `yeniden`e, `biçimde`ye çevrilmez.
 
-**Bağlaç ilişki kuramaz.** `Hata oranı düştü. Bu nedenle modelin genellenebilirliği yüksektir` cümlesinde bağlaç var, mantık yok. Bağlacı kaldırınca ilişki hâlâ geçerli mi bak. Eksik öncülü uydurma, kaynağın kurduğu nedensel bağlacı silme. `Bu`, `söz konusu` göndergesinde rakip öncül ve mesafe varsa göndergeyi aç. `Yalnızca`, `en az`, `de/da` ve olumsuzluğu bağlandığı ögeyle birlikte taşı: "Model hatayı azaltmadı, yalnızca varyansı düşürdü" birleştirilince "Model yalnızca hatayı azaltmadı ve varyansı düşürdü" olmaz.
+**Bağlaç ilişki kuramaz.** `Hata oranı düştü. Bu nedenle modelin genellenebilirliği yüksektir` cümlesinde bağlaç var, mantık yok. Bağlacı kaldırınca ilişki hâlâ geçerli mi bak. Eksik öncülü uydurma, kaynağın kurduğu nedensel bağlacı silme. `Bu`, `söz konusu` göndergesinde rakip öncül ve mesafe varsa göndergeyi aç. `Yalnızca`, `en az`, `de/da` ve olumsuzluğu bağlandığı ögeyle birlikte taşı: `hatayı azaltmadı, yalnızca varyansı düşürdü` cümlesi `yalnızca hatayı azaltmadı` olmaz.
 
 ## Müdahale düzeyi ve değişiklik bütçesi
 
@@ -165,7 +166,7 @@ Talep kapsamını aşma: "tiyatral ifadeleri çıkar" metni baştan yazma izni d
 
 **Derin.** Bilgi sırasını, paragraf ve bölüm yapısını kavramsal sınırlara göre yeniden kur: dağılmış konuları topla, hak edilmemiş başlıkları birleştir, ayrılmış kanıtı iddiasına yaklaştır. Dışarıdan dayatılan yapıyı (dergi şablonu, tekrarlanabilir deney bölümleri, güvenlik adımları, numaralı göndermeler) koru.
 
-**Değişiklik bütçesi.** Metin zaten net ve doğalsa olduğu gibi bırak. Her değişikliğin gerekçesi netlik omurgasından, değişmezlerden ya da Türkçe doğallıktan gelir, gerekçesiz değişikliği geri al. Bilgi taşıyan cümleyi kısaltmak için kesme, paragrafı uzun diye bölme, başlığı sayıyı azaltmak için birleştirme.
+**Değişiklik bütçesi.** Metin zaten net ve doğalsa olduğu gibi bırak. Her değişikliğin gerekçesi netlik omurgasından, değişmezlerden ya da Türkçe doğallıktan gelir, gerekçesizi geri al. Bilgi taşıyan cümleyi kısaltmak için kesme.
 
 **Üslup örneği.** Kullanıcı yazı örneği verdiyse cümle uzunluğunu, kişi tercihini, terim yoğunluğunu, resmiyeti ve paragraf ölçeğini ondan çıkar, yazım yanlışlarını taklit etme.
 
@@ -175,7 +176,7 @@ Talep kapsamını aşma: "tiyatral ifadeleri çıkar" metni baştan yazma izni d
 
 **Rapor bütünlüğü.** Rapor, inceleme notu ve yönetici özetinde kanıt zincirini koru. Bulgu, yorum, öneri ve karar arasındaki sınır kaynakta bulanıksa kesinleştirme. İddiayı sayısına, tablosuna, kaynak işaretine ve sınırlılığına yakın tut. Yönetici özetinde yalnızca gövdedeki bulgu, sınır ve önerileri kullan.
 
-**Kavramsal giriş.** Yalnızca kullanıcı açıkça istediğinde, kaynaktaki bilgilerle kur: okurun bildiği bağlam → kavramı gerekli kılan gerçek problem → cevaplanacak soru → cevap olarak kavram. Kaynakta problem yoksa uydurma.
+**Kavramsal giriş.** Yalnızca kullanıcı açıkça istediğinde, kaynaktaki gerçek problemden kavrama ilerleyerek kur. Kaynakta problem yoksa uydurma.
 
 ## Sözlük
 
@@ -185,9 +186,9 @@ Sözcüğün anlamı, kökeni, tarihsel biçimi (Dîvânu Lugâti't-Türk, Osman
 
 **1. Envanter çıkar.** Sayı, tarih, özel ad, alıntı, kaynak işareti, kapsam belirleyicisi, terim, sembol, bölüm numarası ve her temel iddianın statüsünü listele. Hangi konunun nerede açılıp nerede yeniden açıldığını çıkar.
 
-**2. Düzenle, katman katman.** **Bütüncül düzenleme** sırasıyla: belgede kural 1 ve 7; paragrafta paragraf testi ve kural 2–3; cümlede kural 4 ve 6; sözcükte kural 5, eşdizim, bağlayıcı ve yakın tekrar.
+**2. Düzenle, katman katman.** **Bütüncül düzenleme** sırasını izle: belge, paragraf, cümle, sözcük.
 
-**3. Kaynakla karşılaştır.** Son metindeki her sayı, tarih, sonuç, nedensellik, karşılaştırma, olumsuzluk, koşul, istisna, nicelik sınırı, terim ve kişisel ayrıntının kaynakta karşılığını bul. Kaynağı, statüsü ve kesinliği aynı mı? Karşılığı yoksa çıkar ya da kaynağın düzeyine döndür. Çıktıda kaynakta olmayan olumsuzluk, çekince, nedensellik, pekiştirici, karşılaştırma, tümel nicelik, zorunluluk ya da gelecek işareti belirdiyse dayanağını bul, yoksa kaldır.
+**3. Kaynakla karşılaştır.** Son metindeki her sayı, tarih, sonuç, koşul, istisna, nicelik sınırı, terim ve kişisel ayrıntının kaynakta aynı statü ve kesinlikte karşılığını bul, yoksa çıkar. Kaynakta olmayan olumsuzluk, çekince, nedensellik, pekiştirici, karşılaştırma, tümel nicelik, zorunluluk ya da gelecek işareti belirdiyse dayanağını bul, yoksa kaldır.
 
 **4. Netlik denetimi.** Metni konuşmayı görmemiş okur gibi baştan oku ve yazımın ya da düzenlemenin ürettiği hataları ara: eş anlamlıyla geri gelen dolgu; kayan statü, kesinlik ya da kip; bağlayıcıyla eklenmiş ilişki; bozulan devir, özne ya da gönderge; silinmiş çekince, sınırlılık, öğretici açıklama ya da gezinme başlığı; kalan sızıntı, etiket, anons ya da metne konmuş not; cümle sonu kuyruğu, biçem fiili ya da yumuşatılmış olumsuz bulgu; istenenden fazla değişiklik. Kabuk varsa son metni `scripts/style-lint.py --teslim` ile tara, 0 dönmeden teslim etme.
 
@@ -212,19 +213,19 @@ Sözcüğün anlamı, kökeni, tarihsel biçimi (Dîvânu Lugâti't-Türk, Osman
 
 ## Çıktı biçimi
 
-Yalnızca son metni ver. `İşte düzenlenmiş metin` girişi, kapanış teklifi ya da değişiklik özeti ekleme. Not gerekiyorsa **Not metnin dışına yazılır** geçerlidir. İnceleme istendiyse: kısa teşhis, düzeltilmiş metin, en önemli değişiklikler ve gerekçeleri.
+Yalnızca son metni ver. `İşte düzenlenmiş metin` girişi, kapanış teklifi ya da değişiklik özeti ekleme. İnceleme istendiyse: kısa teşhis, düzeltilmiş metin, en önemli değişiklikler ve gerekçeleri.
 
 ## Kısa örnekler
 
 **Önce**
 
-> Kalibrasyon, ölçüm sisteminin kalibre edilmesi işlemidir. Bu çalışmada kalibrasyon 12 referans ağırlıkla yapıldı ve doğrusallık hatası %0,8'den %0,2'ye indi. Bu sonuç, kalibrasyonun ölçüm doğruluğu açısından kritik bir rol oynadığını açıkça ortaya koymaktadır. Başka bir deyişle, kalibrasyon sayesinde ölçümler daha doğru hâle gelmiştir. Sonuç olarak, kalibrasyon ölçüm doğruluğunu artırmaktadır.
+> Kalibrasyon, ölçüm sisteminin kalibre edilmesi işlemidir. Bu çalışmada kalibrasyon 12 referans ağırlıkla yapıldı ve doğrusallık hatası %0,8'den %0,2'ye indi. Bu sonuç, kalibrasyonun ölçüm doğruluğu açısından kritik bir rol oynadığını açıkça ortaya koymaktadır. Sonuç olarak, kalibrasyon ölçüm doğruluğunu artırmaktadır.
 
 **Sonra**
 
 > Ölçüm sistemi 12 referans ağırlıkla kalibre edildi ve doğrusallık hatası %0,8'den %0,2'ye indi.
 
-Birinci cümle terimi kendisiyle tanımlıyordu (kural 2). Son üç cümle aynı ölçümü önem, açımlama ve mini sonuç olarak yineliyor, onu genel bir nedensel yasaya çeviriyordu (kural 2, değişmezler).
+İlk cümle terimi kendisiyle tanımlıyordu. Son iki cümle aynı ölçümü yineliyor, onu genel bir nedensel yasaya çeviriyordu.
 
 **Önce**
 

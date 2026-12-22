@@ -17,7 +17,7 @@
 13. [Olumsuzluk kapsamı](#olumsuzluk-kapsamı)
 14. [Kayıt kararlılığı ve ses tutarlılığı](#kayıt-kararlılığı-ve-ses-tutarlılığı)
 15. [Noktalama ritmi ve ara söz yükü](#noktalama-ritmi-ve-ara-söz-yükü)
-16. [Okur bellek yükü ve iddia–dayanak yakınlığı](#okur-bellek-yükü-ve-iddia-dayanak-yakınlığı)
+16. [Okur bellek yükü ve iddia–dayanak yakınlığı](#okur-bellek-yükü-ve-iddiadayanak-yakınlığı)
 17. [Aynı önerme, yeni rol](#aynı-önerme-yeni-rol)
 18. [Kayıpsız argüman sıkıştırma](#kayıpsız-argüman-sıkıştırma)
 19. [Karşı örnekler](#karşı-örnekler)
