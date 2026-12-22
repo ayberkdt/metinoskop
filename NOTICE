@@ -28,3 +28,16 @@ sozluk/veri/ altındaki sözlük verisi CC BY 4.0 kapsamında değildir, kendi
 lisanslarıyla dağıtılır (Wiktionary ve wordfreq: CC BY-SA 4.0; Savelyev ve
 Robbeets 2020 ile Róna-Tas ve Berta 2011: CC BY 4.0; Zemberek: Apache-2.0).
 Atıflar ve koşullar: sozluk/LISANSLAR.md.
+
+Ölçüm verisi
+------------
+references/storyscope-ozeti.csv, StoryScope'un yayımladığı özellik tablosundan
+sayılmış oranları içerir (Russell ve ark. 2026, MIT:
+https://github.com/jenna-russell/storyscope). references/ altındaki öteki ölçüm
+tabloları senrecep/yontu-derlem, MAiDE-up, UD Türkçe ağaç bankaları ve
+references/blog-kaynaklar.csv'de adresi verilen kişisel bloglar üzerinde
+hesaplanmış sayılardır. Bu metinlerin kendisi depoda yoktur, hakları
+yazarlarındadır. Tek istisna references/ton-ornekleri.md'dir: altı model metni
+senrecep/yontu-derlem'den alınmıştır (CC BY 4.0,
+https://github.com/senrecep/yontu-derlem) ve düzenlenmiş uyarlamalarıyla
+birlikte verilir.

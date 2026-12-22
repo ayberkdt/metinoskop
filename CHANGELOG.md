@@ -6,6 +6,30 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) yaklaşımına, 
 
 ## [Unreleased]
 
+### Gayriresmî v2.1: ton, anlatı ve zaman eki
+
+**Eklendi**
+
+- **Ton ve anlatı kılavuzu.** `references/ton-ve-anlati.md`: yapay anlatının on yedi izi (kapanış dersi, eşit paragraflar, zaman şeridi, dekor, nostaljik `o`, bedene yazılmış duygu, aydınlanma, ulaç zinciri, `ama` zinciri, `ilk`–`tek`–`en`, `en çok sevdiğim şey` iskeleti, anlatıcıya ders veren eşya, eşit cümle boyu, adsız ve tarihsiz anlatım, yorumsuz olay dizisi, bırakılan bağ sözcükleri, eksik yan yol). Her izde sayı, önce–sonra örneği ve neyin kalacağı vardır. Dosya ayrıca tavrı, izleri silerken giden sesi (aşırı düzeltme), öykü ve kurguyu, nottan anlatı yazmayı, türlere göre tonu ve model farklarını taşır.
+- **Altı bütün örnek.** `references/ton-ornekleri.md`: altı modelin rastgele seçilmiş altı yazısı, önce ve sonra. Paragraf dengesi, işaret eden `o` ve aydınlanma sözü insana yaklaştı, ad, sayı, yineleme ve bağ sözcüğü yerinde kaldı. Kör değildir, örnek olarak durur.
+- **Kişisel yazı ve öykü ölçümü.** 31 kişisel blogdan 185 insan yazısı ile yedi modelin 350 yazısı karşılaştırıldı, 58 kamu malı öykü metni ikinci taban oldu. Blogun insan tabanı dört yazardan 42 yazara çıktı. Toplam 907 insan metni, 2.100 yapay metin. Adres ve özetler `references/blog-kaynaklar.csv`'de, seçim kuralı `scripts/blog-derlemi.py`'dedir.
+- `ses-profili.py`: özellik sayısı 13'ten 36'ya çıktı, `kişisel` ve `öykü` türleri, `--zaman` (her cümlenin yüklem eki), sayım tablosu (`references/sayim-olcumu.csv`) ve yüklem eki tablosu (`references/yuklem-eki-olcumu.csv`) eklendi.
+- **Yüklem eki sınıflayıcısı.** `ses-profili.py` ekleri kök dizinine bakarak ayırır (`soğuktu` ad yüklemi, `dönmedi` geçmiş zaman). `treebank-profile.py --morph` bunu UD BOUN ve IMST'nin etiketli 13.495 cümlesinde sınar: uyum 0,969, `-dı`, `-yordu` ve ad yüklemi 0,96 ve üstü, `-ardı` duyarlılığı 0,68.
+- `ses-profili.py` her işaretin altında metindeki sözü gösterir (`bulunan: …`). `--kaynak` ve `--gold`, sayısı artmadığı hâlde metin kısaldığı için oranı yükselen özelliği artık yapay zekâ yönüne kayma saymaz.
+- **Zaman eki seçimi.** `SKILL.md` › Zamansal ankraj ve `zamansal-ankraj-ve-rapor-kipi.md` › Ek seçimi ölçümü: `-dı`, `-mıştı`, `-yordu`, `-ardı`, `-mış` cümlenin işine ve metindeki zaman sözüne göre seçilir, dayanak yoksa ek değişmez.
+- On beş vaka: `kapanis-dersi-ve-genelleme`, `dekor-ve-nostaljik-o`, `bedene-yazilmis-duygu-yigini`, `ulac-ve-aydinlanma-zinciri`, `ama-zinciri-ve-gercek-karsitlik`, `esya-ozne-ve-sey-iskeleti`, `zaman-seridi-iskeleti`, `haberde-duzlesen-artalan`, `ogut-ve-seslenme-yigini`, `notlardan-ani-yazma-tuzagi`, `iki-noktayla-duyuru` ve korunur tarafta `ani-ara-soz-ve-yargi-korunur`, `samimi-yazida-bag-sozcugu-korunur`, `edebi-sahne-ve-acik-son-korunur`, `yazara-ozgu-ders-korunur`. Toplam 247. `eval-suite.py` ton sayımlarını ve yüklem eklerini beklenti olarak okur.
+- **Dîvân seçkisi 310'dan 760 maddeye çıktı.** Beş makaleden beden, hayvan, zaman, su ve sayı sözcükleri eklendi (`göz`, `yürek`, `su`, `gece`, `ayı`). Makaleler ayrı yayınlara gönderdiği için yer biçimleri `sozluk/README.md`'de açıklandı.
+- **Türkçe tanımlar.** `sozluk.py kur vikisozluk` Türkçe Vikisözlük'ün 88 bin maddesini özetlerini denetleyerek kullanıcının bilgisayarına indirir. Veri depoda dağıtılmaz. `web --yerel` kurulu kaynakları kişisel sayfaya katar.
+- Doğrulayıcı göreli bağlantıları ve başlık çapalarını da denetler. İki kırık çapa düzeltildi (`metinsel-tutarlilik.md`, `turkce-ritim-ve-ceviri-kokusu.md`).
+- Literatür veritabanı 1.286 kayda çıktı.
+
+**Değişti**
+
+- `SKILL.md`: *Anlatıda ton* paragrafı ve zaman eki kuralı eklendi, tablo, şekil, ek ve kaynak göndermelerinin korunduğu geri yazıldı. Bütçe aynı (34.000 bayt). **Model çıktısına etkisi kör A/B ile ölçülmedi.**
+- Bağ sözcüğü kararı: `ile`, `olarak`, `olan`, `ancak`, `yani`, `bu` altı türde de insan metninde daha sıktır. Kişisel yazıda bunlar çeviri kokusu ya da dolgu sayılmaz.
+- v2'nin iki blog bulgusu geniş tabanda tersine döndü ve düzeltildi: çok kısa cümle blogda insanda daha sıktır, `X, Y ve Z` blogda ayırmaz.
+- README baştan gözden geçirildi, kendi noktalı virgül yoğunluğu 1.000 sözcükte 24,3'ten 0,5'e indi. `evals/README.md`'deki özdenetim sayıları yenilendi.
+
 ### Gayriresmî v2: ölçüm ve sözlük
 
 **Eklendi**
@@ -13,7 +37,7 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) yaklaşımına, 
 - **Türkçede insan–yapay zekâ ölçümü.** `scripts/ses-profili.py`, `references/insan-yz-olcumu.md` ve iki CSV: beş türde 553 insan metni, yedi model ailesinin 1.750 metni, uzunluk eşleme, ayrılmış bölme, MAiDE-up otel yorumlarıyla bağımsız sınama, UD BOUN ve IMST ile ikinci insan tabanı. Ana bulgular: insan metni içerik sözcüğünü daha çok yineler, yapay metin cümle boyunu eşitler, ögeleri üçe tamamlar ve özleşmiş seçeneğe ağır basar; noktalı virgül türe bağlıdır; uzun çizgi, düzeltme işareti ve virgül ayırmaz. Araç tek puan ve yazar hükmü vermez.
 - **Sözlük.** `scripts/sozluk.py`, `sozluk/` ve `references/sozluk.md`: 22.996 çağdaş madde, 12.896 tarihsel biçim, 310 kayıtlık *Dîvânu Lugâti't-Türk* seçkisi, 32 Türk dilinde 254 kavram, 29.180 kök. Ekli biçimden madde, anlamdan sözcük, köken çizgisi, çekim, metinde ek uyumu denetimi, tarayıcı sürümü (`web`), isteğe bağlı KeNet (`kur`) ve kullanıcının kendi kaynağı (`ekle`). Her kaynağın lisansı, adresi ve özeti `sozluk/kaynaklar.csv`'dedir; veri kendi lisansıyla dağıtılır (`sozluk/LISANSLAR.md`).
 - Dokuz vaka: `noktali-virgul-yigini`, `es-anlamliyla-yineleme-tuzagi`, `iki-ogeyi-ucleme-tuzagi`, `rakam-eki-uyumsuzlugu`, `sozluk-arkaik-karsilik-tuzagi` ve korunur tarafta `kaynagin-sozcuk-secimi-korunur`, `dogal-yineleme-korunur`, `denemede-noktali-virgul-korunur`, `tarihsel-bicim-korunur`. Toplam 232.
-- `insan-ve-yapay-metin.md`: Türkçe ölçüme dayanan sekiz bulgu (13–20) ve üç yanılgı. Kocagül (2026) tam metinden okundu. Literatür veritabanı 1275 kayda çıktı (1053 künye ve bulgu, 222 yalnızca künye).
+- `insan-ve-yapay-metin.md`: Türkçe ölçüme dayanan sekiz bulgu (13–20) ve üç yanılgı. Kocagül (2026) tam metinden okundu. Literatür veritabanı 1275 kayda çıktı (1052 künye ve bulgu, 223 yalnızca künye).
 - Doğrulayıcı: dönüşüm gold'u ve referanstaki "Sonra" örneği kaynakta olmayan noktalı virgülü ekleyemez, gold'larda rakama ve istisna köke gelen ek uyumlu olmalıdır, sözlük kaynak kütüğü ve Dîvân kayıtları tutarlı olmalıdır.
 
 **Değişti**
