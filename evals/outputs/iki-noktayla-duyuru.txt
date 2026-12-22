@@ -1,0 +1,1 @@
+Yeni sürümde dizin artık belleğe sığmak zorunda değil, bu yüzden 8 GB bellekli makinede 40 GB'lık veriyi sorgulayabiliyorsunuz. Sorgu ilk çalıştırmada 3,2 saniye, sonrakinde 0,4 saniye sürüyor. Sürümün sınırı, yazma işlemlerinin tek iş parçacığında çalışması.

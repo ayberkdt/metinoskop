@@ -16,7 +16,9 @@ For every ``evals/<case>.md`` that has a recorded output in
    ``- ilgeç yoğunluğu: 0``, ``- eş anlamlı kayması: 0``, ``- konu sıfırlama: 0``,
    ``- parantez yükü: 0``, ``- kayıt kayması: 0``,
    ``- zamansal sürtünme: 0``, ``- geniş zaman doygunluğu: 0`` or
-   ``- geniş zaman katılığı: 0``.
+   ``- geniş zaman katılığı: 0``, tone counts from ``ses-profili.py`` such as
+   ``- kapanış dersi: 0``, ``- işaret eden o: 0`` or ``- sahne sözcüğü: <= 2``, and
+   predicate suffixes such as ``- yüklem -mıştı: = 2``.
 
 Recorded outputs are reference edits, not the only acceptable ones; they keep
 the skill's documented behaviour from regressing silently. Human or model
@@ -96,6 +98,23 @@ EXPECTATION_KEYS = {
     "geniş zaman katılığı": ("soylem_olculeri", "genis_zaman_katiligi"),
     "sözcüksel kalkı": ("soylem_olculeri", "sozcuksel_kalki"),
     "noktalı virgül": ("soylem_olculeri", "noktali_virgul"),
+    "kapanış dersi": ("ton", "kapanis_dersi"),
+    "sahne sözcüğü": ("ton", "sahne"),
+    "beden sözcüğü": ("ton", "beden"),
+    "aydınlanma sözü": ("ton", "aydinlanma"),
+    "işaret eden o": ("ton", "isaret_o"),
+    "ilk, tek, en": ("ton", "tekleme"),
+    "ama": ("ton", "ama"),
+    "beni, bana": ("ton", "anlatici_nesne"),
+    "şey iskeleti": ("ton", "sey_iskeleti"),
+    "düz bağ sözcüğü": ("ton", "bag_sozcugu"),
+    "zaman ulacı": ("ton", "zaman_ulaci"),
+    "okura seslenme": ("ton", "seslenme"),
+    "cümle içinde iki nokta": ("ton", "iki_nokta"),
+    "yüklem -dı": ("ton", "-DI"),
+    "yüklem -mıştı": ("ton", "-mIştI"),
+    "yüklem -yordu": ("ton", "-Iyordu"),
+    "yüklem -ardı": ("ton", "-ArdI"),
 }
 
 
@@ -110,6 +129,7 @@ def load_module(name: str, filename: str):
 
 runner = load_module("eval_runner", "eval-runner.py")
 lint = load_module("style_lint", "style-lint.py")
+ses = load_module("ses_profili", "ses-profili.py")
 
 
 def configure_stdio() -> None:
@@ -170,7 +190,7 @@ def evaluate_case(case_path: Path, output_path: Path) -> dict[str, object]:
 
     invariants = runner.evaluate(case_text, output_text)
     source_report = lint.analyse(source)
-    output_report = lint.analyse(output_text)
+    output_report = lint.analyse(output_text) | {"ton": ses.sayimlar(output_text)}
     comparison = lint.compare(source_report, output_report)
     expectations = parse_expectations(section(case_text, "Yapısal beklenti", required=False))
 

@@ -102,7 +102,7 @@ ADDED_MARKER_FAMILIES = (
      r"|\byaklaşık\b|\bcivarında\b|\başağı yukarı\b"),
     ("nedensellik", "nedensellik ya da sonuç bağı",
      r"\bneden ol\w*|\byol aç\w*|\betkile\w*|\bsayesinde|\bbu sayede|\byüzünden|\bdolayı\w*|\bnedeniyle"
-     r"|\bbu nedenle|\bbu yüzden|\bsonuç olarak|\bsonucunda|\bkaynaklan\w*|\b\w+[dt][ıiuü](?:ğ[ıiuü]|kl[ae]r[ıi])nd[ae]n\b"
+     r"|\bbu nedenle|\bbu yüzden|\bsonuç olarak|\bbunun sonucu\w*|\bsonucunda|\bkaynaklan\w*|\b\w+[dt][ıiuü](?:ğ[ıiuü]|kl[ae]r[ıi])nd[ae]n\b"
      # "-dığı için" neden bildirir; "-mek için" amaçtır ve sayılmaz.
      r"|\b\w+[dt][ıiuü](?:ğ[ıiuü]|kl[ae]r[ıi]) için\b"),
     ("pekistirici", "pekiştirici",
@@ -506,6 +506,7 @@ def self_test() -> None:
     # Same family, different form: a connective conversion is not an addition.
     for source, output in (
         ("Sonuç olarak tek deneme yapılır.", "Dolayısıyla tek deneme yapılır."),
+        ("Dizin diskte durur. Bunun sonucu da şu: bellek yetiyor.", "Dizin diskte durur, bu yüzden bellek yetiyor."),
         ("Hata birikmektedir. Bu nedenle düzeltme gerekir.", "Hata biriktiğinden düzeltme gerekir."),
         ("Doğrulama kümesi yüksek doğruluğa sahip olan ve düşük gecikmeye sahip olan filtreyi seçti.",
          "Doğrulama kümesi yüksek doğruluklu, düşük gecikmeli filtreyi seçti."),

@@ -95,85 +95,66 @@ haber,insan,ilgili,4,16,6
 haber,insan,ayrıca,8,21,7
 haber,insan,eski,5,13,6
 haber,insan,genel,7,16,7
-blog,yz,yalnızca,34,0,7
-blog,yz,ya da,43,3,7
-blog,yz,kez,26,0,7
 blog,yz,hâlâ,17,0,7
-blog,yz,küçük,39,4,7
-blog,yz,unutma,17,0,6
-blog,yz,yeniden,28,2,7
-blog,yz,asıl,25,2,7
-blog,yz,çoğu zaman,17,1,7
-blog,yz,yüzden,24,2,7
-blog,yz,öneririm,19,2,7
-blog,yz,gerçekten,27,4,7
-blog,yz,geçen hafta,13,0,7
-blog,yz,tek bir,31,7,7
-blog,yz,içinde,38,12,7
-blog,yz,çünkü,36,13,7
-blog,yz,temiz,16,1,7
-blog,yz,fark,31,9,7
-blog,yz,henüz,11,1,7
-blog,yz,şunu,13,1,7
-blog,yz,her zaman,17,2,7
-blog,yz,ardından,21,4,7
-blog,yz,en çok,19,5,7
+blog,yz,öneririm,19,1,7
+blog,yz,tek bir,31,4,7
+blog,yz,yalnızca,34,6,7
+blog,yz,unutma,17,1,6
+blog,yz,kez,26,4,7
+blog,yz,asıl,25,4,7
+blog,yz,yerine,38,12,7
+blog,yz,küçük,39,11,7
 blog,yz,saatlerce,8,0,6
-blog,yz,doğrudan,29,12,7
-blog,yz,çok daha,21,7,7
-blog,yz,gerekir,9,1,7
-blog,yz,üstelik,10,2,7
-blog,yz,o an,6,0,6
-blog,yz,sade,6,0,7
-blog,yz,karmaşık,16,2,7
-blog,yz,işte tam,11,2,6
-blog,yz,anında,11,2,6
-blog,yz,mutlaka,10,2,6
-blog,yz,bazen,19,6,7
+blog,yz,çok daha,21,3,7
+blog,yz,doğrudan,29,6,7
+blog,yz,anında,11,1,6
+blog,yz,fark,31,10,7
+blog,yz,ya da,43,17,7
+blog,yz,temiz,16,3,7
+blog,yz,gerçekten,27,7,7
+blog,yz,geçen hafta,13,1,7
+blog,yz,yeniden,28,7,7
 blog,yz,adım adım,9,1,6
+blog,yz,çünkü,36,17,7
+blog,yz,çoğu zaman,17,3,7
+blog,yz,şunu,13,3,7
+blog,yz,o an,6,0,6
 blog,yz,kritik,12,2,7
-blog,yz,gereksiz,12,2,7
-blog,insan,içerisinde,0,33,1
-blog,insan,tabi,0,23,0
-blog,insan,beraber,0,16,0
-blog,insan,bir çok,0,12,1
-blog,insan,bulunan,0,15,1
-blog,insan,imkanı,0,11,0
-blog,insan,çok güzel,0,12,0
-blog,insan,güzel bir,0,16,1
-blog,insan,ile birlikte,0,15,1
-blog,insan,konuda,1,16,2
-blog,insan,biz,2,17,5
-blog,insan,tarafından,2,21,4
-blog,insan,yukarıdaki,1,22,2
-blog,insan,olursak,0,9,0
-blog,insan,vs,1,11,2
-blog,insan,pek,2,17,4
-blog,insan,hala,2,15,3
-blog,insan,genel,1,14,3
-blog,insan,bazı,6,25,7
-blog,insan,yer alan,0,8,1
-blog,insan,diğer,7,32,6
-blog,insan,istediğimiz,1,12,2
-blog,insan,bir şekilde,4,19,4
-blog,insan,sahip,7,24,7
-blog,insan,daha önce,4,16,6
-blog,insan,konusunda,3,15,5
-blog,insan,olması,7,25,7
-blog,insan,herhangi,2,18,3
-blog,insan,olan,23,51,7
-blog,insan,vardır,3,13,4
-blog,insan,gerek,8,20,7
-blog,insan,aşağıdaki,2,14,2
-blog,insan,öncelikle,5,16,3
-blog,insan,beri,3,10,5
-blog,insan,ihtiyaç,5,14,7
-blog,insan,ilk olarak,3,10,3
-blog,insan,kullanarak,7,20,4
-blog,insan,bu durumda,3,9,4
-blog,insan,fakat,8,17,4
-blog,insan,bize,4,15,6
-blog,insan,uygun,5,12,6
+blog,yz,işte tam,11,1,6
+blog,yz,mutlaka,10,1,6
+blog,yz,en çok,19,6,7
+blog,yz,yüzden,24,11,7
+blog,yz,genellikle,16,6,7
+blog,yz,çoğu,21,8,7
+blog,yz,karmaşık,16,4,7
+blog,yz,gereksiz,12,3,7
+blog,yz,üstelik,10,3,7
+blog,yz,bir de,15,6,7
+blog,yz,bazen,19,7,7
+blog,yz,her zaman,17,7,7
+blog,insan,tabi,0,12,0
+blog,insan,içerisinde,0,13,1
+blog,insan,bir çok,0,10,1
+blog,insan,güzel bir,0,9,1
+blog,insan,vs,1,9,2
+blog,insan,olursak,0,6,0
+blog,insan,tarafından,2,14,4
+blog,insan,pek,2,15,4
+blog,insan,beraber,0,7,0
+blog,insan,olan,23,52,7
+blog,insan,bulunan,0,7,1
+blog,insan,genel,1,12,3
+blog,insan,konuda,1,9,2
+blog,insan,yukarıdaki,1,7,2
+blog,insan,aşağıdaki,2,11,2
+blog,insan,diğer,7,20,6
+blog,insan,bazı,6,18,7
+blog,insan,bir şekilde,4,11,4
+blog,insan,vardır,3,10,4
+blog,insan,herhangi,2,10,3
+blog,insan,daha fazla,3,11,6
+blog,insan,olması,7,15,7
+blog,insan,öncelikle,5,12,3
 teknik,yz,ardından,27,0,7
 teknik,yz,yeniden,33,3,7
 teknik,yz,biçimde,16,0,7
@@ -237,3 +218,73 @@ hukuk,insan,gerektiğinde,4,11,6
 hukuk,insan,içerisinde,5,14,2
 hukuk,insan,itibarıyla,5,13,7
 hukuk,insan,bütün,6,11,6
+kisisel,yz,hâlâ,32,1,7
+kisisel,yz,hissettim,19,0,7
+kisisel,yz,küçük,40,6,7
+kisisel,yz,küçük bir,26,2,7
+kisisel,yz,meğer,19,1,7
+kisisel,yz,bazen,36,5,7
+kisisel,yz,fark ettim,23,2,7
+kisisel,yz,saatlerce,12,1,7
+kisisel,yz,geçen hafta,18,1,7
+kisisel,yz,sanki,29,5,7
+kisisel,yz,dönüp,10,0,7
+kisisel,yz,kez,30,6,7
+kisisel,yz,o an,17,2,7
+kisisel,yz,yıllardır,13,2,7
+kisisel,yz,her şey,21,4,7
+kisisel,yz,kendime,31,6,7
+kisisel,yz,itiraf,14,1,6
+kisisel,yz,en sevdiğim,8,0,7
+kisisel,yz,mükemmel,9,0,6
+kisisel,yz,yarım,15,2,6
+kisisel,yz,itiraf edeyim,10,0,6
+kisisel,yz,içimde,12,1,6
+kisisel,yz,baktım,15,2,7
+kisisel,yz,ilk gün,7,0,7
+kisisel,yz,şimdi,42,18,7
+kisisel,yz,tabii,18,3,7
+kisisel,yz,bile,42,17,7
+kisisel,yz,yeniden,20,3,7
+kisisel,yz,gerçekten,26,9,7
+kisisel,yz,ertesi,11,1,7
+kisisel,yz,anladım,10,1,7
+kisisel,yz,üçüncü,9,1,7
+kisisel,yz,kendimi,30,10,7
+kisisel,yz,hafif,9,1,7
+kisisel,yz,düşündüm,14,4,7
+kisisel,yz,nefes,13,3,6
+kisisel,yz,sonunda,26,10,7
+kisisel,yz,nihayet,9,2,5
+kisisel,yz,uzun zamandır,15,5,7
+kisisel,yz,tuhaf,10,3,7
+kisisel,yz,ilk kez,12,3,7
+kisisel,yz,her gün,10,2,7
+kisisel,yz,yine de,12,3,7
+kisisel,yz,bir de,17,6,7
+kisisel,yz,o kadar,15,8,7
+kisisel,insan,ile,7,52,7
+kisisel,insan,dolayı,0,9,0
+kisisel,insan,ancak,2,21,5
+kisisel,insan,yani,2,20,4
+kisisel,insan,olarak,18,48,7
+kisisel,insan,bir kaç,0,7,0
+kisisel,insan,şöyle,0,6,0
+kisisel,insan,fakat,5,20,2
+kisisel,insan,hiç bir,0,6,0
+kisisel,insan,olan,11,30,7
+kisisel,insan,farklı,8,24,7
+kisisel,insan,bunun,3,13,4
+kisisel,insan,hala,1,8,1
+kisisel,insan,sahip,0,7,1
+kisisel,insan,birisi,1,9,2
+kisisel,insan,düşünüyorum,3,12,6
+kisisel,insan,hakkında,1,6,2
+kisisel,insan,diğer,3,11,3
+kisisel,insan,veya,2,12,3
+kisisel,insan,ayrıca,1,8,3
+kisisel,insan,şekilde,8,21,7
+kisisel,insan,fazla,9,23,7
+kisisel,insan,pek,5,15,6
+kisisel,insan,tüm,8,17,4
+kisisel,insan,olacak,4,12,5

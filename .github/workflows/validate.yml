@@ -28,7 +28,9 @@ jobs:
       - name: Run recorded-output eval suite
         run: python3 scripts/eval-suite.py --require-all
       - name: Test voice profile
-        run: python3 scripts/ses-profili.py --self-test
+        run: |
+          python3 scripts/ses-profili.py --self-test
+          python3 scripts/blog-derlemi.py --self-test
       - name: Test dictionary
         run: |
           python3 scripts/sozluk.py --self-test

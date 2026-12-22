@@ -164,6 +164,80 @@ def morphology_check(paths: list[Path]) -> None:
               f"duyarlılık {tp_}/{tp_ + fn} = {tp_ / max(1, tp_ + fn):.3f}")
 
 
+def gold_predicate(group: list[list[str]], voice) -> str | None:
+    """Cümle sonundaki yüklemin sınıfı (`ses-profili.py` adlarıyla): ad/eylem ayrımı UD'den, bileşik zaman yüzey biçiminden.
+
+    ``group`` son sözcüktür: ana belirteç ve ona bağlı ek-fiiller (`soğuk` + `tu`). Sınıflanmayan kip (emir, istek, koşul) ``None``."""
+    tr_lower = voice.lint.tr_lower
+    main, aux = group[0], group[1:]
+    f, form = feats(main), tr_lower("".join(r[1] for r in group))
+    past = any(feats(r).get("Tense") == "Past" and feats(r).get("Evident") != "Nfh" for r in aux)
+    if main[3] != "VERB" or f.get("VerbForm") == "Vnoun":
+        if any(feats(r).get("Evident") == "Nfh" for r in aux):
+            return "-mIş"
+        govde = re.sub(r"[dt][ıiuü]r(?:l[ae]r)?$", "", form)
+        return "-DIr" if govde != form and (aux or voice.ad_govdesi(govde)) else "ad"
+    if any(m in f.get("Mood", "") for m in ("Imp", "Opt", "Des", "Cnd", "Nec", "Gen")) or f.get("VerbForm") == "Conv":
+        return None
+    if past or not aux and re.search(r"(?:yor(?:l[ae]r)?|m[ıiuü]ş(?:l[ae]r)?|(?:[ıiuüae]r|m[ae]z)(?:l[ae]r)?)[dt][ıiuü](?:m|n|k|n[ıiuü]z|l[ae]r)?$", form) and f.get("Tense") != "Past":
+        stem = tr_lower(main[1]) if past else form
+        for ad, pattern in (("-Iyordu", r"yor"), ("-mIştI", r"m[ıiuü]ş"), ("-AcAktI", r"[ae]c[ae]k|m[ae]kt[ae]"), ("-ArdI", r"[ıiuüae]r|m[ae]z|r")):
+            if re.search(rf"(?:{pattern})(?:l[ae]r)?" + ("$" if past else r"[dt][ıiuü]"), stem):
+                return ad
+        return None
+    if aux or f.get("VerbForm"):
+        return None
+    for ad, pattern in (("-Iyordu", r"yor(?:du|lard)"), ("-mIştIr", r"m[ıiuü]şt[ıiuü]r"), ("-mIştI", r"m[ıiuü]ş(?:t[ıiuü]|l[ae]rd)")):
+        if re.search(pattern, form):
+            return ad
+    tense, aspect = f.get("Tense"), f.get("Aspect")
+    if f.get("Evident") == "Nfh":
+        return "-mIş"
+    if tense == "Past":
+        return "-DI" if aspect == "Perf" else "-ArdI" if aspect == "Hab" else None
+    if tense == "Pres" and aspect == "Hab":
+        return "-Ir"
+    if tense == "Pres" and aspect in ("Prog", "Imp"):
+        return "-mAktA" if re.search(r"m[ae]kt[ae]", form) else "-Iyor"
+    return None
+
+
+def predicate_check(paths: list[Path]) -> None:
+    """`ses-profili.py` yuklem_eki: cümle sonundaki yüklem eki. Ek-fiilli ad yüklemleri (`soğuktu`) ve yüklemsiz cümleler dahildir."""
+    spec = importlib.util.spec_from_file_location("ses_profili", ROOT / "scripts/ses-profili.py")
+    voice = importlib.util.module_from_spec(spec)
+    sys.modules["ses_profili"] = voice
+    spec.loader.exec_module(voice)  # type: ignore[union-attr]
+    confusion: Counter[tuple[str, str]] = Counter()
+    misses: dict[tuple[str, str], Counter[str]] = defaultdict(Counter)
+    for path in paths:
+        for _sid, text, rows in tokens(path):
+            words = [r for r in rows if r[3] != "PUNCT"]
+            if not words:
+                continue
+            start = len(words) - 1
+            while start > 0 and words[start][3] == "AUX":
+                start -= 1
+            gold = gold_predicate(words[start:], voice)
+            if gold is None:
+                continue
+            predicted = voice.yuklem_eki(text)
+            confusion[(gold, predicted)] += 1
+            if gold != predicted:
+                misses[(gold, predicted)][words[-1][1] if start == len(words) - 1 else "".join(w[1] for w in words[start:])] += 1
+    total = sum(confusion.values())
+    right = sum(n for (g, p), n in confusion.items() if g == p)
+    print(f"Yüklem eki (ses-profili.py yuklem_eki), {total} cümle, uyuşma {right / max(1, total):.3f}")
+    for label in voice.YUKLEM_SINIFLARI:
+        tp = confusion[(label, label)]
+        predicted = sum(n for (_g, p), n in confusion.items() if p == label)
+        actual = sum(n for (g, _p), n in confusion.items() if g == label)
+        if actual:
+            print(f"  {label}: kesinlik {tp}/{predicted} = {tp / max(1, predicted):.2f}, duyarlılık {tp}/{actual} = {tp / actual:.2f}")
+    for (gold, predicted), forms in sorted(misses.items(), key=lambda x: -sum(x[1].values()))[:8]:
+        print(f"  UD {gold}, araç {predicted} ({sum(forms.values())}): " + ", ".join(w for w, _n in forms.most_common(12)))
+
+
 # Yüzey biçimleri ham metinden sayılır: ağaç bankaları belirteçlemede ve biçim özelliği işaretlemesinde
 # ayrışır (PUD'da ortaç ve zarf-fiil özelliği neredeyse yoktur), bu yüzden özellik sayımı kümeler arasında
 # karşılaştırılmaz.
@@ -338,6 +412,7 @@ def main() -> int:
         return 0
     if args.morph:
         morphology_check(args.files)
+        predicate_check(args.files)
         return 0
     lint, stats, shown = profile(args.files, args.by_genre, args.examples, args.limit, args.max_words)
     families = sorted({f for entry in stats.values() for f in entry["aile"]},  # type: ignore[union-attr]

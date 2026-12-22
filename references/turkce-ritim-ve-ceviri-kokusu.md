@@ -3,7 +3,7 @@
 ## İçindekiler
 
 1. [Kullanım ilkesi](#kullanım-ilkesi)
-2. [Çeviri kokusu](#kaynak-dil-kokusu)
+2. [Çeviri kokusu](#çeviri-kokusu)
 3. [İlişkiyi yeniden kur, sözcükleri değil](#ilişkiyi-yeniden-kur-sözcükleri-değil)
 4. [Bilgi yapısı ve sözcük sırası](#bilgi-yapısı-ve-sözcük-sırası)
 5. [Bilinenden yeniye akış](#bilinenden-yeniye-akış)
@@ -203,6 +203,8 @@ Sor: Türkçe bu ilişkiyi daha doğal olarak `-ip`, `-erek/-arak`, `-ince`, `-k
 
 İki sonuç eş düzeyli ve karşıtlık taşımayan iki olgudur; `-ip` bunları sıraya, `ancak` karşıtlığa çevirirdi. Kaynak sıra veya karşıtlık kurmuyorsa `ve` doğru bağlaçtır.
 
+Yapay metin `ve`yi teknik belgede (1.000 sözcükte 23 → 37), akademik özette (43 → 48) ve otel yorumunda (31 → 67) artırır ([ölçüm](insan-yz-olcumu.md#bulgular)). Artan `ve` çoğu kez iki adımı ya da iki uzun öbeği ilişkisiz ekler.
+
 ## Sıralama ile alt sıralamayı ayır
 
 İngilizce, Türkçenin doğal olarak hiyerarşik kodladığı olayları da yan yana sıralayabilir. Türkçe yapıyı seçmeden önce ilişkiyi adlandır: paralel eylem, sıralı eylem, neden, koşul, eş zamanlı eylem, araç, sonuç.
@@ -325,7 +327,7 @@ Aynı cümlede üç veya daha çok `bir`, art arda `bir ... bir ... bir` dizisi 
 - **Sıfat + `bir` + ad.** `Önemli bir bulgu` doğal sıradır (Tat 2011); `bir önemli bulgu` anlam farkı taşıyabilir, düzeltilmez. `Bir` sıfattan önce gelince çoğunlukla sayı okunur (`bir eski elbise`), sonra gelince belirsizlik (`eski bir elbise`) (Malkoç 2016; Rocchi 2016); sıfatı `bir`in öbür yanına taşımak okumayı değiştirir. `Bir`in ya da sayının iki yanındaki sıfatlar serbest yer değiştirmez: öndeki sıfat sıfat hiyerarşisinde yüksekte olmalıdır (`güzel iki gri kedi`; Bayırlı 2018). Ad önü sıra işaretleyici > sayı > sıfat > ad'dır (`bu iki kırmızı araba`; Bayırlı 2022); kanonik dışı sıra (`kırmızı bu araba`) konu ya da odak taşıyabilir (Ergelen 2019), sıra hatası diye düzeltilmez.
 - **Yalın nesne + eylem.** `Veri topladık`, `anket uyguladık` gibi yalın nesneli birleşimler Türkçenin olağan yapısıdır (Öztürk 2005); bunlara `bir` ya da belirtme eki eklenmez. Belirtme hâli de serbest değildir: `-(y)I` nesnenin belirliliğini kodlar (Enç 1991; von Heusinger ve Kornfilt 2005), eklemek ya da silmek önermeyi değiştirir.
 
-Ters yön de ölçüldü: deponun dönüşüm gold'larında `bir` 100 sözcükte 0,82, korunur gold'larında 0,73'tür; bu, özgün haberin (1,79) ve denemenin (3,44) altındadır. `Bir` silmek hedef değildir; yalnızca tanımlık kalkısı gider ([literatür › Depo ölçümü](turkce-dil-literaturu.md#depo-ölçümü-özgün-ve-çevrilmiş-ağaç-bankaları)). Çeviri, öğrenici ya da makine Türkçesinde `bir` fazlasını derlemle ölçen hakemli bir çalışma bulunamadı ([literatür](turkce-dil-literaturu.md#belirtme-hâli-belirlilik-ve-bir)). Deponun ağaç bankası ölçümünde haber metninde `bir` çeviride 1,4 kat sıktır (100 sözcükte 1,8'e karşı 2,5), bütün türler birlikte alındığında fark yoktur (BOUN 2,6, IMST 2,7, çeviri 2,5–2,9; denemede 3,4); yoğunluk eşiği bu yüzden türden bağımsız konmaz.
+Ters yön de ölçüldü: deponun dönüşüm gold'larında `bir` 100 sözcükte 0,82, korunur gold'larında 0,73'tür; bu, özgün haberin (1,79) ve denemenin (3,44) altındadır. `Bir` silmek hedef değildir; yalnızca tanımlık kalkısı gider ([literatür › Depo ölçümü](turkce-dil-literaturu.md#depo-ölçümü-özgün-ve-çevrilmiş-ağaç-bankaları)). Çeviri, öğrenici ya da makine Türkçesinde `bir` fazlasını derlemle ölçen hakemli bir çalışma bulunamadı ([literatür](turkce-dil-literaturu.md#belirtme-hâli-belirlilik-ve-bir)). Deponun ağaç bankası ölçümünde haber metninde `bir` çeviride 1,4 kat sıktır (100 sözcükte 1,8'e karşı 2,5), bütün türler birlikte alındığında fark yoktur (BOUN 2,6, IMST 2,7, çeviri 2,5–2,9; denemede 3,4); yoğunluk eşiği bu yüzden türden bağımsız konmaz. İnsan–yapay karşılaştırması da türe bağlıdır: yapay blog metninde `bir` artar (1.000 sözcükte 27,7 → 38,2), teknik belgede azalır (28,2 → 19,5) ([ölçüm](insan-yz-olcumu.md#bulgular)).
 
 ## `Sahip olmak` ve iyelik
 
@@ -532,6 +534,8 @@ Bu aileler [Türkçe örüntüler › Çeviri kokusu](turkce-oruntuler.md#çevir
 
 **`Günün sonunda`.** "At the end of the day" kalkısı olarak `sonuçta` anlamında kullanılıyorsa kaldır; sonuç cümlesi zaten kalıp sonuç kuralına tabidir.
 
+**`-An şey … oldu` iskeleti.** "En çok dikkatimi çeken şey hızı oldu" önce bir boşluk açar, sonra onu doldurur. İngilizce `what struck me most was` kuruluşuna benzer (çıkarım). Yapay kişisel yazıların %21'inde, insan yazılarının %4'ünde geçer ([`En çok sevdiğim şey` iskeleti](ton-ve-anlati.md#en-çok-sevdiğim-şey-iskeleti)). "En çok hızı dikkatimi çekti" aynı önermeyi boşluk açmadan kurar. Karşıtlık gerçekse (`aradığım telefon değil, şarj aletiydi`) dokunma.
+
 **`... için` amaç kalıbı.** Her amaç cümlesinde "ele almak için", "sağlamak için" yerine `-mek amacıyla`, `-sin diye`, hâl eki ya da doğrudan yüklemi değerlendir; tek `için` doğaldır, her cümlede aynı kalıp kokudur.
 
 ## Yerli alternatif üretimi ve geri çeviri testi
@@ -626,7 +630,7 @@ Yerli Türkçe ritmi türe göre değişir; tek bir evrensel Türkçe üslup day
 
 **Rapor.** Açık sonuç → yorum → sınırlılık ilişkisi, somut fiil, ölçülü çerçeve. `Bu bulgu` paketleri raporlarda en yoğun kokudur; bulguyu doğrudan söyle, yorumu bulgunun yanına koy.
 
-**Kişisel düzyazı.** Serbest sıra, eksilti, ritim ve bilinçli cümle kırıkları yazarın sesidir. Burada özne düşürme ve devrik yapı kural değil olanaktır; yazarın kurmadığı devrikliği ekleme.
+**Kişisel düzyazı.** Serbest sıra, eksilti, ritim ve bilinçli cümle kırıkları yazarın sesidir. Burada özne düşürme ve devrik yapı kural değil olanaktır; yazarın kurmadığı devrikliği ekleme. Koku avı da daralır: yazarın `ancak`, `ile`, `olarak`, `çok` ve `yani` sözcükleri çeviri kokusu değil, insan yazısının ölçülmüş özelliğidir ([Sarıldığı ve bıraktığı sözler](ton-ve-anlati.md#sarıldığı-ve-bıraktığı-sözler)).
 
 **Hukuki.** Kalıp yapı ve gönderge kesinliği ağır görünse de korunur. "Sağlayıcı ... yükümlüdür. Sağlayıcı ... bildirir" özne yinelemesi tarafı kesinleştirir; `söz konusu`, `mezkûr`, `işbu` gönderge dilidir. Burada koku avı yapılmaz; yalnızca gerçek dolgu (mevzuat dışı önem cümlesi, açıklama duyurusu) çıkar.
 
