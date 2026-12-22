@@ -1,0 +1,1 @@
+Sensör toprağın nemini 10 dakikada bir ölçer ve veriyi LoRa ile gönderir. Sürekli ya da tetikli ölçüm kipinde çalışır. Tetikli kipte pil 14 ay, sürekli kipte 5 ay dayanır. Pil ömrünü ölçüm sıklığı belirler.

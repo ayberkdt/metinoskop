@@ -1,1 +1,1 @@
-Mart ayında diskim bozuldu, üç günlük işim gitti. O günden beri her cuma yedek alıyorum. Yedeği harici diske değil, ağdaki sunucuya yazıyorum. Kurulum 20 dakika sürdü.
+Mart ayında diskim bozuldu, üç günlük işim gitti. O günden beri her cuma yedek alıyorum, sen de ihmal etme. Yedeği harici diske değil, ağdaki sunucuya yazıyorum. Kurulum 20 dakika sürdü.

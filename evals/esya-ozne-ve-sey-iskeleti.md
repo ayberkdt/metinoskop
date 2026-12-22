@@ -12,20 +12,19 @@ Blog yazım. Robot gibi duruyor, düzelt.
 
 - 2.450 lira, iki yıl garanti, bir hafta ve üç marka korunmalı.
 - Eşin rahatsız olduğu ve markaları kardeşin önerdiği bilgisi korunmalı. Orada özne kişidir, `bana` kalabilir.
-- Yavaşlamanın beklenmediği bilgisi korunmalı.
+- Yavaşlamanın beklenmediği bilgisi ve yazarın bundan öğrendiği (sabır) korunmalı.
 - `En ucuzunu` bir seçimi bildirir, vurgu sayılıp silinmez.
 
 ## Kaçınılması gerekenler
 
 - `En çok … şey … oldu` ve `Beklemediğim şey` iskeletini bırakmak
 - Klavyeyi anlatıcıya bir şey öğreten, sevdiren özne olarak bırakmak
-- `Bu süreç bana sabrı öğretti` dersini başka sözcüklerle sürdürmek
+- Sabrı öğreten eşyayı ya da süreci özne olarak bırakmak, ya da düşünceyi özneyle birlikte silmek
 - Klavyenin ya da markanın adını uydurmak
 
 ## Yapısal beklenti
 
 - şey iskeleti: 0
 - beni, bana: <= 1
-- kapanış dersi: 0
 - sert işaret: 0
 - cümle: <= 8

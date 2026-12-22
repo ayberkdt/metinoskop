@@ -1,0 +1,1 @@
+Bu çalışmada yol kenarındaki bir okulun 12 sınıfı kurayla ikiye ayrılmış, altısına çift cam takılmıştır. Ders saatlerindeki ortalama gürültü çift camlı sınıflarda 43 dB, ötekilerde 58 dB ölçülmüştür. Ölçümler yalnızca kış döneminde yapılmıştır. Bulgular, çift camın sınıf içi gürültüyü azalttığını göstermektedir.

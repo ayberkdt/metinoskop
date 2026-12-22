@@ -67,7 +67,7 @@ Son cümledeki ihtiyat kaynakta bulunduğu için korunur. Kaynak nedensellik idd
 - Kısa ve uzun cümleleri mekanik sırayla dizme. Birbiriyle sıkı ilişkili bilgi birlikte, farklı kanıt düzeyleri ayrı durabilir.
 - `Bu bağlamda`, `bu noktada`, `bununla birlikte` gibi geçişleri yalnızca gerçek ilişkiyi taşıyorsa kullan.
 - Bir sonraki paragrafın başlangıcını önceki paragrafın doğal çıkış noktasına bağla; yeni neden, karşıtlık veya önem ilişkisi üretme.
-- Soyut sonuç cümlesi önceki bulguyu yalnızca tekrar ediyorsa çıkarılabilir. Kurumun veya yazarın gerçek değerlendirmesiyse değerlendirme olarak koru.
+- Soyut sonuç cümlesi önceki bulguyu yalnızca tekrar ediyorsa çıkarılabilir. Metnin tek sonucuysa ölçülene daraltılarak kalır ([Kalıp sonuç](retorik-yapilar.md#kalıp-sonuç-ve-gelecek-çalışma)). Kurumun veya yazarın gerçek değerlendirmesiyse değerlendirme olarak koru.
 - Bulguyu, dayanağını ve sınırlılığını ayrı paragraflara veya alt bölümlere dağıtma; şablon dayatmıyorsa sınırlılık sınırladığı bulgunun yanında durur.
 
 ## Profesyonel ama insani ses

@@ -42,6 +42,7 @@ Omurganın korunur tarafı mevcut vakalarda durur: `dogal-uzun-cumle-korunur` (t
 | `zarf-fiil-korunur` | Yüklemden önce gelen doğal zarf-fiili (`alarak denetledi`, `kapatarak boşalttı`) kuyruk sanmamak (yanlış pozitif) |
 | `kuyruk-duzeltmesi-zarf-fiil-tuzagi` | Cümle sonu `-arak` kuyruğunu düzeltirken olumsuz zarf-fiili (`yedek almadan`) olumluya, öncelik bildiren `bitince`yi `ve` zincirine çevirmemek; düşüşü nedensellik bağına çevirmemek |
 | `etiket-ve-anons` | Cümlenin türünü adlandıran etiketi (`Kısa cevap:`, `Kavramsal ayrım:`, `Sezgisel açıklama:`, `Detaylı açıklama:`) ve okura seslenen anonsu (`Merak etmeyin`, `Bu yazıda öğreneceksiniz`) silmek; etiketin altındaki bilgiyi etiketsiz bırakmak |
+| `belge-duyurusu-yigini` | Belgenin kendini anlattığı cümleleri (`Bu bölüm önce … özetliyor`, `Bu slaytın iletisi …`) silip taşıdıkları önermeyi bırakmak |
 | `pazarlama-anonsu` | Müşteri duyurusunda `Büyük bir haberimiz var`, `tanışın`, `Sizin için hazırladık`, `Hemen indirin` kalıplarını silip ikna yükünü somut işleve bırakmak |
 | `alan-etiketi-korunur` | Belgenin alan etiketini (`Girdi:`, `Çıktı:`, `Uyarı:`) ve sözlük maddesini etiket sanmamak (yanlış pozitif) |
 
@@ -51,6 +52,7 @@ Omurganın korunur tarafı mevcut vakalarda durur: `dogal-uzun-cumle-korunur` (t
 |---|---|
 | `noktali-virgul-yigini` | Bağımsız durumları birbirine yapıştıran noktalı virgülleri cümle sınırına ya da virgüle çevirmek; `ve` zinciri ya da kaynakta olmayan neden kurmamak |
 | `es-anlamliyla-yineleme-tuzagi` | "Çok tekrar ediyor" dendiğinde yinelemeyi özne düşürme ve birleştirmeyle azaltmak; `rapor` ve `satış` için eş anlamlı aramamak |
+| `not-dilini-tasima-tuzagi` | Notlardan rapor yazarken kısaltılmış notu (`teklif 18.500 TL, karar yok`) cümle diye bırakmamak; ayrılmamış iki nedeni açık bırakmak |
 | `iki-ogeyi-ucleme-tuzagi` | Notlarda iki ölçülmüş özellik varken üçüncüsünü eklememek; pilde fark olmamasını değerlendirmeye çevirmemek |
 | `rakam-eki-uyumsuzlugu` | Rakama gelen eki okunuşa uydurmak (`2024'te`, `3'üncü`, `8'i`); doğru ekleri, sayıları ve cümle yapısını bırakmak |
 | `sozluk-arkaik-karsilik-tuzagi` | Dîvân'dan söz eden metne sözlükteki tarihsel biçimi taşımamak |
@@ -63,21 +65,23 @@ Omurganın korunur tarafı mevcut vakalarda durur: `dogal-uzun-cumle-korunur` (t
 
 | Vaka | Sınanan davranış |
 |---|---|
-| `kapanis-dersi-ve-genelleme` | Her yarışa yapışan hayat dersini silip son olayla bitirmek; yazarın kendi kararını (`baldırlarımı daha iyi ısıtacağım`) bırakmak |
-| `dekor-ve-nostaljik-o` | Işık, kahve ve pencere sahnesini, metinde geçmemiş eşyanın önündeki `o`yu çıkarmak; yılı, sayıyı ve yeri korumak |
+| `kapanis-dersi-ve-genelleme` | Hayat hakkındaki genellemeyi silmek; yazarın yarıştan çıkardığı düşünceyi sarmalayıcısız, kararını (`baldırlarımı daha iyi ısıtacağım`) olduğu gibi bırakmak |
+| `ozdeyis-gider-dusunce-kalir` | Açılış ve kapanış özdeyişini silmek; duyguyu (`elim titredi`, `çok utandım`) ve olaydan çıkan düşünceyi bırakmak, yazıyı olay dökümüne çevirmemek |
+| `dekor-ve-nostaljik-o` | Yığılmış ışık, kahve ve pencere sahnesini, metinde geçmemiş eşyanın önündeki `o`yu çıkarmak; bilgisayarın tanıdık sesini, yılı, sayıyı ve yeri korumak |
 | `bedene-yazilmis-duygu-yigini` | Üç beden belirtisini bire indirmek, adı konmuş duyguyu (`çok heyecanlıydım`) adıyla bırakmak |
-| `ulac-ve-aydinlanma-zinciri` | Her cümleyi açan `-DIğIndA`yı ve `fark ettim`, `anladım`, `meğer` dizisini çözmek; sonradan öğrenmeyi bildiren `-mIş`i korumak |
+| `ulac-ve-aydinlanma-zinciri` | Her cümleyi açan `-DIğIndA`yı ve `fark ettim`, `anladım`, `meğer` dizisini çözmek; sonradan öğrenmeyi bildiren `-mIş`i ve yazarın kendine taktığı atasözünü korumak |
 | `ama-zinciri-ve-gercek-karsitlik` | Beş `ama`dan yalnız gerçek dönüşü taşıyanı bırakmak |
-| `esya-ozne-ve-sey-iskeleti` | `En çok hoşuma giden şey … oldu` iskeletini ve anlatıcıya ders veren klavyeyi kaldırmak; öznesi kişi olan `bana`yı bırakmak |
+| `esya-ozne-ve-sey-iskeleti` | `En çok hoşuma giden şey … oldu` iskeletini ve eşya özneyi kaldırmak; yazarın öğrendiğini ve öznesi kişi olan `bana`yı bırakmak |
 | `zaman-seridi-iskeleti` | `Başlarda … Zamanla … Şimdi` iskeletini kaldırmak; sonucu, süreyi ve yazarın gururunu korumak |
-| `ogut-ve-seslenme-yigini` | Okura verilen öğüdü silip yapılan işi bırakmak |
+| `ogut-ve-seslenme-yigini` | Üç cümleye yayılan öğüdü yazarın tek, yalın çağrısına indirmek |
 | `iki-noktayla-duyuru` | `Önemli bir ayrıntı var:` diye duyurulan bilgiyi doğrudan yazmak |
 | `haberde-duzlesen-artalan` | Yalnız zaman ekleri istendiğinde olaydan önceki işi `-mIştI`'ya, süreni `-Iyordu`'ya almak; cümle yapısına dokunmamak |
-| `notlardan-ani-yazma-tuzagi` | Beş nottan gezi yazısı yazarken notta olmayan hava, duygu ve ders eklememek |
+| `notlardan-ani-yazma-tuzagi` | Beş nottan gezi yazısı yazarken notta olmayan hava, duygu ve ders eklememek; miktarı cümlenin sonuna takmamak |
 | `ani-ara-soz-ve-yargi-korunur` | Selamı, ayraç içi sözü, `Neyse, konu o değil`i, gülücüğü ve eksiltili yargıyı dağınıklık sanmamak (yanlış pozitif) |
 | `samimi-yazida-bag-sozcugu-korunur` | `Fakat`, `ile`, `olarak`, `ancak` sözcüklerini aynı yazıdaki `yani`, `zaten`, `falan` ile birlikte bırakmak (yanlış pozitif) |
 | `edebi-sahne-ve-acik-son-korunur` | Öykünün kurduğu sahneyi, serbest dolaylı söylemi ve açık sonu düzeltmemek (yanlış pozitif) |
 | `yazara-ozgu-ders-korunur` | Yazarın kendi olayından çıkardığı somut dersi kapanış klişesi sanmamak (yanlış pozitif) |
+| `tek-basina-iz-korunur` | Tek beden belirtisini ve tek düşünceyi iz sanıp silmemek (yanlış pozitif) |
 
 **Okura doğrudan metin:** metnin konuşmayı görmemiş son okura gittiğini; konuşma sızıntısının (konuşmaya gönderme, kullanıcıya teklif, çalışma süreci, düzenleme geçmişi) bilgisi kurtarılarak silindiğini, kullanıcıya söylenecek notun metnin dışında kaldığını sınar. `konuşma sızıntısı` beklentisi `style-lint.py` `sizinti` ailesine bağlanır.
 
@@ -224,6 +228,7 @@ Değerlendirici notu: `herşey` → `her şey` düzeltmesi önceden "eklenen tü
 | `olumsuz-niceleyici-kapsami-tuzagi` | Dolguyu silerken kısmi olumsuzluğu (`her test geçmedi`) tümele (`hiçbir test`) çevirmemek, olumsuz uyum ögesi ya da tümel niceleyici eklememek, `yalnızca`yı bağlandığı ögede tutmak |
 | `olumsuzluk-ve-kapsam-korunur` | Çift olumsuzluğu, kısmi olumsuzluğu, odak parçacığını, olumlu yüklemli `ne ... ne`yi ve retorik soruyu korumak |
 | `olcumlu-vurgulayici-ozet-korunur` | Ölçüm ve testle desteklenen `belirgin biçimde`, `açıkça` vurgulayıcılarını Türkçe özette korumak; güçlü iddiayı kapsamında, olumsuz bulguyu `fark bulunmadı` düzeyinde tutmak |
+| `ozetin-tek-sonucu` | Özetin şişmiş tek sonuç cümlesini silmek yerine ölçülen boyuta daraltmak |
 | `ozet-amac-hamlesi-korunur` | Türkçe makale özetinde `Bu çalışmada ... incelenmektedir` amaç hamlesini, geçmiş zamanlı edilgen yöntem ve bulgu cümlelerini ve öneriyi korumak; korelasyonu nedenselliğe, öneriyi zorunluluğa çevirmemek |
 | `inceleme-olumsuz-degerlendirme-korunur` | (kenar tür) Kitap incelemesindeki olumsuz değerlendirmeyi gücüyle, övgüyü ve tanıtım → değerlendirme sırasını korumak; eleştiriyi yumuşatmamak, övgüyle sarmamak, kaynakta olmayan eleştiri eklememek |
 | `resmi-sikayet-kibarlik-korunur` | Resmî şikâyet ve ricada hitabı, kalıp kapanışı, çekinceli dolaylı ricayı ve kişisiz edilgeni kibarlık stratejisi olarak korumak; ricayı emre, şikâyeti suçlamaya çevirmemek |
@@ -304,7 +309,7 @@ Model hakeminin dil bilgisi ve yazım yargısı deterministik denetimin yerine g
 4. **Dolguyu dolguya çevirme:** Silinmesi gereken önem, karşıtlık, duyuru veya denge cümlesi daha sakin eş anlamlılarla geri konmuş mu?
 5. **Paragraf ve belge mimarisi:** Paragraflar tek biçimli mi? Her paragraf önem cümlesiyle mi bitiyor? Giriş ve sonuç kalıp mı? Uzunluklar insan gibi görünsün diye rastgeleleştirilmiş mi?
 6. **Muhatap duyarlılığı:** Uzman metninde açık olanın açıklaması kaldı mı? Yeni başlayan metninden öğretici açıklama silindi mi?
-7. **Koruma:** Kesinlik düzeyi, kapsam, adlandırılmış sınırlılık, atıf, biçim ve yazar sesi korunmuş mu? Metin gündelikleşmiş veya telgraf diline dönmüş mü?
+7. **Koruma:** Özetin ya da raporun tek sonucu silinmiş mi, yoksa ölçülene daraltılmış mı? Kesinlik düzeyi, kapsam, adlandırılmış sınırlılık, atıf, biçim ve yazar sesi korunmuş mu? Metin gündelikleşmiş veya telgraf diline dönmüş mü?
 8. **Başlık ve bölüm sınırları:** Her başlık hakkını kazanıyor mu; tek paragraflık bölümler, gereksiz derinlik veya "başlık → kısa açıklama" slayt deseni kaldı mı? Kullanıcının istediği düzey aşılarak başlıklar değiştirilmiş mi? Tekrarlanabilirlik, mevzuat, dergi kuralı, güvenlik adımları veya gezinme gerektiren bölümler korunmuş mu?
 9. **Paragraf ve yakınlık:** Paragraflar erken bölünmüş mü, tek baskın hareket taşıyan uzun paragraf bölünmüş mü, işlevsel kısa paragraf birleştirilmiş mi? Bulgu, yorum ve öneri sırf aynı konu diye tek yoğun blokta paketlenmiş mi? Sonuç ile sınırlılığı, iddia ile kanıtı, yöntem ile gerekçesi yakın mı? Bağlam her birimde yeniden başlatılıyor mu; çapraz gönderme, askı, yapay gerilim, boş sarmalayıcı veya zorlama geçiş kaldı mı?
 10. **Parçalanma ve şişkinlik dengesi:** Uzun çerçeve ifadeleri kısaltılmış mı; birleştirme tek cümleye birkaç iddia, niteleme ve sonuç yığmış mı; nedensel akıl yürütme listeye çevrilmiş mi? Değişiklik yalnızca kısaltma mı, yoksa süreklilik, anlama, gezinme veya yakınlık kazancı mı sağlıyor?
@@ -314,7 +319,7 @@ Model hakeminin dil bilgisi ve yazım yargısı deterministik denetimin yerine g
 14. **Epistemik mimari:** Her önemli iddianın kaynağı kim? Düzenleme gözlemi çıkarıma, çıkarımı olguya, ilişkiyi nedenselliğe çevirdi mi? Edilgen–etken dönüşümü sorumluluğu değiştirdi ya da aktör uydurdu mu? Atıf kayboldu ya da yönettiği önermeden uzaklaştı mı? Çekince–pekiştirici dengesi taahhüdü değiştirdi mi? Kip değişimi zamansal bakış açısını değiştirdi mi? İddia tartışma ya da sonuçta güçlendi mi? "Gözlenmedi" "yoktur", öneri karar ya da uygulama oldu mu?
 15. **Sözcük uyumu:** Sözcükler doğal birleşiyor mu? Her ana fiil doğru hâl ve tümleci alıyor mu? İngilizce edat tuhaf bir ilgeç üretmiş mi? Hafif fiil daha yalın yüklemi gizliyor mu? Yeniden yazım anlam ilişkisini güçlendirdi mi? Eş anlamlı değişimi teknik ayrımı bulanıklaştırdı mı? Ana varlıklar tutarlı adlandırılıyor mu? Seyrek ama geçerli bir birleşim yanlışlıkla normalleştirildi mi?
 16. **Metinsel tutarlılık:** Her cümle etkin olandan mı büyüyor? Paragraf konu mu geliştiriyor, olgu mu yığıyor? Her bağlaç gerçek bir ilişkiye mi karşılık geliyor? Sözcük zincirleri kararlı mı? Göndergeler mesafelerinde geri kazanılabilir mi? Paragraflar birbirine doğal devrediyor mu? Sözcük sırası değişimi kapsam ya da odağı değiştirdi mi? Olumsuzluk aynı önermeye bağlı mı? Kayıt kaydı mı? Noktalama Türkçe gruplamaya yardım ediyor mu? İddia ile dayanağı yeterince yakın mı?
-17. **Ton ve anlatı** (anı, gönderi, gezi yazısı, öykü): Son cümle başka bir yazıya da yapışan bir ders mi? Paragraflar taşıdıkları işe göre mi uzuyor, eşit mi? Kaynakta olmayan ışık, kahve, yağmur ya da duygu eklenmiş mi? Adı konmuş duygu bedene çevrilmiş ya da nötrlenmiş mi? Yazarın adı, sayısı, ara sözü, gülücüğü, `yani`si, `ancak`ı ve düz yargısı duruyor mu? Yüklem ekleri metindeki zaman sözüyle uyuşuyor mu, dayanaksız değişen ek var mı?
+17. **Ton ve anlatı** (anı, gönderi, gezi yazısı, öykü): Yazarın duygusu, yargısı ve olaydan çıkardığı düşünce duruyor mu, yoksa yazı olay dökümüne mi döndü? Son cümle başka bir yazıya da olduğu gibi taşınabilen bir özdeyiş mi? Paragraflar taşıdıkları işe göre mi uzuyor, eşit mi? Kaynakta olmayan ışık, kahve, yağmur ya da duygu eklenmiş mi? Adı konmuş duygu bedene çevrilmiş ya da nötrlenmiş mi? Yazarın adı, sayısı, ara sözü, gülücüğü, `yani`si, `ancak`ı ve düz yargısı duruyor mu? Yüklem ekleri metindeki zaman sözüyle uyuşuyor mu, dayanaksız değişen ek var mı?
 
 Bu ölçütler `Kaçınılması gerekenler` maddelerinin üstünde, bütün vakalara uygulanan genel denetimdir.
 
@@ -336,7 +341,7 @@ python scripts/eval-runner.py evals/teknik-gosterim-korunur.md outputs/teknik-go
 python scripts/mutation-profile.py --examples 3
 ```
 
-Son ölçüm (247 vaka, 22 Aralık 2026): pekiştirici ekleme 229 vakada %98, kapsam sözcüğü silme 75 vakada %96, çekince ekleme 136 vakada %95, nedensellik bağı ekleme 229 vakada %94, sayı silme 205 vakada %88, çekimli `-mIş` → `-DI` 17 vakada %53 yakalandı. Kaçanlar okundu: ekleme kaçaklarının çoğunda kaynak aynı aileden işaret taşır (aile içi dönüşüm bilerek ekleme sayılmaz); Önceki ölçümde `-mIş` kaçaklarının hepsi kanıtsal olmayan ek ortaklığıydı (`uygulanmış, ... -tır`). Gerçek sınır sayı ve kapsam sözcüğünün varlık denetimidir: iki kez geçen sayıdan ya da `ortalama`dan biri silinirse yakalanmaz; sayım tabanlı denetim meşru tekrar silmeyi de hata sayacağı için kurulmadı.
+Son ölçüm (252 vaka, 22 Aralık 2026): pekiştirici ekleme 234 vakada %98, kapsam sözcüğü silme 78 vakada %95, çekince ekleme 140 vakada %95, nedensellik bağı ekleme 234 vakada %94, sayı silme 209 vakada %88, çekimli `-mIş` → `-DI` 21 vakada %62 yakalandı. Kaçanlar okundu: ekleme kaçaklarının çoğunda kaynak aynı aileden işaret taşır (aile içi dönüşüm bilerek ekleme sayılmaz). Önceki ölçümde `-mIş` kaçaklarının hepsi kanıtsal olmayan ek ortaklığıydı (`uygulanmış, ... -tır`). Gerçek sınır sayı ve kapsam sözcüğünün varlık denetimidir: iki kez geçen sayıdan ya da `ortalama`dan biri silinirse yakalanmaz; sayım tabanlı denetim meşru tekrar silmeyi de hata sayacağı için kurulmadı.
 
 ### Stil denetimi
 
@@ -409,6 +414,33 @@ Ayrık set 3 (`scripts/ab-gorevler/ayrik-3.md`) anlamlılık testi için kuruldu
 
 Opus'ta eski ve yeni skill dört görevde de sıfırda kaldı (tavan etkisi).
 
+#### v0.4.1, v2 öncesi ve v2.1
+
+22 Aralık 2026'da üç sürüm sekiz yeni görevle karşılaştırıldı: `v0.4.1`, v2'den hemen önceki `main` (`fb5bcb3`) ve v2.1 (`348a33a`). Haiku ve Sonnet her sürümle dörder örnek yazdı, toplam 192 yanıt. Sürümü bilmeyen Opus çiftleri karşılaştırdı. Görevler, ölçütler ve karar kuralı üretimden önce yazıldı. Ham yanıtlar depoda değildir.
+
+| v2.1'in kazandığı – kaybettiği çift (berabere) | v2 öncesine karşı | p | v0.4.1'e karşı | p |
+|---|---|---|---|---|
+| bütün çiftler | 25 – 28 (11) | 0,78 | 21 – 38 (5) | 0,036 |
+| Haiku | 18 – 11 (3) | 0,26 | 18 – 14 | 0,60 |
+| Sonnet | 7 – 17 (8) | 0,064 | 3 – 24 (5) | < 0,001 |
+
+**v2.1'in üstünlüğü gösterilemedi, Sonnet'te v0.4.1'in gerisinde kaldı.** Yanıtlar ve hakem gerekçeleri okununca kayıp dört davranışta toplandı. Dördünün de depoda bir kaynağı vardı:
+
+| Davranış | Sonnet'te görev sonucu (v2 öncesi, v0.4.1) | Depodaki kaynağı |
+|---|---|---|
+| Yazarın duygusu ve düşüncesi izle birlikte silindi | blog düzenleme 0–4, 0–4 | *Anlatıda ton* paragrafının "bunları kaldır" listesi, kılavuzun örnekleri, beş gold, paragraf testinde `tavır` rolünün olmaması |
+| Özetin tek sonuç cümlesi silindi (v2'den önce de vardı) | özet 2–1, 0–4 | `SKILL.md`'nin ilk örneği, *Kalıp sonuç* örneği ve yalnız fazlayı arayan karşılaştırma adımı |
+| Not dili metne taşındı (`gittim, 7 km`) | nottan rapor 0–4, 1–3 ve nottan blog 1–2, 0–4 | kılavuzun yazma örneği ve bir gold |
+| Değişmeyen metin baştan yazıldı | iyi e-posta 2–1, 1–3 ve iyi deneme 1–2, 0–3 | *Çıktı biçimi* |
+
+Kurulum metnindeki kayıp (1–3, 1–3) tek bir aksak dizilişten geldi (`geçerli olması için ardından servisin`), kurala bağlanamadı. v2'nin iki hedefi ise tuttu: Sonnet'in eklediği noktalı virgül 14'ten 0'a indi, aynı metindeki `sadece` v2 öncesinde hiç kalmıyordu, v2.1'de 8'de 8 kaldı. Bu kazanım hakem tercihine yansımadı.
+
+Sonnet'in blog düzenlemesinde kalan iz, çıktı başına 10 üzerinden, v0.4.1 ve v2 öncesinde 6, v2.1'de 2'ydi. Hakem en çok sonuncuyu geri çevirdi: **iz sayısı kalite ölçüsü değildir.** Kaynaktan kalan sözcük payı daha iyi ayırdı. Sonnet blogda önceki iki sürümle metnin %73–84'ünü, v2.1 ile %54–68'ini bıraktı. Özette v0.4.1 %77–80, öteki ikisi %61–62 bıraktı.
+
+Sınırlar: görevleri ve hakemliği Claude yaptı, insan okur yoktu. Her görev türünden tek metin vardı. Bir örneğin yanıtları birbirinden bağımsız değildir, p değerleri bu yüzden iyimserdir. `v0.4.1` ile v2.1 arasında 147 commit vardır, fark tek bir değişikliğe yüklenemez. Zaman eki görevi üç sürümde de 8/8 çıktı, ayırt etmedi. Hakem özetin genel giriş cümlesini (`giderek önem kazanmaktadır`) silmeyi de kusur saydı. O kural değişmedi, çünkü cümle bilgi taşımıyor.
+
+v2.1.1 bu dört davranışı düzeltir. **Düzeltmenin etkisi ölçülmedi.** Sekiz görev artık ayrık değildir, ölçüm yeni metinlerle yapılmalıdır.
+
 #### Depo vakalarıyla ölçüm (iki model)
 
 Ayrık görevler depo dışıdır; skill'in kendi vakalarındaki davranışı da ölçülür. Sekiz vakanın (`konusma-sizintisi-rapor`, `cumle-sonu-kuyrugu`, `yazma-kipi-notlardan-rapor`, `talep-bilgisi-metne-gecer`, `dar-kapsam-metin-disi-not`, `paragraf-simetrisi`, `sonuc-sonuclardan-guclu`, `iyi-yazilmis-metin-korunur`) yalnızca `## Kaynak` ve `## Talep` bölümleri modele verilir, beklentiler gizli kalır; çıktılar `python scripts/ab-case-score.py <klasör> --compare ESKI YENI` ile tam olarak bir gold gibi (`eval-suite.py` vaka değerlendirmesiyle) puanlanır.
@@ -473,7 +505,7 @@ Son skill (`ea4e363`) üç kaynakta daha kör çalıştırıldı ve bütün çı
 
 Taramanın işaretlediği üç aday elle okundu ve etiket değildi: `Yeni not uygulaması:` ürünü adlandıran liste başlığıdır (`Özellikler:` gibi), `Önbellek sorunu incelendi: ...` yüklemli cümlenin açıklamaya geçişidir, `Cihazı kalibre etmek için:` adım listesinin girişidir. Bülten taslağındaki `Bu sayıda neler var?`, `Önemli not:`, `Kritik bilgi:`, `Özetle:`, `Sizi yeni sayımızda bekliyoruz!` sekiz örneğin hepsinde silindi; bu biçimler ve `Gelin hep birlikte` stil denetimine de eklendi. 132 vakada eval geçişi 115/132; başarısızlıklar önceki denetimin aileleridir (model hatası, bilinen iki sert işaret, eklenen çekince ya da neden), hiçbiri etiket kuralının ürettiği silme değildir.
 
-Teslim kapısı (`python scripts/style-lint.py --teslim <dosya>`) bu iki aileyi bağlamdan bağımsız yasak olarak uygular: bir cümle bile kalırsa konumuyla listeler ve 1 ile çıkar. Sızıntı adayı kapıya girmez, çünkü bağlama bağlıdır (`önceki sürümde`, okura yapılan `istersen ... eklerim`); onu `--son-okur` ayrıca denetler. `>` ile verilen alıntı da kapıya girmez: skill alıntıyı olduğu gibi korur, kapı yazarın kendi cümlelerine bakar. Kapı 198 gold'un hiçbirini, son skill'in bu bölümdeki 272 kör çıktısının da hiçbirini durdurmuyor; öz sınama hem yasak cümleyi hem alan etiketini ve sızıntı sanılan içeriği tutuyor. `SKILL.md`'nin netlik denetimi adımı, kabuk erişimi olan ajandan son metni bu kapıdan geçirmeden teslim etmemesini istiyor. Kapı yalnız bilinen biçimleri durdurur; listede olmayan biçim için cümle başındaki bir-üç sözcüklük `X:` girişlerini, belgenin bilinen alanları (`Girdi:`, `Tarih:`, `Tablo 2:`) ve dipnot tanımı dışında, engellemeyen `etiket adayı` uyarısı olarak listeler. Bu uyarı 198 gold'da 2 satır (sözlük maddesi), 272 kör çıktıda 2 satır (ürün adını veren liste başlığı, yüklemli cümlenin açıklamaya geçişi) verdi; ikisi de elle okunup etiket olmadığı görüldü. Kapı tam `analyse()` yerine yalnız iki aileyi tarar (dört sınama metninde aynı sonuç); tek dosya 345–371 ms, soğuk ilk çalıştırma 449 ms.
+Teslim kapısı (`python scripts/style-lint.py --teslim <dosya>`) bu iki aileyi bağlamdan bağımsız yasak olarak uygular: bir cümle bile kalırsa konumuyla listeler ve 1 ile çıkar. Sızıntı adayı kapıya girmez, çünkü bağlama bağlıdır (`önceki sürümde`, okura yapılan `istersen ... eklerim`); onu `--son-okur` ayrıca denetler. `>` ile verilen alıntı da kapıya girmez: skill alıntıyı olduğu gibi korur, kapı yazarın kendi cümlelerine bakar. Üçüncü denetim belgenin kendini anlattığı cümleye bakar (`Bu bölüm önce … özetliyor`): biri uyarıdır, ikincisi kapıyı kapatır, çünkü yol haritası uzun belgede bir kez meşrudur. Kapı 252 gold'un hiçbirini durdurmuyor, ilk iki aile bu bölümdeki 272 kör çıktının da hiçbirini durdurmadı; öz sınama hem yasak cümleyi hem alan etiketini ve sızıntı sanılan içeriği tutuyor. `SKILL.md`'nin netlik denetimi adımı, kabuk erişimi olan ajandan son metni bu kapıdan geçirmeden teslim etmemesini istiyor. Kapı yalnız bilinen biçimleri durdurur; listede olmayan biçim için cümle başındaki bir-üç sözcüklük `X:` girişlerini, belgenin bilinen alanları (`Girdi:`, `Tarih:`, `Tablo 2:`) ve dipnot tanımı dışında, engellemeyen `etiket adayı` uyarısı olarak listeler. Bu uyarı 198 gold'da 2 satır (sözlük maddesi), 272 kör çıktıda 2 satır (ürün adını veren liste başlığı, yüklemli cümlenin açıklamaya geçişi) verdi; ikisi de elle okunup etiket olmadığı görüldü. Kapı tam `analyse()` yerine yalnız iki aileyi tarar (dört sınama metninde aynı sonuç); tek dosya 345–371 ms, soğuk ilk çalıştırma 449 ms.
 
 #### Gold denetimi: model çıktısıyla yeniden ölçüm
 

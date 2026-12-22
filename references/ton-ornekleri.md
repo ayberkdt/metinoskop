@@ -2,7 +2,7 @@
 
 [Ton ve anlatı](ton-ve-anlati.md) dosyasındaki kuralların bütün bir yazıda nasıl göründüğü. Altı modelin birer kişisel yazısı standart düzeyde düzenlendi. Okunması zorunlu değildir, uzun bir metinde nereye kadar gidileceğini görmek için bakılır.
 
-Metinler [`yontu-derlem`](https://github.com/senrecep/yontu-derlem)'in ayrılmış bölmesinden rastgele seçildi (tohum 2212) ve kurallar yazılırken açılmamıştı. Düzenleyen, kuralları yazan ajandır. Bu yüzden dosya **örnektir, kanıt değildir**: `SKILL.md`'nin model çıktısına etkisi kör A/B ile ölçülmedi.
+Metinler [`yontu-derlem`](https://github.com/senrecep/yontu-derlem)'in ayrılmış bölmesinden rastgele seçildi (tohum 2212) ve kurallar yazılırken açılmamıştı. Düzenleyen, kuralları yazan ajandır. Bu yüzden dosya **örnektir, kanıt değildir**. Kuralların model çıktısına etkisi ayrı ölçülür ([Kör A/B ölçümü](../evals/README.md#kör-ab-ölçümü)).
 
 ## İçindekiler
 
@@ -24,15 +24,15 @@ Metinler [`yontu-derlem`](https://github.com/senrecep/yontu-derlem)'in ayrılmı
 >
 > Şimdi, o sessiz sabahların tadını alıyorum. Henüz dünya uyanmamışken yudumladığım kahvemin keyfi, pencereden gelen serin hava ve sadece birkaç sayfa da olsa kitap okuyabilmek... Hâlâ her sabahı kazanamasam da, bu çabanın bana hediye ettiği o sakin, bana ait dakikalar için her şeye değer.
 
-**Sonra** (114 sözcük)
+**Sonra** (127 sözcük)
 
 > Kendimi hiçbir zaman "sabah insanı" olarak tanımlamadım. Yıllarca gece yarısına kadar oturup ertesi gün öğlene doğru yataktan sürünerek kalkmak en doğal ritmimdi. Bir süre sonra günün en güzel, en sessiz saatlerini kaçırdığım hissine kapıldım, bu yüzden yaklaşık iki ay önce kendime erken kalkma sözü verdim.
 >
-> Başlangıç tam bir felaketti. Alarmı her sabah beş kez ertelemekten, telefonu yastığın altına saklamaktan vazgeçemedim, ilk hafta yorgunluktan bütün günüm zehir oldu. Akşamları telefonu elimden bırakıp bir saat erken yatmaya ve alarmı odanın diğer ucuna koymaya başladım, işler yoluna girdi. Mahmurluğu atlatan en önemli adım, gözümü açar açmaz zorla da olsa kalkıp yüzümü yıkamaktı.
+> Başlangıç tam bir felaketti. Alarmı her sabah beş kez ertelemekten, telefonu yastığın altına saklamaktan vazgeçemedim, ilk hafta yorgunluktan bütün günüm zehir oldu. Akşamları telefonu elimden bırakıp bir saat erken yatmaya ve alarmı odanın diğer ucuna koymaya başlayınca işler yoluna girdi. Mahmurluğu atlatan en önemli adım, gözümü açar açmaz zorla da olsa kalkıp yüzümü yıkamaktı.
 >
-> Hâlâ her sabahı kazanamıyorum. Kazandığımda kahvemi içip birkaç sayfa kitap okuyorum, bu dakikalar çabaya değer.
+> Şimdi sessiz sabahların tadını alıyorum. Dünya uyanmamışken kahvemi yudumluyor, birkaç sayfa da olsa kitap okuyorum. Hâlâ her sabahı kazanamıyorum ama bu sakin, bana ait dakikalar her şeye değer.
 
-**Giden:** `itiraf etmem gerekirse`, `Ama sonra bir şey değişti`, pencereden gelen serin hava, mahmurluğun, sabahların ve dakikaların önündeki `o`. `Başladığımda … koyduğumda` ulaçları iki `-DI` ile sıraya girdi. **Kalan:** `sabah insanı olarak`, üç düz yargı (`en doğal ritmimdi`, `tam bir felaketti`, `çabaya değer`), bütün sayılar, kaynağın kurduğu neden (`bu yüzden`).
+**Giden:** `itiraf etmem gerekirse`, `Ama sonra bir şey değişti`, pencereden gelen serin hava, mahmurluğun, sabahların ve dakikaların önündeki `o`, dakika hediye eden çaba. **Kalan:** `sabah insanı olarak`, üç düz yargı (`en doğal ritmimdi`, `tam bir felaketti`, `her şeye değer`), sabahın tadı, kahve ile kitap, bütün sayılar, kaynağın kurduğu neden (`bu yüzden`, `başlayınca`).
 
 ## 2. Şeker Portakalı
 
@@ -44,15 +44,15 @@ Metinler [`yontu-derlem`](https://github.com/senrecep/yontu-derlem)'in ayrılmı
 >
 > Bence bazı kitaplar sadece okunup rafa kaldırılmak için değil; insanın taşlaşmaya yüz tutmuş kalbini yumuşatmak, ona sevmeyi ve şefkati yeniden öğretmek için var. Eğer bugünlerde içinizi ısıtacak, size sımsıkı sarılacak eski bir dosta ihtiyaç duyuyorsanız Zeze’nin kapısını çalın derim. Pişman olmayacaksınız.
 
-**Sonra** (69 sözcük)
+**Sonra** (95 sözcük)
 
-> Dönüp dolaşıp yeniden okuduğum kitaplardan biri Şeker Portakalı. Zeze'yle ortaokul yıllarımda tanıştım, kırıldığım zamanlarda hâlâ ona dönüyorum.
+> Şeker Portakalı, dönüp dolaşıp yeniden sığındığım limanlardan biri. Zeze'yle ortaokul yıllarımda tanıştım, ne zaman içimde bir yerler kırılsa soluğu hâlâ onun hayal gücünde alıyorum.
 >
-> Vasconcelos acıyı ve sevgiyi naif, duru bir dille anlatıyor, okurken boğazım her seferinde düğümleniyor. Zeze'nin Portuga'ya bağlılığı, hayata tutunma çabası ve ne yazık ki erkenden büyümek zorunda kalışı bana çocukluğumu hatırlatıyor. Kitabı bitirince üzerimde bir ağırlık kalıyor ama huzurlu bir ağırlık.
+> Vasconcelos acıyı ve sevgiyi naif, duru bir dille anlatıyor, okurken boğazım her seferinde düğümleniyor. Zeze'nin Portuga'ya bağlılığı, hayata tutunma çabası ve ne yazık ki erkenden büyümek zorunda kalışı bana çocukluğumu hatırlatıyor. Son sayfayı her kapattığımda göğsümde ağır ama huzurlu bir tortu kalıyor.
 >
-> Bugünlerde içinizi ısıtacak bir kitaba ihtiyaç duyuyorsanız okuyun derim, pişman olmayacaksınız.
+> Bence bazı kitaplar rafa kaldırılmak için değil, insana sevmeyi ve şefkati yeniden öğretmek için var. Bugünlerde içinizi ısıtacak eski bir dosta ihtiyaç duyuyorsanız Zeze'nin kapısını çalın derim, pişman olmayacaksınız.
 
-**Giden:** sığınılan liman, `kocaman dünya`, `sıcacık hayal gücü`, `o tanıdık his`, `o eski masumiyet`, bazı kitapların ne için var olduğu. Metnin yarısı gitti, çünkü yarısı her kitaba uyuyordu. **Kalan:** ortaokul, Zeze ile Portuga, düğümlenen boğaz, huzurlu ağırlık, okura tavsiye. **Eksik:** hangi sahne, kaçıncı okuyuş. Düzenleme bunu getiremez, ajan metnin dışında tek satırla bildirir.
+**Giden:** `kocaman dünya`, `sıcacık`, `o tanıdık his`, `o eski masumiyet`, `taşlaşmaya yüz tutmuş kalbini yumuşatmak`, `size sımsıkı sarılacak`. Hepsi yanındaki sözün duygusunu ikinci kez söylüyordu. **Kalan:** liman, tortu ve kapı benzetmeleri, düğümlenen boğaz, `bence` ile kurulan görüş, okura tavsiye. **Eksik:** hangi sahne, kaçıncı okuyuş. Düzenleme bunu getiremez, ajan metnin dışında tek satırla bildirir.
 
 ## 3. Tarayıcı eklentisi
 
@@ -66,15 +66,15 @@ Metinler [`yontu-derlem`](https://github.com/senrecep/yontu-derlem)'in ayrılmı
 >
 > Şu an tarayıcımda kendi yazdığım bu küçük araç her gün işime yarıyor. Hem öğrendiğim şeylerle gurur duyuyorum hem de "bir dahaki sefere daha büyük bir şey yapmalıyım" diyorum. Kim bilir, belki yakında açık kaynak olarak da paylaşırım bu projeyi.
 
-**Sonra** (131 sözcük)
+**Sonra** (136 sözcük)
 
 > Her gün kullandığım tarayıcıda, web sitelerindeki belli bir özelliği her seferinde elle açıp kapatmak zorundaydım. Bir gün "bunu kendim otomatikleştirsem ne olur?" diye düşündüm ve kolları sıvadım.
 >
 > Başta göz korkutucu göründü, manifest.json nedir, content script nasıl çalışır derken biraz başım ağrıdı. JavaScript ile sayfadaki öğeleri manipüle ettim, CSS ile küçük bir arayüz ekledim, her satırda "bu gerçekten çalışacak mı?" diye sordum, birkaç gün sonra ilk çalışan versiyonu görünce gurur duydum. En zor kısım debug etmekti. Konsolda gizemli hatalar beliriyor, eklenti bazen hiç yüklenmiyordu. Saatlerce forumlarda gezerek her sorunu tek tek çözdüm. Eklenti sonunda tam istediğim gibi çalışmaya başladı ve o anın tadını çıkaramadım.
 >
-> Şu an her gün işime yarıyor. Öğrendiklerimle gurur duyuyorum, "bir dahaki sefere daha büyük bir şey yapmalıyım" diyorum. Belki yakında bu projeyi açık kaynak olarak da paylaşırım.
+> Kendi yazdığım bu küçük araç şu an her gün işime yarıyor. Öğrendiklerimle gurur duyuyorum, "bir dahaki sefere daha büyük bir şey yapmalıyım" diyorum. Belki yakında bu projeyi açık kaynak olarak da paylaşırım.
 
-**Giden:** `itiraf edeyim`, `tarifsiz bir`, `sabırla`, hataların önündeki `o`. Dört eşit paragraf üçe indi, ortadaki uzadı. Küçük işler tek uzun cümlede aktı, yargı kısa kaldı (`En zor kısım debug etmekti`). **Kalan:** `debug`, `versiyon`, `manipüle`: yazarın sözcükleri. **Soru:** `o anın tadını çıkaramadım` olumsuz duruyor, `tadına doyamadım` kastedilmiş olabilir. Ajan düzeltmez, metnin dışında sorar.
+**Giden:** `itiraf edeyim`, `tarifsiz bir`, `sabırla`, hataların önündeki `o`. Dört eşit paragraf üçe indi, ortadaki uzadı. Küçük işler tek uzun cümlede aktı, yargı kısa kaldı (`En zor kısım debug etmekti`). **Kalan:** `debug`, `versiyon`, `manipüle` gibi yazarın sözcükleri, kendi yazdığı araçla duyduğu gurur. **Soru:** `o anın tadını çıkaramadım` olumsuz duruyor, `tadına doyamadım` kastedilmiş olabilir. Ajan düzeltmez, metnin dışında sorar.
 
 ## 4. Domates
 
@@ -112,17 +112,17 @@ Dut ağacının gölgesi, çamaşır ipi, saptaki çatlak ve tuz bu bahçeye ait
 >
 > İlk günkü heyecan geçince gerçek testler başlar, biliyorum. Bakalım bu balayı ne kadar sürer. Şimdilik mutluyum.
 
-**Sonra** (133 sözcük)
+**Sonra** (162 sözcük)
 
-> Dün akşam kapıya gelen kargoyu görünce çocuk gibi sevindim. Üç haftadır karşılaştırma videoları izleyip durduğum dizüstü sonunda elimdeydi.
+> Dün akşam kapıya gelen kargoyu görünce çocuk gibi sevindim. Üç haftadır karşılaştırma videoları izleyip durduğum dizüstü sonunda elimdeydi. Kutuyu açarken yeni elektronik kokusu burnuma geldi, bilirsin, insanı garip bir şekilde mutlu eden bir koku.
 >
-> Alüminyum gövdenin serinliğine şaşırdım. Beklediğimden ince, beklediğimden hafif. Çantama attım, omzuma binen yükü fark etmedim bile. Tuşlar eski bilgisayarımdan daha sığ, ilk birkaç dakika biraz tuhaftı ama şu satırları yazarken alıştım sayılır. Ekranı açınca sesli sesli "vay be" dedim, renkler o kadar canlı ki eski fotoğraflarımı yeniden keşfettim. Masaüstü on beş saniyede geliyor, eski makinemde o sürede çay koyup gelirdim. Fan sesi neredeyse yok, en azından şimdilik. Pil konusunda henüz bir şey söyleyemem, üreticilerin vaatlerine inanmayı bıraktım ama tam şarjla altı saat çıkarsa razıyım.
+> Alüminyum gövdenin serinliğine şaşırdım. Beklediğimden ince, beklediğimden hafif. Çantama attım, omzuma binen yükü fark etmedim bile. Tuşlar eski bilgisayarımdan daha sığ, ilk birkaç dakika biraz tuhaftı ama şu satırları yazarken alıştım sayılır. Ekranı açınca sesli sesli "vay be" dedim, renkler o kadar canlı ki eski fotoğraflarımı yeniden keşfettim. Masaüstünü on beş saniyede görünce kendimden geçtim, eski makinemde o sürede çay koyup gelirdim. Fan sesi neredeyse yok, en azından şimdilik. Pil konusunda henüz bir şey söyleyemem, üreticilerin vaatlerine inanmayı bıraktım ama tam şarjla altı saat çıkarsa razıyım.
 >
-> Dokunmatik yüzeyinde parmağım kayıyor resmen. Küçük bir kusuru var, parmak izi mıknatısı gibi. Her dokunuşta iz kalıyor, bezle silmekten yoruldum bile.
+> Bir de dokunmatik yüzeyi var ki parmağım üstünde kayıyor resmen. Küçük bir kusuru var, parmak izi mıknatısı gibi. Her dokunuşta iz kalıyor, bezle silmekten yoruldum bile.
 >
-> İlk günkü heyecan geçince gerçek testler başlar, biliyorum. Şimdilik mutluyum.
+> İlk günkü heyecan geçince gerçek testler başlar, biliyorum. Bakalım bu balayı ne kadar sürer. Şimdilik mutluyum.
 
-**Giden:** `o yeni elektronik kokusu`, okura `bilirsin`, `beni benden aldı`, `Bakalım bu balayı`. `Serinliği beni şaşırttı` cümlesinde özne yeniden anlatıcı oldu. **Kalan:** `vay be`, `resmen`, eksiltili cümle (`Beklediğimden ince, beklediğimden hafif.`), çekince (`en azından şimdilik`), altı saatlik beklenti.
+**Giden:** kokunun önündeki `o`, iki noktalı virgül, `Klavyeye bastığım` ulacı. `Serinliği beni şaşırttı` ve `beni benden aldı` cümlelerinde özne yeniden anlatıcı oldu. Beş paragraf dörde indi, cihazı anlatan bölüm uzadı. **Kalan:** elektronik kokusu, okura tek `bilirsin`, `vay be`, `resmen`, balayı şakası, eksiltili cümle (`Beklediğimden ince, beklediğimden hafif.`), çekince (`en azından şimdilik`).
 
 ## 6. Uygulamaları silmek
 
@@ -134,15 +134,15 @@ Dut ağacının gölgesi, çamaşır ipi, saptaki çatlak ve tuz bu bahçeye ait
 >
 > Bir de şunu fark ettim: silmek, yoksunluk değil seçim gibi geldi. Uygulamalar geri yüklenebilir; dikkat ise o kadar kolay toplanmıyor. Akşamları ekrana bakmadan çay içmek, sabahları bildirim yağmuruyla uyanmamak küçük şeyler ama günün ritmini değiştiriyor. Hâlâ bazen “şu uygulamayı geri alsam mı” diye düşünüyorum, sonra vazgeçiyorum. Çünkü sadeleşmek, kendime ayırdığım sessiz bir oda gibi.
 
-**Sonra** (129 sözcük)
+**Sonra** (141 sözcük)
 
 > Geçen ay telefonumdaki uygulamaları tek tek silmeye karar verdim. Büyük bir manifesto değildi, ekranımın her açılışında bir şeyler yapmam gerektiğini fısıldayan kalabalıktan sıkılmıştım. Önce sosyal medya uygulamalarını çıkardım, sonra “belki lazım olur” diye tuttuğum alışveriş, haber ve oyun uygulamaları gitti. Kalanlar mesajlaşma, harita, banka ve kamera oldu.
 >
-> İlk günler tuhaftı. Boş bir ana denk gelince parmağım alışkanlıkla kayıyor, sonra gidecek bir yer bulamıyordu, huzursuz oluyordum. Birkaç gün sonra canım sıkıldığında hemen bir uygulamaya kaçmak yerine pencereden bakıyor, yürüyüşe çıkıyor ya da bir arkadaşımı arıyordum. Telefonum hâlâ cebimde ama artık bütün günümü yönetmiyor. Silmek yoksunluk gibi de gelmedi. Uygulamalar geri yüklenebilir, dikkat ise o kadar kolay toplanmıyor. Akşamları ekrana bakmadan çay içmek, sabahları bildirim yağmuruyla uyanmamak günün ritmini değiştiriyor.
+> İlk günler tuhaftı. Boş bir ana denk gelince parmağım alışkanlıkla kayıyor, sonra gidecek bir yer bulamıyordu, huzursuz oluyordum. Birkaç gün sonra canım sıkıldığında hemen bir uygulamaya kaçmak yerine pencereden bakıyor, yürüyüşe çıkıyor ya da bir arkadaşımı arıyordum. Telefonum hâlâ cebimde ama artık bütün günümü yönetmiyor. Silmek yoksunluk değil seçim gibi geldi. Uygulamalar geri yüklenebilir, dikkat ise o kadar kolay toplanmıyor. Akşamları ekrana bakmadan çay içmek, sabahları bildirim yağmuruyla uyanmamak küçük şeyler ama günün ritmini değiştiriyor.
 >
-> Hâlâ bazen “şu uygulamayı geri alsam mı” diye düşünüyorum, sonra vazgeçiyorum.
+> Hâlâ bazen “şu uygulamayı geri alsam mı” diye düşünüyorum, sonra vazgeçiyorum, çünkü sadeleşmek kendime ayırdığım sessiz bir oda gibi.
 
-**Giden:** iki `fark ettim`, `yoksunluk değil seçim` karşıtlığı, `sadeleşmek … sessiz bir oda gibi` kapanışı. `O boşluk önce huzursuzluk gibiydi` cümlesinde duygu sahibine döndü (`huzursuz oluyordum`). **Kalan:** `Büyük bir manifesto değildi`, silinen ve kalan uygulamalar, karar değiştirme isteği. Yazı artık olayla biter.
+**Giden:** iki `fark ettim`, `Bir de şunu` duyurusu, iki noktalı virgül. `O boşluk önce huzursuzluk gibiydi` cümlesinde duygu sahibine döndü (`huzursuz oluyordum`). **Kalan:** `Büyük bir manifesto değildi`, silmenin seçim olduğu düşüncesi, sessiz oda benzetmesi ve onu gerekçe yapan `çünkü`. İkisi de bu yazının düşüncesidir, her yazıya uymaz.
 
 ## Ne değişti, ne değişmedi
 
@@ -151,24 +151,26 @@ Dut ağacının gölgesi, çamaşır ipi, saptaki çatlak ve tuz bu bahçeye ait
 | Ölçü | önce | sonra | insan |
 |---|---|---|---|
 | **İnsana yaklaşan** | | | |
-| paragraf boyu oynaklığı (%) | 17,5 | 51,6 | 63,1 |
-| `Ama`, `Ve`, `Sonra`, `Şimdi` ile açılan cümle (%) | 14,0 | 3,0 | 5,7 |
-| işaret eden `o` | 15,6 | 5,0 | 2,6 |
-| aydınlanma sözü | 5,9 | 2,5 | 1,4 |
-| `beni`, `bana` | 4,9 | 1,2 | 2,3 |
-| noktalı virgül | 7,8 | 1,2 | 2,3 |
+| paragraf boyu oynaklığı (%) | 17,5 | 37,3 | 63,1 |
+| `Ama`, `Ve`, `Sonra`, `Şimdi` ile açılan cümle (%) | 14,0 | 5,7 | 5,7 |
+| işaret eden `o` | 15,6 | 4,5 | 2,6 |
+| aydınlanma sözü | 5,9 | 2,3 | 1,4 |
+| `beni`, `bana` | 4,9 | 2,3 | 2,3 |
+| noktalı virgül | 7,8 | 1,1 | 2,3 |
 | **Yerinde kalan** | | | |
 | rakam | 0,0 | 0,0 | 21,1 |
-| özel ad | 5,9 | 5,0 | 58,1 |
-| içerik kökü yinelemesi (%) | 8,1 | 8,7 | 16,0 |
-| düz bağ sözcüğü | 12,7 | 11,2 | 32,3 |
+| özel ad | 5,9 | 4,5 | 58,1 |
+| içerik kökü yinelemesi (%) | 8,1 | 7,6 | 16,0 |
+| düz bağ sözcüğü | 12,7 | 12,4 | 32,3 |
 | en uzun cümle (sözcük) | 20,5 | 20,3 | 27,3 |
-| `ilk`, `tek`, `en` | 32,3 | 30,0 | 9,6 |
-| sahne ve duyu sözcüğü | 37,1 | 37,5 | 4,8 |
-| adı konmuş duygu | 19,6 | 18,7 | 6,3 |
+| `ilk`, `tek`, `en` | 32,3 | 27,1 | 9,6 |
+| sahne ve duyu sözcüğü | 37,1 | 39,5 | 4,8 |
+| adı konmuş duygu | 19,6 | 18,1 | 6,3 |
 
-**Düzenleme anlatım izini siler, metnin dokusunu değiştirmez.** Ad, tarih ve sayı kaynakta yoksa sonuçta da yoktur. Üretilmiş bir kişisel yazıda en çok işe yarayacak adım bu yüzden sözcük değiştirmek değil, kullanıcıdan gerçek ayrıntı almaktır (çıkarım). Metni baştan ajan yazıyorsa yineleme, bağ sözcüğü ve uzun cümle ilk taslakta kurulur, sonradan eklenmez ([Yazma kipi](ton-ve-anlati.md#yazma-kipi-nottan-anlatıya)).
+**Yazarın sesi izle birlikte silinmek zorunda değildir.** Görüş, benzetme ve şaka yerinde bırakıldığı hâlde üstteki altı ölçü insana yaklaştı.
 
-Sahne ve duygu oranı büyük ölçüde konudan gelir: sabah, bahçe, yeni eşya sevinci. Kapanış ölçüsü de bu denemede işe yaramadı. Araç dört yazıda hâlâ ders sözü sayıyor, çünkü `değer`, `bazen` ve `hayata tutunma` gibi sözlere bakıyor. Üç kalıp kapanışın (kitapların ne için var olduğu, balayı, sessiz oda) silindiği ancak okununca görülür.
+**Düzenleme metnin dokusunu değiştirmez.** Ad, tarih ve sayı kaynakta yoksa sonuçta da yoktur. Üretilmiş bir kişisel yazıda en çok işe yarayacak adım bu yüzden sözcük değiştirmek değil, kullanıcıdan gerçek ayrıntı almaktır (çıkarım). Metni baştan ajan yazıyorsa yineleme, bağ sözcüğü ve uzun cümle ilk taslakta kurulur, sonradan eklenmez ([Yazma kipi](ton-ve-anlati.md#yazma-kipi-nottan-anlatıya)).
+
+Sahne ve duygu oranı büyük ölçüde konudan gelir: sabah, bahçe, yeni eşya sevinci. Kapanış ölçüsü bu denemede yol göstermedi: araç dört yazının hem kaynağında hem düzenlenmiş sürümünde ders sözü buluyor (`her şeye değer`, `insana`, `öğrendiklerimle`, `bazen`), oysa bunlar yazarın kendi düşüncesini taşıyor. Dersin bu yazıya mı, her yazıya mı ait olduğu ancak okununca görülür.
 
 **Kaynak.** Altı kaynak metin `senrecep/yontu-derlem`, `tr/karsi-blog-kisisel` (CC BY 4.0). Düzenlenmiş sürümler değiştirilmiş uyarlamalardır ve aynı atıfla kullanılır. Sırasıyla `deepseek-v4-pro/blog-18`, `gemini-3.8-flash/blog-05`, `mistral-large-4-0/blog-28`, `gpt-6.2-sol/blog-29`, `qwen4-max/blog-01`, `grok-4.7/blog-08`.

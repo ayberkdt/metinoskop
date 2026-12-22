@@ -6,6 +6,36 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) yaklaşımına, 
 
 ## [Unreleased]
 
+### Gayriresmî v2.1.1: fazla budama
+
+**Ölçüldü**
+
+- v0.4.1, v2 öncesi (`fb5bcb3`) ve v2.1 kör karşılaştırıldı: Haiku ve Sonnet, sekiz yeni görev, 192 yanıt, hakem Opus. **v2.1'in üstünlüğü gösterilemedi.** v2 öncesine karşı 25–28, v0.4.1'e karşı 21–38 çift aldı, Sonnet'te v0.4.1'e 3–24 yenildi. Nedenler ve sınırlar: `evals/README.md` › v0.4.1, v2 öncesi ve v2.1.
+
+**Değişti**
+
+- `SKILL.md`, anlatı: "bunları kaldır" listesi gitti. Önce kalacak olan seçilir (duygu, yargı, olaydan çıkan düşünce, yazarın kendi benzetmesi), yalnız her yazıya uyan özdeyiş silinir, öteki izler yığılmışsa seyrekleşir. Paragraf testinin rol listesine `tavır` girdi. Hatanın silinende değil yazılanda doğduğunu söyleyen cümle çıktı, çünkü ölçüm tersini gösterdi.
+- `SKILL.md`, sonuç: özetin ve raporun tek sonuç cümlesi silinmez, ölçülene daraltılır. İlk kısa örnek ve `retorik-yapilar.md` › Kalıp sonuç örneği buna göre değişti.
+- `SKILL.md`, çalışma yöntemi: *Kaynakla karşılaştır* adımı iki yönlü oldu. Eskiden yalnız çıktıda fazla olanı arıyordu, artık kaynaktan eksilen sonucu, duyguyu ve yargıyı da sorar.
+- `SKILL.md`, yazma: notun dili metne taşınmaz (`şiş yedik, 3 porsiyon` → `3 porsiyon şiş yedik`).
+- `SKILL.md`, çıktı: değişiklik gerekmeyen metin yeniden yazılmaz, bu bir iki cümleyle söylenir. Kayıtlı çıktı denetimi ve canlı regresyon bu yanıtı kaynağın kendisi sayar. A/B'nin 192 yanıtında 12 kısa yanıtın 12'si tanındı, yanlış tanınan çıkmadı.
+- Yeni kural bölümü eklenmedi, bütçe aynı (34.000 bayt). Yer, başka yerde yinelenen gerekçe cümlelerinden açıldı. **Bu düzeltmenin model çıktısına etkisi ölçülmedi.**
+- `ton-ve-anlati.md`, `ton-ornekleri.md` ve `kenar-turler.md`: beş kısa örnek ile altı bütün yazının beşi, yazarın görüşünü, benzetmesini ve şakasını tutacak biçimde yeniden düzenlendi. İnsana yaklaşan altı ölçü yerinde kaldı.
+- Altı gold yazarın düşüncesini, çağrısını ya da atasözünü silen biçiminden döndü: `kapanis-dersi-ve-genelleme`, `esya-ozne-ve-sey-iskeleti`, `ogut-ve-seslenme-yigini`, `ulac-ve-aydinlanma-zinciri`, `dekor-ve-nostaljik-o`, `notlardan-ani-yazma-tuzagi`.
+- `ses-profili.py` iletileri sahne, beden, seslenme ve kapanışta silmeyi değil seyreltmeyi söyler.
+- Canlı küme 36 vakada kaldı: `ozetin-tek-sonucu`, `ozdeyis-gider-dusunce-kalir` ve `tek-basina-iz-korunur` girdi, `provide-kalkisi`, `erisim-saglamak-korunur` ve `genel-gereklilik-genis-zaman-korunur` çıktı.
+
+**Eklendi**
+
+- Beş vaka: `ozetin-tek-sonucu`, `ozdeyis-gider-dusunce-kalir`, `not-dilini-tasima-tuzagi`, `belge-duyurusu-yigini` ve korunur tarafta `tek-basina-iz-korunur`. Toplam 252. Metinlerin hiçbiri A/B görevlerinde geçmez.
+- `ses-profili.py --kaynak` önce kalan sözcük payını ve düzenlemede karşılığı kalmayan kaynak cümlelerini ve eksilen duygu sözlerini yazar. A/B yanıtlarında silinen duygu ve sonuç cümlelerini tek tek gösterdi.
+- `ses-profili.py --zaman` ek geçişini insan aralığıyla karşılaştırır, `yuklem-eki-olcumu.csv` yedi türde bu satırı taşır.
+- `style-lint.py`: `belge_duyurusu` ailesi (`Bu bölüm önce … özetliyor`, `Bu slaytın iletisi …`). 42.004 insan cümlesinde iki eşleşme var, ikisi de gerçek duyuru. `--teslim` birincisini uyarır, ikincisinde durur.
+
+**Düzeltildi**
+
+- Cümle sonundaki kaynak işareti (`fırlatıldı [11].`) yüklemi örtüyor, araçlar cümleyi ad yüklemli sanıyordu. Ölçüm tabloları yeniden üretildi: yalnız yüklem türü çeşitliliği oynadı, AUC'de en çok 0,02. UD ağaç bankası uyumu değişmedi.
+
 ### Gayriresmî v2.1: ton, anlatı ve zaman eki
 
 **Eklendi**
@@ -25,7 +55,7 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) yaklaşımına, 
 
 **Değişti**
 
-- `SKILL.md`: *Anlatıda ton* paragrafı ve zaman eki kuralı eklendi, tablo, şekil, ek ve kaynak göndermelerinin korunduğu geri yazıldı. Bütçe aynı (34.000 bayt). **Model çıktısına etkisi kör A/B ile ölçülmedi.**
+- `SKILL.md`: *Anlatıda ton* paragrafı ve zaman eki kuralı eklendi, tablo, şekil, ek ve kaynak göndermelerinin korunduğu geri yazıldı. Bütçe aynı (34.000 bayt). Model çıktısına etkisi sonradan ölçüldü (v2.1.1 › Ölçüldü).
 - Bağ sözcüğü kararı: `ile`, `olarak`, `olan`, `ancak`, `yani`, `bu` altı türde de insan metninde daha sıktır. Kişisel yazıda bunlar çeviri kokusu ya da dolgu sayılmaz.
 - v2'nin iki blog bulgusu geniş tabanda tersine döndü ve düzeltildi: çok kısa cümle blogda insanda daha sıktır, `X, Y ve Z` blogda ayırmaz.
 - README baştan gözden geçirildi, kendi noktalı virgül yoğunluğu 1.000 sözcükte 24,3'ten 0,5'e indi. `evals/README.md`'deki özdenetim sayıları yenilendi.
@@ -42,7 +72,7 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) yaklaşımına, 
 
 **Değişti**
 
-- `SKILL.md`: kural 4'e noktalı virgülün varsayılan bağ olmadığı, *Terim sabit, çevresi değişken*'e yinelemenin eş anlamlıya tercih edildiği ve kaynağın `sadece`, `tekrar`, `şekilde` seçiminin kaldığı yazıldı. İki örneğin çıktısındaki noktalı virgül kaldırıldı, dosyanın kendi noktalı virgülü 117'den 34'e indi, `## Sözlük` bölümü eklendi. Bütçe aynı (34.000 bayt). **Model çıktısına etkisi kör A/B ile ölçülmedi.**
+- `SKILL.md`: kural 4'e noktalı virgülün varsayılan bağ olmadığı, *Terim sabit, çevresi değişken*'e yinelemenin eş anlamlıya tercih edildiği ve kaynağın `sadece`, `tekrar`, `şekilde` seçiminin kaldığı yazıldı. İki örneğin çıktısındaki noktalı virgül kaldırıldı, dosyanın kendi noktalı virgülü 117'den 34'e indi, `## Sözlük` bölümü eklendi. Bütçe aynı (34.000 bayt). Model çıktısına etkisi sonradan ölçüldü (v2.1.1 › Ölçüldü).
 - 59 dönüşüm gold'u kaynağa karşı elle yeniden yazıldı: gold'ların noktalı virgül yoğunluğu 1.000 sözcükte 26,9'dan 8,3'e, kaynağın düzeyine indi. Bedeli: cümle uzunluğu sapması 4,8'den 4,4'e düştü. Referans dosyalarının kaynakta olmayan noktalı virgülü ekleyen 27 "Sonra" örneği de düzeltildi.
 - `turkce-baglayicilar.md` › Yakın tekrar: son adım eş anlamlı değil, yinelemedir. `yakin_tekrar` ve `dongusel_tekrar` insan metninde daha sık çıktığı için yapay zekâ izi sayılmaz.
 - `oruntu-kanitlari.csv`: `karsitlik` ve `denge` derlem ölçümüne dayanır; `sahip`, `varlik`, `giris` ve `tarafindan` için insan metninde daha sık olduklarını gösteren karşı kanıt eklendi.

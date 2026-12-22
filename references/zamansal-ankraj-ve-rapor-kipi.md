@@ -469,6 +469,8 @@ Türkçede insan ile yapay zekâ yüklem ekini farklı dağıtır. Tablo, cümle
 
 En uzun aynı ek dizisi, insan metinlerinin %95'inde en çok (cümle): akademik, haber, blog, teknik, hukuk, kişisel ve öykü sırasıyla 7, 8, 6, 4, 15, 6, 5.
 
+Ek geçişi, paragraf içinde yan yana duran cümlelerin yüzde kaçında ekin değiştiğidir. İnsan metinlerinde ortalama, ayraçta metinlerin %95'inde en çok: akademik %54 (80), haber %49 (82), blog %59 (86), teknik %68 (88), hukuk %37 (81), kişisel %58 (82), öykü %64 (77). Teknik metinde yapay yazı eki dört çiftin yalnız birinde değiştirir (%26). Tersi de kusurdur: her cümlede başka ekle biten teknik metin insan aralığının üstüne çıkar ve okur zamanı her cümlede yeniden kurmak zorunda kalır (çıkarım).
+
 **Yapay metin eki teke indirir.** Üç kayma karar değiştirir:
 
 - **Haberde artalan kaybolur.** `-mIştI` %5,9'dan %0,5'e iner. Olaydan önce olmuş iş (`şirket geçen yıl da başvurmuştu`) ana olayın yanına `-DI` ile dizilir ve okur sırayı kaybeder. Kaynakta öncelik varsa `-mIştI` kalır.
@@ -479,7 +481,7 @@ Akademik özette yön başkadır: yapay metin `-mIştIr` ve `-mAktAdIr`'ı artı
 
 **"Zaman eklerini düzelt" dendiğinde:**
 
-1. `python scripts/ses-profili.py metin.md --tur haber --zaman` ile cümlelerin ek haritasını çıkar.
+1. `python scripts/ses-profili.py metin.md --tur haber --zaman` ile cümlelerin ek haritasını çıkar. Ek geçişi insan aralığının üstündeyse araç bunu ayrıca söyler.
 2. Ana çizgiyi bul: tamamlanmış iş mi, genel bilgi mi, süren durum mu? Baskın ek odur.
 3. Çizgiden ayrılması gereken cümleyi zaman sözüyle bul: `daha önce`, `bir yıl önce`, `çoktan` → `-mIştI`. `O sırada`, `hâlâ` → `-Iyordu`. `Her sabah`, `genelde` → `-ArdI`. Aktarım → `-mIş`. Tanım → `-DIr` ya da ad yüklemi. Plan → `-AcAk`.
 4. Türün gerektirmediği `-mAktAdIr` ve `-mIştIr` yığınını yalın biçime indir. Ders notunda ve öğretici metinde genel bilgi `-Ir` ya da ad yüklemiyle verilir (bu tür ölçülmedi, çıkarımdır).
