@@ -141,17 +141,17 @@ Argüman sürekliyse bir paragrafın sonu bir sonrakinin doğal başlangıcını
 
 **Önce**
 
-> ... Sonuç olarak yöntem kısa dönemde başarılıdır.
+> ... Yöntem kuvvet hatasını %12 düşürdü. Sonuç olarak yöntem kısa dönemde başarılıdır.
 >
-> Bu bölümde uzun dönem davranış ele alınacaktır. Uzun dönemde yedi günlük konum hatası %8 arttı.
+> Bu bölümde uzun dönem davranış ele alınacaktır. Uzun dönemde yedi günlük konum hatası %8 arttı. Artış yüksek eğimli yörüngelerde görüldü ...
 
 **Sonra**
 
 > ... Yöntem kısa dönemde kuvvet hatasını %12 düşürdü, yedi günlük konum hatası ise %8 arttı.
 >
-> Bu artış yalnızca yüksek eğimli yörüngelerde görüldü ...
+> Artış yüksek eğimli yörüngelerde görüldü ...
 
-Kısa dönem sonucu ile uzun dönem sonucu aynı cümlede karşılaştırıldı; ikinci paragraf yeni bilgiyle (kapsam) başlıyor; hem "sonuç olarak" özeti hem "bu bölümde" duyurusu gitti. Kaynakta %12 yoksa ilk cümle yalnızca konum hatasını taşır.
+Kısa dönem sonucu ile uzun dönem sonucu aynı cümlede karşılaştırıldı; ikinci paragraf yeni bilgiyle (kapsam) başlıyor; hem "sonuç olarak" özeti hem "bu bölümde" duyurusu gitti.
 
 ## Konu sıfırlama
 

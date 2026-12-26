@@ -1,0 +1,978 @@
+bicim,dogru,bicim_sayi,dogru_sayi,karar
+acenta,acente,23,88,tek
+adaçayı,ada çayı,99,8,tek
+adolesan,adölesan,227,287,tek
+adsorbsiyon,adsorpsiyon,199,3501,tek
+agrasif,agresif,0,381,tek
+agressif,agresif,13,381,tek
+akapunktur,akupunktur,0,122,tek
+akupuntur,akupunktur,0,122,tek
+alacakaranlık,alaca karanlık,16,1,tek
+aldehid,aldehit,27,182,tek
+algi,algı,24,1895,tek
+alginat,aljinat,96,286,tek
+aliminyum,alüminyum,59,2375,tek
+alimünyum,alüminyum,11,2375,tek
+alkaloid,alkaloit,53,92,tek
+allerjen,alerjen,85,93,tek
+allerji,alerji,91,192,tek
+allerjik,alerjik,302,500,tek
+alpha,alfa,608,1519,tek
+alt yapı,altyapı,606,1811,tek
+altbirim,alt birim,14,41,tek
+altbölge,alt bölge,4,40,tek
+altbölüm,alt bölüm,3,27,tek
+altcins,alt cins,15,3,tek
+altfamilya,alt familya,47,16,tek
+altgrup,alt grup,36,261,tek
+altkültür,alt kültür,26,73,tek
+altküme,alt küme,13,34,tek
+altsistem,alt sistem,10,63,tek
+altsınıf,alt sınıf,6,53,tek
+alttür,alt tür,134,63,tek
+altuzay,alt uzay,42,43,tek
+altyazı,alt yazı,35,18,tek
+alçakgönüllü,alçak gönüllü,21,14,tek
+alüminyüm,alüminyum,0,2375,tek
+alı koymak,alıkoymak,0,0,tek
+alış veriş,alışveriş,487,4215,tek
+ambülans,ambulans,2,259,tek
+amcaoğlu,amca oğlu,3,1,tek
+amid,amit,133,100,tek
+aminoasit,amino asit,180,497,tek
+amnion,amniyon,49,89,tek
+amprik,ampirik,113,2182,tek
+ana okulu,anaokulu,3,256,tek
+anaakım,ana akım,44,164,tek
+anabilim,ana bilim,5269,725,tek
+anadil,ana dil,106,72,tek
+anadili,ana dili,241,190,tek
+anakara,ana kara,14,4,tek
+anakaya,ana kaya,72,44,tek
+anasınıfı,ana sınıfı,138,27,tek
+anavatan,ana vatan,102,1,tek
+anayol,ana yol,14,20,tek
+anayurt,ana yurt,18,3,tek
+anektod,anekdot,6,24,tek
+anektot,anekdot,0,24,tek
+anhidrid,anhidrit,70,256,tek
+anjiogenez,anjiyogenez,113,95,tek
+anjiografi,anjiyografi,264,343,tek
+anjiotensin,anjiyotensin,131,112,tek
+anlambilim,anlam bilimi,67,26,tek
+anlambilimsel,anlam bilimsel,101,5,tek
+ansiklopedia,ansiklopedi,0,53,tek
+antepfıstığı,antep fıstığı,135,48,tek
+anti-inflamatuar,antiinflamatuar,87,236,tek
+antibakteriyal,antibakteriyel,178,939,tek
+antienflamatuar,antiinflamatuar,102,236,tek
+antienflamatuvar,antiinflamatuar,111,236,tek
+antiinflamatuvar,antiinflamatuar,193,236,tek
+antimikrobiyel,antimikrobiyal,126,1740,tek
+antioksidant,antioksidan,228,5384,tek
+antreman,antrenman,66,1131,tek
+aparatif,aperitif,2,0,tek
+apartopar,apar topar,0,74,tek
+aperatif,aperitif,3,0,tek
+apopitoz,apoptoz,103,366,tek
+apoptozis,apoptoz,358,366,tek
+arabağlantı,ara bağlantı,39,30,tek
+arakesit,ara kesit,35,16,tek
+arasöz,ara söz,0,3,tek
+arasıra,ara sıra,88,423,tek
+ard arda,art arda,101,172,tek
+ardarda,art arda,54,172,tek
+ardısıra,ardı sıra,12,24,tek
+arginin,arjinin,90,133,tek
+arkaplan,arka plan,67,394,tek
+artalan,art alan,27,2,tek
+arteryel,arteriyel,310,582,tek
+arttırım,artırım,13,84,tek
+arzetmek,arz etmek,0,0,tek
+asansor,asansör,0,212,tek
+asid,asit,447,14676,tek
+asimtotik,asimptotik,124,300,tek
+asvalt,asfalt,3,461,tek
+ataç,ataş,44,48,tek
+atelier,atölye,5,472,tek
+atelye,atölye,66,472,tek
+ateşböceği,ateş böceği,2,9,tek
+atsineği,at sineği,0,5,tek
+atıksu,atık su,1387,482,tek
+avangard,avangart,61,29,tek
+avokato,avokado,0,55,tek
+ayçekirdeği,ay çekirdeği,20,10,tek
+ayçöreği,ay çöreği,0,0,tek
+ayıbalığı,ayı balığı,0,0,tek
+ayırdetmek,ayırt etmek,0,0,tek
+azgelişmiş,az gelişmiş,101,346,tek
+azgelişmişlik,az gelişmişlik,38,12,tek
+azid,azit,82,34,tek
+açıkhava,açık hava,46,194,tek
+açıköğretim,açık öğretim,67,44,tek
+ağostos,ağustos,0,3176,tek
+bakterial,bakteriyel,4,1083,tek
+balkabağı,bal kabağı,48,5,tek
+balmumu,bal mumu,73,21,tek
+band,bant,797,2466,tek
+banliyo,banliyö,0,60,tek
+barsak,bağırsak,725,726,tek
+baskıresim,baskı resim,69,22,tek
+bazende,bazen de,28,700,tek
+baş rol,başrol,3,97,tek
+baş vurmak,başvurmak,0,0,tek
+baş vuru,başvuru,2,2437,tek
+başabaş,başa baş,39,40,tek
+başbaşa,baş başa,55,153,tek
+başetme,baş etme,158,371,tek
+başetmek,baş etmek,0,0,tek
+başkanvekili,başkan vekili,296,76,tek
+başörtüsü,baş örtüsü,110,5,tek
+başıkabak,başı kabak,0,1,tek
+bekarlık,bekârlık,10,5,tek
+belağat,belagat,9,58,tek
+belkide,belki de,256,2019,tek
+belliki,belli ki,11,168,tek
+besiyeri,besi yeri,271,31,tek
+beyazperde,beyaz perde,4,6,tek
+beyfendi,beyefendi,7,78,tek
+beçtavuğu,beç tavuğu,0,0,tek
+bikaç,birkaç,94,5251,tek
+bilimadamı,bilim adamı,7,182,tek
+bilimkurgu,bilim kurgu,60,193,tek
+bilimum,bilumum,11,7,tek
+bilinçdışı,bilinç dışı,116,12,tek
+bilya,bilye,87,46,tek
+bioelektrik,biyoelektrik,9,58,tek
+biomedikal,biyomedikal,27,356,tek
+biomekanik,biyomekanik,34,334,tek
+biopsi,biyopsi,117,983,tek
+biotit,biyotit,8,118,tek
+bir biri,birbiri,25,790,tek
+bir kaç,birkaç,2318,5251,tek
+bir çok,birçok,6885,22819,tek
+birara,bir ara,2,559,tek
+birarada,bir arada,321,2554,tek
+birbuçuk,bir buçuk,15,286,tek
+birde,bir de,1423,3093,tek
+birden bire,birdenbire,69,996,tek
+birgün,bir gün,176,2545,tek
+biribiri,birbiri,6,790,tek
+birtürlü,bir türlü,7,794,tek
+biryer,bir yer,12,2814,tek
+birşey,bir şey,1458,6994,tek
+bisküvit,bisküvi,0,186,tek
+biçimbilim,biçim bilimi,32,1,tek
+boyarmadde,boyar madde,395,239,tek
+boyunbağı,boyun bağı,5,1,tek
+brokkoli,brokoli,23,72,tek
+budunbilim,budun bilimi,0,0,tek
+buz dolabı,buzdolabı,15,497,tek
+buzdağı,buz dağı,4,4,tek
+by-pass,baypas,87,132,tek
+bypass,baypas,488,132,tek
+böcekbilimci,böcek bilimci,0,0,tek
+büsküvi,bisküvi,0,186,tek
+ceryan,cereyan,3,220,tek
+cihad,cihat,85,106,tek
+cimnastik,jimnastik,93,41,tek
+civa,cıva,336,226,tek
+coğrafik,coğrafi,368,4133,tek
+dalgaboyu,dalga boyu,245,326,tek
+dalgıçkuşu,dalgıç kuşu,0,1,tek
+dayıoğlu,dayı oğlu,29,5,tek
+dekarasyon,dekorasyon,0,103,tek
+deklerasyon,deklarasyon,0,28,tek
+demekki,demek ki,44,381,tek
+demiryolu,demir yolu,833,33,tek
+denizyolu,deniz yolu,156,85,tek
+dersane,dershane,11,137,tek
+detektör,dedektör,124,326,tek
+devedikeni,deve dikeni,3,1,tek
+devekuşu,deve kuşu,43,8,tek
+devletlerarası,devletler arası,138,51,tek
+dextroz,dekstroz,15,91,tek
+deyil,değil,71,33380,tek
+deyişbilim,deyiş bilimi,6,0,tek
+deynek,değnek,3,30,tek
+diabet,diyabet,432,2083,tek
+diabetik,diyabetik,727,1806,tek
+diagram,diyagram,80,124,tek
+dializ,diyaliz,36,736,tek
+diastolik,diyastolik,475,937,tek
+diferensiyel,diferansiyel,408,2163,tek
+digital,dijital,379,7987,tek
+dilbilgisi,dil bilgisi,481,354,tek
+dilbilim,dil bilimi,288,56,tek
+dilbilimci,dil bilimci,43,6,tek
+dilbilimi,dil bilimi,34,56,tek
+dilbilimsel,dil bilimsel,255,23,tek
+dinazor,dinozor,6,42,tek
+dindışı,din dışı,11,28,tek
+diploid,diploit,162,17,not
+disüplin,disiplin,0,1754,tek
+divân,divan,67,1156,tek
+diyaspora,diaspora,21,161,tek
+dizayin,dizayn,0,1728,tek
+dişeti,diş eti,538,91,tek
+dişhekimi,diş hekimi,11,77,tek
+dişhekimliği,diş hekimliği,79,312,tek
+diştaşı,diş taşı,46,72,tek
+doğalgaz,doğal gaz,799,781,tek
+doğumgünü,doğum günü,34,330,tek
+dulavratotu,dulavrat otu,0,4,tek
+döküman,doküman,126,1533,tek
+dölyatağı,döl yatağı,0,0,tek
+dışadönüklük,dışa dönüklük,112,61,tek
+dışavurum,dışa vurum,58,10,tek
+dışavurumcu,dışa vurumcu,75,2,tek
+dışavurumculuk,dışa vurumculuk,43,0,tek
+dışmerkezlik,dış merkezlik,11,10,tek
+eczahane,eczane,3,93,tek
+edimbilim,edim bilimi,38,0,tek
+edimbilimsel,edim bilimsel,62,3,tek
+egsoz,egzoz,17,633,tek
+egzema,egzama,21,27,tek
+egzos,egzoz,45,633,tek
+ekpres,ekspres,0,46,tek
+eksoz,egzoz,43,633,tek
+ekspress,ekspres,0,46,tek
+ekstrasellüler,ekstraselüler,155,107,tek
+ekzersiz,egzersiz,3,3371,tek
+ekzotik,egzotik,9,124,tek
+elasto-plastik,elastoplastik,102,28,tek
+elbirliği,el birliği,29,14,tek
+elektirik,elektrik,75,7684,tek
+elektirikli,elektrikli,29,1411,tek
+elektrod,elektrot,155,1262,tek
+elektrokardiografi,elektrokardiyografi,13,129,tek
+elektromagnetik,elektromanyetik,219,1315,tek
+elele,el ele,17,128,tek
+elemental,elementel,168,933,tek
+elipsoid,elipsoit,49,16,tek
+elkoyma,el koyma,87,101,tek
+elkoymak,el koymak,0,0,tek
+endometrial,endometriyal,352,169,tek
+endotelial,endotelyal,26,354,tek
+enflamatuar,inflamatuar,185,987,tek
+enflamatuvar,inflamatuar,152,987,tek
+enstruman,enstrüman,7,194,tek
+enstürman,enstrüman,2,194,tek
+entellektuel,entelektüel,2,1006,tek
+entellektüel,entelektüel,156,1006,tek
+enterasan,enteresan,12,213,tek
+epitelial,epitelyal,4,192,tek
+epizod,epizot,69,29,tek
+erezyon,erozyon,13,683,tek
+espiri,espri,2,71,tek
+etilalkol,etil alkol,14,240,tek
+etsuyu,et suyu,2,9,tek
+etyoloji,etiyoloji,91,102,tek
+etyolojik,etiyolojik,222,185,tek
+etüd,etüt,132,241,tek
+extra,ekstra,196,900,tek
+eşadlı,eş adlı,0,2,tek
+eşanlı,eş anlı,82,32,tek
+eşbaşkan,eş başkan,3,14,tek
+eşbiçimlilik,eş biçimlilik,14,2,tek
+eşcinsel,eş cinsel,165,4,tek
+eşcinsellik,eş cinsellik,37,3,tek
+eşdeğer,eş değer,1353,103,tek
+eşdeğerlik,eş değerlik,129,10,tek
+eşeksenli,eş eksenli,26,32,tek
+eşgüdüm,eş güdüm,108,15,tek
+eşkiya,eşkıya,8,64,tek
+eşmerkezli,eş merkezli,19,22,tek
+eşorfman,eşofman,2,100,tek
+eşortman,eşofman,5,100,tek
+eşzamanlama,eş zamanlama,26,9,tek
+eşzamanlı,eş zamanlı,769,1573,tek
+fantazi,fantezi,38,88,tek
+farkedilme,fark edilme,0,7,tek
+farketme,fark etme,9,35,tek
+farketmek,fark etmek,0,0,tek
+fasülye,fasulye,13,537,tek
+feldispat,feldspat,163,142,tek
+fermentasyon,fermantasyon,409,358,tek
+fermuvar,fermuar,0,65,tek
+filim,film,53,4869,tek
+fiziko-kimyasal,fizikokimyasal,199,496,tek
+fiziko-mekanik,fizikomekanik,94,29,tek
+follikül,folikül,158,293,tek
+formaldehid,formaldehit,45,474,tek
+foto-fenton,fotofenton,49,5,not
+früktoz,fruktoz,21,258,tek
+ft-ır,ftır,987,1250,tek
+fıstıkçamı,fıstık çamı,28,32,tek
+gamma,gama,459,878,tek
+gardolap,gardırop,0,17,tek
+gardrop,gardırop,18,17,tek
+gazbeton,gaz beton,87,19,tek
+gazyağı,gaz yağı,47,21,tek
+geceyarısı,gece yarısı,22,194,tek
+gemiadamı,gemi adamı,13,8,tek
+genişbant,geniş bant,75,142,tek
+geribesleme,geri besleme,108,277,tek
+geribildirim,geri bildirim,227,325,tek
+gerisingeri,gerisin geri,0,2,tek
+gerisingeriye,gerisin geriye,0,8,tek
+gerçektende,gerçekten de,259,729,tek
+glukoz,glikoz,1792,1008,tek
+gluten,glüten,281,18,not
+gök kuşağı,gökkuşağı,3,475,tek
+gök yüzü,gökyüzü,1,121,tek
+gökada,gök ada,22,1,tek
+gökbilim,gök bilimi,8,0,tek
+gökbilimci,gök bilimci,7,2,tek
+göktaşı,gök taşı,34,4,tek
+göstergebilim,gösterge bilimi,220,1,tek
+göstergebilimi,gösterge bilimi,22,1,tek
+göstergebilimsel,gösterge bilimsel,304,13,tek
+gözardı,göz ardı,333,1301,tek
+gözbebeği,göz bebeği,17,25,tek
+gözbilimci,göz bilimci,0,0,tek
+gözgöze,göz göze,4,38,tek
+gözkapağı,göz kapağı,7,37,tek
+gözönü,göz önü,0,1,tek
+güleryüz,güler yüz,27,9,tek
+güleryüzlü,güler yüzlü,27,40,tek
+gündönümü,gün dönümü,3,1,tek
+günışığı,gün ışığı,39,112,tek
+güvenirlilik,güvenirlik,169,1706,tek
+haftaiçi,hafta içi,10,114,tek
+haftasonu,hafta sonu,171,511,tek
+haketmek,hak etmek,0,0,tek
+hakimiyet,hâkimiyet,259,230,tek
+hakimlik,hâkimlik,54,31,tek
+hakkaten,hakikaten,61,590,tek
+halaoğlu,hala oğlu,2,0,tek
+halkbilim,halk bilimi,15,219,tek
+halkbilimi,halk bilimi,95,219,tek
+hamamböceği,hamam böceği,18,18,tek
+hammadde,ham madde,1178,112,tek
+haploid,haploit,99,5,not
+haremağası,harem ağası,0,2,tek
+hastahane,hastane,33,3385,tek
+havagazı,hava gazı,30,2,tek
+havayolu,hava yolu,1006,317,tek
+hayalkırıklığı,hayal kırıklığı,27,389,tek
+hayırdua,hayır dua,0,0,tek
+hellenistik,helenistik,334,129,tek
+hemde,hem de,3476,26367,tek
+hemodializ,hemodiyaliz,45,838,tek
+hemoglobülin,hemoglobin,0,1114,tek
+hepatosellüler,hepatoselüler,144,140,tek
+her hangi,herhangi,492,14271,tek
+heran,her an,28,619,tek
+herbiri,her biri,184,1391,tek
+hergün,her gün,493,1894,tek
+herhangibir,herhangi bir,598,13365,tek
+herkez,herkes,98,3833,tek
+hernekadar,her ne kadar,31,2583,tek
+heryer,her yer,14,84,tek
+herzaman,her zaman,270,5015,tek
+herşey,her şey,977,1736,tek
+heycan,heyecan,5,575,tek
+heycanlı,heyecanlı,3,203,tek
+hibrid,hibrit,499,1679,tek
+hiç bir,hiçbir,3243,10982,tek
+hiçbirşey,hiçbir şey,83,978,tek
+hiçde,hiç de,21,422,tek
+hiçkimse,hiç kimse,15,344,tek
+hopörlör,hoparlör,6,245,tek
+hoş görü,hoşgörü,4,304,tek
+hoşbulduk,hoş bulduk,0,0,tek
+hoşgeldin,hoş geldin,20,22,tek
+hoşgeldiniz,hoş geldiniz,34,38,tek
+hoşçakal,hoşça kal,11,5,tek
+humik,hümik,194,274,tek
+hıristiyan,hristiyan,449,404,tek
+hıristiyanlık,hristiyanlık,228,107,tek
+ictihad,içtihat,73,214,tek
+idiopatik,idiyopatik,152,177,tek
+idrofor,hidrofor,0,15,tek
+ilk okul,ilkokul,19,1330,tek
+ilkçağ,ilk çağ,38,25,tek
+ilkönce,ilk önce,13,940,tek
+immunoloji,immünoloji,5,52,tek
+immunolojik,immünolojik,42,249,tek
+immünhistokimyasal,immünohistokimyasal,155,512,tek
+impedans,empedans,171,510,tek
+index,indeks,359,1634,tek
+infarktüs,enfarktüs,38,28,tek
+infeksiyon,enfeksiyon,474,1777,tek
+inflamasyon,enflamasyon,1094,232,not
+inflamatuvar,inflamatuar,568,987,tek
+inhibitor,inhibitör,349,623,tek
+insangücü,insan gücü,78,194,tek
+insiyatif,inisiyatif,36,153,tek
+intrakranial,intrakraniyal,88,133,tek
+intrasellüler,intraselüler,43,27,tek
+invazif,invaziv,188,777,tek
+ipekböceği,ipek böceği,27,7,tek
+iriyarı,iri yarı,0,5,tek
+istatik,statik,3,2919,tek
+istatislik,istatistik,2,3998,tek
+istepne,stepne,0,13,tek
+istetistik,istatistik,0,3998,tek
+itfaye,itfaiye,2,334,tek
+iyiki,iyi ki,843,823,tek
+iyiniyet,iyi niyet,22,84,tek
+iyiniyetli,iyi niyetli,30,118,tek
+izdüşümsel,iz düşümsel,12,0,tek
+izdüşümü,iz düşümü,66,14,tek
+iç güdü,içgüdü,3,14,tek
+içiçe,iç içe,74,865,tek
+içmesuyu,içme suyu,66,629,tek
+içsavaş,iç savaş,6,248,tek
+içtüzük,iç tüzük,37,5,tek
+içyapı,iç yapı,81,79,tek
+işadamı,iş adamı,149,243,tek
+işbirlikli,iş birlikli,533,19,tek
+işbirlikçi,iş birlikçi,235,8,tek
+işbirliği,iş birliği,3376,974,tek
+işbölümü,iş bölümü,72,66,tek
+işgücü,iş gücü,1625,454,tek
+işgünü,iş günü,25,183,tek
+işkolu,iş kolu,73,28,tek
+işyeri,iş yeri,830,327,tek
+jenaratör,jeneratör,9,132,tek
+jeoteknik,geoteknik,244,327,tek
+kabuletmek,kabul etmek,0,0,tek
+kafetarya,kafeterya,0,26,tek
+kakafoni,kakofoni,3,0,tek
+kaldıki,kaldı ki,17,230,tek
+kalorüfer,kalorifer,0,89,tek
+kalıpyargı,kalıp yargı,27,9,tek
+kampus,kampüs,181,223,tek
+kapşon,kapüşon,0,0,tek
+karadelik,kara delik,13,50,tek
+karapara,kara para,80,176,tek
+karayolu,kara yolu,902,37,tek
+karayosunu,kara yosunu,69,0,tek
+karbeyaz,kar beyaz,0,1,tek
+kardiovasküler,kardiyovasküler,167,1607,tek
+karekter,karakter,20,1852,tek
+kareografi,koreografi,3,18,tek
+kareoke,karaoke,0,8,tek
+kargatulumba,karga tulumba,0,2,tek
+karnebahar,karnabahar,0,44,tek
+karnıbahar,karnabahar,0,44,tek
+karpüratör,karbüratör,0,6,tek
+katagori,kategori,0,834,tek
+katalok,katalog,0,383,tek
+kavonoz,kavanoz,0,58,tek
+kayağantaş,kayağan taş,0,0,tek
+kaysı,kayısı,8,575,tek
+kayyum,kayyım,204,88,tek
+kayıtdışı,kayıt dışı,199,446,tek
+kiltaşı,kil taşı,100,7,tek
+kiprik,kirpik,3,51,tek
+kirbit,kibrit,0,44,tek
+kireçtaşı,kireç taşı,803,40,tek
+kitozan,kitosan,138,711,tek
+kişilerarası,kişiler arası,554,249,tek
+klavuz,kılavuz,68,630,tek
+klüp,kulüp,22,701,tek
+kolkola,kol kola,2,42,tek
+kollagen,kolajen,107,93,tek
+kollajen,kolajen,537,93,not
+kollej,kolej,0,54,tek
+kolleksiyon,koleksiyon,21,428,tek
+kolleksiyoncu,koleksiyoncu,0,2,tek
+kollektif,kolektif,183,916,tek
+kollektivizm,kolektivizm,2,18,tek
+kollektör,kolektör,221,42,tek
+kolloid,koloit,85,6,not
+kolloidal,koloidal,121,27,not
+komidin,komodin,7,5,tek
+kominikasyon,komünikasyon,0,30,tek
+kominist,komünist,0,358,tek
+kominizm,komünizm,2,123,tek
+konsantirasyon,konsantrasyon,0,1363,tek
+konsensus,konsensüs,30,70,tek
+konservatuar,konservatuvar,22,35,tek
+kontejan,kontenjan,0,65,tek
+konteynir,konteyner,0,382,tek
+konteynır,konteyner,41,382,tek
+kontür,kontur,22,131,tek
+koordinator,koordinatör,0,79,tek
+kopye,kopya,4,408,tek
+kordinasyon,koordinasyon,5,1064,tek
+kordinatör,koordinatör,0,79,tek
+koroziv,korozif,59,129,tek
+kranial,kraniyal,112,99,tek
+kriptopara,kripto para,37,408,tek
+kumtaşı,kum taşı,352,4,tek
+kurdela,kurdele,8,26,tek
+kuruyemiş,kuru yemiş,36,10,tek
+kuvaför,kuaför,0,154,tek
+kuvantum,kuantum,168,2053,tek
+kuşbakışı,kuş bakışı,26,7,tek
+kuştüyü,kuş tüyü,0,8,tek
+köktendincilik,kökten dincilik,6,0,tek
+külrengi,kül rengi,0,3,tek
+küpür,kupür,2,0,tek
+kürator,küratör,0,16,tek
+kızböceği,kız böceği,0,0,tek
+kızkardeş,kız kardeş,4,20,tek
+labaratuar,laboratuvar,41,3165,tek
+labaratuvar,laboratuvar,74,3165,tek
+laboratuar,laboratuvar,1804,3165,tek
+lantanid,lantanit,8,39,tek
+laparaskopik,laparoskopik,37,484,tek
+laparatomi,laparotomi,115,170,tek
+laser,lazer,581,2303,tek
+latex,lateks,93,205,tek
+lavobo,lavabo,2,59,tek
+lipid,lipit,2379,990,tek
+lületaşı,lüle taşı,27,3,tek
+magnetik,manyetik,704,4666,tek
+magnetit,manyetit,61,146,tek
+magnetometre,manyetometre,4,23,tek
+mahsül,mahsul,5,26,tek
+mahçup,mahcup,44,71,tek
+major,majör,693,633,tek
+makaslıböcek,makaslı böcek,0,0,tek
+makina,makine,2215,4893,tek
+malesef,maalesef,373,1737,tek
+malvarlığı,mal varlığı,210,70,tek
+malzame,malzeme,6,10135,tek
+mammografi,mamografi,53,193,tek
+mamül,mamul,34,448,tek
+manüel,manuel,32,726,tek
+matba,matbaa,0,142,tek
+materyel,materyal,18,3048,tek
+maximum,maksimum,268,5803,tek
+maydonoz,maydanoz,7,79,tek
+mazaret,mazeret,5,73,tek
+mağnetik,manyetik,79,4666,tek
+mefta,mevta,4,5,tek
+menejer,menajer,0,89,tek
+metallik,metalik,5,697,tek
+metalurji,metalürji,35,73,tek
+metalurjik,metalürjik,93,24,tek
+metinlerarasılık,metinler arasılık,137,19,tek
+metod,metot,3336,2127,tek
+meyva,meyve,72,4402,tek
+mezartaşı,mezar taşı,11,112,tek
+mikrafon,mikrofon,6,230,tek
+minor,minör,136,333,tek
+minübüs,minibüs,3,95,tek
+miyokard,miyokart,662,90,not
+miyokardial,miyokardiyal,27,311,tek
+miğde,mide,0,1668,tek
+monitor,monitör,77,312,tek
+motorsiklet,motosiklet,37,147,tek
+motorsikletçi,motosikletçi,2,7,tek
+mozayik,mozaik,27,313,tek
+muayne,muayene,3,1898,tek
+mudahale,müdahale,9,4047,tek
+muhabbetkuşu,muhabbet kuşu,0,37,tek
+muhattap,muhatap,20,326,tek
+mutevazi,mütevazı,2,99,tek
+myokard,miyokard,146,662,tek
+mâkul,makul,4,1742,tek
+mânâ,mana,21,167,tek
+mûsiki,musiki,9,211,tek
+mükemel,mükemmel,26,10338,tek
+mükemmelliyetçilik,mükemmeliyetçilik,13,305,tek
+mükkemmel,mükemmel,83,10338,tek
+müracat,müracaat,10,418,tek
+müsade,müsaade,89,433,tek
+müsayit,müsait,3,263,tek
+müstehçen,müstehcen,0,63,tek
+müsvette,müsvedde,2,6,tek
+mütahit,müteahhit,0,128,tek
+mütavazi,mütevazı,0,99,tek
+müteahit,müteahhit,2,128,tek
+mütehait,müteahhit,0,128,tek
+mütüş,müthiş,2,1170,tek
+mısırözü,mısır özü,57,11,tek
+nacizane,naçizane,17,23,tek
+naturel,natürel,56,46,tek
+nekrozis,nekroz,103,595,tek
+neo-klasik,neoklasik,65,140,tek
+neo-liberal,neoliberal,245,542,tek
+neo-liberalizm,neoliberalizm,48,96,tek
+niobyum,niyobyum,23,26,tek
+nisbi,nispi,173,369,tek
+non-invazif,noninvaziv,46,274,tek
+non-invaziv,noninvaziv,128,274,tek
+non-lineer,nonlineer,123,487,tek
+non-parametrik,nonparametrik,174,103,tek
+non-spesifik,nonspesifik,53,105,tek
+nukleus,nükleus,109,111,tek
+nörolojık,nörolojik,0,1150,tek
+nöromusküler,nöromüsküler,105,115,tek
+nüfüs,nüfus,6,3864,tek
+nümerik,numerik,1478,122,not
+okulöncesi,okul öncesi,639,2555,tek
+okur-yazar,okuryazar,119,116,tek
+okur-yazarlık,okuryazarlık,36,858,tek
+olağan üstü,olağanüstü,50,1651,tek
+olağandışı,olağan dışı,116,75,tek
+olağandışılık,olağan dışılık,4,3,tek
+onaltı,on altı,73,126,tek
+onaltıncı,on altıncı,31,52,tek
+onbeş,on beş,202,334,tek
+onbeşinci,on beşinci,34,33,tek
+onbir,on bir,125,215,tek
+ondokuz,on dokuz,379,61,tek
+ondokuzuncu,on dokuzuncu,139,190,tek
+ondört,on dört,86,165,tek
+oniki,on iki,211,461,tek
+onsekizinci,on sekizinci,66,64,tek
+onyedi,on yedi,50,91,tek
+onyedinci,on yedinci,29,47,tek
+onüç,on üç,75,137,tek
+operator,operatör,30,565,tek
+orjinal,orijinal,2889,2798,tek
+orta okul,ortaokul,26,1071,tek
+ortadoğu,orta doğu,1903,840,tek
+ortapedi,ortopedi,0,332,tek
+ortaçağ,orta çağ,505,368,tek
+osmotik,ozmotik,102,161,tek
+otoimmun,otoimmün,118,432,tek
+oybirliği,oy birliği,63,40,tek
+oğulotu,oğul otu,18,7,tek
+palladyum,paladyum,63,112,tek
+panaroma,panorama,2,29,tek
+pantalon,pantolon,10,147,tek
+parallel,paralel,211,6267,tek
+parağraf,paragraf,2,85,tek
+parelel,paralel,74,6267,tek
+parketmek,park etmek,0,0,tek
+parmakizi,parmak izi,88,706,tek
+pastahane,pastane,0,40,tek
+patetes,patates,5,867,tek
+paşaport,pasaport,0,216,tek
+pediatri,pediyatri,150,17,not
+pediatrik,pediyatrik,732,115,not
+pekçok,pek çok,342,9402,tek
+peptid,peptit,380,223,tek
+periyod,periyot,104,346,tek
+perron,peron,24,10,tek
+peşpeşe,peş peşe,43,112,tek
+pilaj,plaj,0,100,tek
+pilili,pileli,0,0,tek
+pirasa,pırasa,0,43,tek
+pisikolog,psikolog,0,142,tek
+pisikoloji,psikoloji,0,704,tek
+pisikolojik,psikolojik,5,7161,tek
+piskolog,psikolog,0,142,tek
+piskoloji,psikoloji,0,704,tek
+piskolojik,psikolojik,2,7161,tek
+plazmid,plazmit,383,128,tek
+poaça,poğaça,0,24,tek
+poliester,polyester,194,340,tek
+polyetilen,polietilen,5,719,tek
+polypropilen,polipropilen,3,497,tek
+polyvinil,polivinil,0,161,tek
+polyüretan,poliüretan,0,330,tek
+postahane,postane,4,11,tek
+postmenapozal,postmenopozal,109,321,tek
+poğça,poğaça,0,24,tek
+process,proses,518,1535,tek
+profösör,profesör,0,357,tek
+propoganda,propaganda,9,897,tek
+proğram,program,9,5988,tek
+proğramcı,programcı,0,89,tek
+psiko-sosyal,psikososyal,264,653,tek
+rakkam,rakam,0,640,tek
+rasgele,rastgele,962,2773,tek
+raslamak,rastlamak,0,0,tek
+raslantı,rastlantı,16,82,tek
+rasyonal,rasyonel,2,1181,tek
+reaksyon,reaksiyon,4,3657,tek
+red,ret,646,365,tek
+relatif,rölatif,266,259,tek
+repertuar,repertuvar,40,32,tek
+restaurant,restoran,25,270,tek
+restorant,restoran,5,270,tek
+resturant,restoran,0,270,tek
+rezarvasyon,rezervasyon,2,130,tek
+rijid,rijit,63,593,tek
+risturan,restoran,0,270,tek
+ritm,ritim,149,272,tek
+rontgen,röntgen,0,154,tek
+ruhbilim,ruh bilimi,5,2,tek
+rötüş,rötuş,4,9,tek
+sahtekar,sahtekâr,32,5,tek
+sahtekarlık,sahtekârlık,45,20,tek
+sakaroz,sakkaroz,59,212,tek
+sandalya,sandalye,0,289,tek
+sandeviç,sandviç,0,320,tek
+sandöviç,sandviç,2,320,tek
+santranç,satranç,0,178,tek
+santraç,satranç,0,178,tek
+sarfetme,sarf etme,2,4,tek
+sarfetmek,sarf etmek,0,0,tek
+sarmısak,sarımsak,22,192,tek
+satınalma,satın alma,293,2352,tek
+satınalmak,satın almak,0,0,tek
+satırbaşı,satır başı,2,3,tek
+saçmasapan,saçma sapan,13,139,tek
+sağ duyu,sağduyu,3,43,tek
+sağolmak,sağ olmak,0,0,tek
+sedimentasyon,sedimantasyon,242,233,tek
+sekreterya,sekretarya,5,4,tek
+sellüler,selüler,20,9,tek
+sellüloz,selüloz,62,806,tek
+sened,senet,44,165,tek
+sensor,sensör,111,1081,tek
+seramoni,seremoni,0,5,tek
+sereserpe,sere serpe,0,0,tek
+sesbilim,ses bilimi,17,3,tek
+sevketmek,sevk etmek,0,0,tek
+sevkıyat,sevkiyat,12,169,tek
+seyehat,seyahat,42,1958,tek
+sezeryan,sezaryen,43,476,tek
+silahşör,silahşor,0,0,tek
+siluet,silüet,48,15,tek
+simulasyon,simülasyon,604,3100,tek
+simulator,simülatör,106,85,tek
+simültane,simultane,42,12,tek
+sitres,stres,2,6235,tek
+sivri sinek,sivrisinek,4,83,tek
+sofben,şofben,3,9,tek
+sonek,son ek,22,4,tek
+sonsöz,son söz,5,35,tek
+sontest,son test,916,3060,tek
+sosyo-demografik,sosyodemografik,705,1020,tek
+sosyo-ekonomik,sosyoekonomik,3040,1381,tek
+sosyo-kültürel,sosyokültürel,1333,312,not
+sosyo-politik,sosyopolitik,269,53,not
+sosyo-psikolojik,sosyopsikolojik,65,8,not
+spesial,spesiyal,0,4,tek
+stajer,stajyer,2,81,tek
+standard,standart,463,9997,tek
+stress,stres,265,6235,tek
+sualtı,su altı,288,160,tek
+suiistimal,suistimal,26,112,tek
+sulakalan,sulak alan,19,130,tek
+super,süper,730,7610,tek
+supriz,sürpriz,7,639,tek
+sözdizim,söz dizimi,47,159,tek
+sözdizimi,söz dizimi,109,159,tek
+sözdizimsel,söz dizimsel,179,61,tek
+sözetmek,söz etmek,0,0,tek
+sözgelimi,söz gelimi,55,460,tek
+sözkonusu,söz konusu,1037,16127,tek
+sözvarlığı,söz varlığı,54,288,tek
+sübjektif,subjektif,339,350,tek
+sümüklüböcek,sümüklü böcek,3,1,tek
+süphe,şüphe,15,791,tek
+süpriz,sürpriz,90,639,tek
+süttozu,süt tozu,59,81,tek
+sıkıdenetim,sıkı denetim,0,20,tek
+sınırdışı,sınır dışı,101,244,tek
+sıradışı,sıra dışı,137,194,tek
+tabi ki,tabii ki,544,815,tek
+tabiiki,tabii ki,53,815,tek
+tabiki,tabii ki,988,815,tek
+tahamül,tahammül,0,195,tek
+taktir etmek,takdir etmek,0,0,tek
+tamsayı,tam sayı,161,60,tek
+tasaruf,tasarruf,12,2016,tek
+taşkömürü,taş kömürü,64,9,tek
+teblik,tebliğ,0,383,tek
+tekboyutlu,tek boyutlu,2,368,tek
+tekeşli,tek eşli,0,6,tek
+tektanrıcılık,tek tanrıcılık,0,0,tek
+tekyıllık,tek yıllık,10,61,tek
+tenefüs,teneffüs,3,37,tek
+terketme,terk etme,6,60,tek
+terketmek,terk etmek,0,0,tek
+tesbit,tespit,3169,48851,tek
+teşekür,teşekkür,101,8160,tek
+teşekürler,teşekkürler,342,18924,tek
+teşfik,teşvik,4,3376,tek
+tiraş,tıraş,15,823,tek
+tirbün,tribün,0,34,tek
+tiroid,tiroit,1654,120,not
+toluen,tolüen,335,18,not
+toplumbilim,toplum bilimi,19,4,tek
+toplumbilimci,toplum bilimci,5,1,tek
+topografik,topoğrafik,308,244,tek
+topografya,topoğrafya,137,59,tek
+topyekün,topyekûn,81,75,tek
+tornovida,tornavida,4,199,tek
+transistor,transistör,81,54,tek
+traş,tıraş,1788,823,tek
+trigliserid,trigliserit,685,454,tek
+türkuaz,turkuaz,8,123,tek
+tıraj,tiraj,0,25,tek
+ukte,ukde,9,5,tek
+uluorta,ulu orta,10,6,tek
+unvan,ünvan,233,30,not
+unvanlı,ünvanlı,27,14,tek
+usavurma,usa vurma,6,1,tek
+usûl,usul,239,1228,tek
+vaad,vaat,156,524,tek
+vaginal,vajinal,167,453,tek
+valeybol,voleybol,0,297,tek
+var saymak,varsaymak,0,0,tek
+varetmek,var etmek,0,0,tek
+varolma,var olma,47,117,tek
+varolmak,var olmak,0,0,tek
+vaz geçmek,vazgeçmek,0,0,tek
+vegetatif,vejetatif,99,208,tek
+vejetaryan,vejetaryen,0,36,tek
+vejeteryan,vejetaryen,7,36,tek
+vejeteryen,vejetaryen,0,36,tek
+veritabanı,veri tabanı,1486,1027,tek
+version,versiyon,226,293,tek
+veterinar,veteriner,0,481,tek
+virus,virüs,404,743,tek
+vücûd,vücut,54,6085,tek
+yabanmersini,yaban mersini,11,25,tek
+yada,ya da,3801,24848,tek
+yakantop,yakan top,0,0,tek
+yakındoğu,yakın doğu,40,62,tek
+yalnış,yanlış,18,5070,tek
+yalınkat,yalın kat,30,1,tek
+yalınız,yalnız,2,4383,tek
+yanlız,yalnız,440,4383,tek
+yanlızca,yalnızca,135,6849,tek
+yanyana,yan yana,112,457,tek
+yanıbaşı,yanı başı,0,0,tek
+yanısıra,yanı sıra,2493,9896,tek
+yaprakbiti,yaprak biti,40,36,tek
+yaprakdökümü,yaprak dökümü,0,16,tek
+yapıtaşı,yapı taşı,49,126,tek
+yarıiletken,yarı iletken,601,287,tek
+yarıkurak,yarı kurak,10,131,tek
+yarımküre,yarım küre,10,15,tek
+yasadışı,yasa dışı,449,387,tek
+yayımevi,yayınevi,0,101,tek
+yazıkki,yazık ki,73,834,tek
+yeniyetme,yeni yetme,0,7,tek
+yeniçağ,yeni çağ,55,29,tek
+yer yüzü,yeryüzü,4,267,tek
+yeralmak,yer almak,0,0,tek
+yerbilimi,yer bilimi,3,1,tek
+yerbilimleri,yer bilimleri,12,10,tek
+yerbilimsel,yer bilimsel,9,2,tek
+yerdeğiştirme,yer değiştirme,290,521,tek
+yerfıstığı,yer fıstığı,119,38,tek
+yerkabuğu,yer kabuğu,44,26,tek
+yerçekimi,yer çekimi,120,46,tek
+yeterki,yeter ki,29,159,tek
+yeşilsoğan,yeşil soğan,0,7,tek
+yeşilzeytin,yeşil zeytin,0,14,tek
+yinede,yine de,901,2354,tek
+yirmibirinci,yirmi birinci,42,77,tek
+yoketmek,yok etmek,0,0,tek
+yokolmak,yok olmak,0,0,tek
+yolaçmak,yol açmak,0,0,tek
+yongalevha,yonga levha,42,130,tek
+yoğurtotu,yoğurt otu,0,2,tek
+yurtdışı,yurt dışı,391,516,tek
+yurtiçi,yurt içi,890,520,tek
+yüksek okul,yüksekokul,70,122,tek
+yüzbinlerce,yüz binlerce,113,151,tek
+yüzgöz,yüz göz,2,6,tek
+yüzyüze,yüz yüze,320,1930,tek
+yüzölçümü,yüz ölçümü,86,10,tek
+yıldönümü,yıl dönümü,128,105,tek
+zamanaşımı,zaman aşımı,236,33,tek
+zaptetmek,zapt etmek,0,0,tek
+zatüre,zatürre,4,18,tek
+zerafet,zarafet,12,16,tek
+çakıltaşı,çakıl taşı,84,22,tek
+çengelliiğne,çengelli iğne,0,3,tek
+çevrimdışı,çevrim dışı,68,23,tek
+çevrimiçi,çevrim içi,1460,429,tek
+çiğköfte,çiğ köfte,11,41,tek
+çokanlamlılık,çok anlamlılık,10,24,tek
+çokdeğişkenli,çok değişkenli,24,1022,tek
+çokkatmanlı,çok katmanlı,8,811,tek
+çokkültürlü,çok kültürlü,136,140,tek
+çokkültürlülük,çok kültürlülük,110,48,tek
+çokluortam,çoklu ortam,72,267,tek
+çoksesli,çok sesli,67,152,tek
+çoktanrıcılık,çok tanrıcılık,0,1,tek
+çokuluslu,çok uluslu,208,411,tek
+çokyıllık,çok yıllık,2,112,tek
+çukulata,çikolata,3,271,tek
+çörekotu,çörek otu,57,78,tek
+çünki,çünkü,142,10180,tek
+ökseotu,ökse otu,5,10,tek
+ön görmek,öngörmek,0,0,tek
+ön görü,öngörü,5,589,tek
+önad,ön ad,7,2,tek
+önalım,ön alım,149,1,tek
+önbellek,ön bellek,33,18,tek
+önbilgi,ön bilgi,30,169,tek
+önbüro,ön büro,39,24,tek
+önek,ön ek,30,6,tek
+öngerme,ön germe,27,0,tek
+öngörüm,ön görüm,18,0,tek
+önizleme,ön izleme,11,8,tek
+önişlem,ön işlem,56,166,tek
+önkol,ön kol,68,117,tek
+önkoşul,ön koşul,36,79,tek
+önkoşullama,ön koşullama,36,13,tek
+önlisans,ön lisans,150,176,tek
+önplan,ön plan,7,36,tek
+önsöz,ön söz,73,24,tek
+öntest,ön test,686,2451,tek
+önyargı,ön yargı,147,41,tek
+önyargılı,ön yargılı,98,46,tek
+önçalışma,ön çalışma,0,152,tek
+öyleki,öyle ki,129,498,tek
+öz-bakım,öz bakım,197,316,tek
+öz-denetim,öz denetim,9,56,tek
+öz-değerlendirme,öz değerlendirme,15,104,tek
+öz-duyarlık,öz duyarlık,36,56,tek
+öz-duyarlılık,öz duyarlılık,3,8,tek
+öz-düzenleme,öz düzenleme,76,187,tek
+öz-güven,öz güven,29,81,tek
+öz-saygı,öz saygı,31,105,tek
+öz-yeterlik,öz yeterlik,547,1121,tek
+öz-yeterlilik,öz yeterlilik,181,418,tek
+öz-yönetim,öz yönetim,24,54,tek
+öz-şefkat,öz şefkat,37,62,tek
+özbakım,öz bakım,77,316,tek
+özdenetim,öz denetim,82,56,tek
+özdeğerlendirme,öz değerlendirme,47,104,tek
+özdirenç,öz direnç,388,1,tek
+özduyarlık,öz duyarlık,2,56,tek
+özduyarlılık,öz duyarlılık,0,8,tek
+özdüzenleme,öz düzenleme,24,187,tek
+özefagus,özofagus,87,259,tek
+özeleştiri,öz eleştiri,51,13,tek
+özelliklede,özellikle de,146,2145,tek
+özgeçmiş,öz geçmiş,88,13,tek
+özgüven,öz güven,288,81,tek
+özkaynak,öz kaynak,154,40,tek
+özsaygı,öz saygı,225,105,tek
+özsermaye,öz sermaye,108,52,tek
+özyeterlik,öz yeterlik,302,1121,tek
+özyeterlilik,öz yeterlilik,50,418,tek
+özyönetim,öz yönetim,34,54,tek
+özşefkat,öz şefkat,0,62,tek
+ülkelerarası,ülkeler arası,71,206,tek
+üniversete,üniversite,0,5439,tek
+üniversitelerarası,üniversiteler arası,27,16,tek
+ünüversite,üniversite,0,5439,tek
+üslüp,üslup,2,700,tek
+üst yapı,üstyapı,159,318,tek
+üstbiliş,üst biliş,100,50,tek
+üstbilişsel,üst bilişsel,175,55,tek
+üstkurmaca,üst kurmaca,54,11,tek
+üstsınıf,üst sınıf,0,95,tek
+üstüste,üst üste,56,513,tek
+ıskonto,iskonto,8,103,tek
+şartel,şalter,0,6,tek
+şarz,şarj,295,6903,tek
+şehirlerarası,şehirler arası,74,41,tek
+şehâdet,şehadet,16,59,tek
+şemşiye,şemsiye,0,111,tek
+şevkat,şefkat,7,132,tek
+şofpen,şofben,0,9,tek
+şohben,şofben,2,9,tek
+şuan,şu an,1042,3004,tek
+şuanda,şu anda,242,3111,tek
+şöför,şoför,7,157,tek

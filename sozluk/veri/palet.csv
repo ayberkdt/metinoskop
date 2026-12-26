@@ -1,0 +1,155 @@
+sozcuk,tur,yon,akademik,haber,blog,model,donem,donem_alt,donem_ust
+adet,ad,sıradan,0.16,0.52,0.45,6,,,
+ait,ilgeç,sıradan,0.24,0.55,0.29,7,,,
+anmak,eylem,sıradan,0.06,0.08,0.18,7,,,
+bahsetmek,eylem,sıradan,0.04,0.07,0.22,7,0.58,0.40,0.82
+barındırmak,eylem,sıradan,0.12,,0.20,7,,,
+başarmak,eylem,sıradan,0.10,0.53,0.11,7,,,
+başka,sıfat,sıradan,0.12,0.23,0.59,7,0.65,0.50,0.84
+bazı,adıl,sıradan,0.34,0.52,0.10,7,,,
+belli,sıfat,sıradan,0.04,0.04,0.36,7,,,
+beraber,ilgeç,sıradan,0.04,0.08,0.01,7,,,
+bilmek,eylem,sıradan,0.08,0.06,0.67,7,0.67,0.55,0.81
+birçok,belirleyici,sıradan,0.02,0.68,0.40,7,,,
+birtakım,belirleyici,sıradan,0.04,,0.05,7,,,
+biz,adıl,sıradan,0.04,0.12,0.30,7,0.42,0.26,0.60
+böyle,sıfat,sıradan,0.07,0.20,0.69,7,,,
+bütün,sıfat,sıradan,0.11,0.02,0.38,7,0.59,0.47,0.79
+çeşit,ad,sıradan,0.09,,0.19,7,,,
+çeşitli,sıfat,sıradan,0.44,0.26,0.02,7,,,
+dahi,bağlaç,sıradan,0.42,0.26,0.19,6,,,
+dair,ilgeç,sıradan,0.23,0.20,0.09,7,1.52,1.27,1.75
+defa,ad,sıradan,0.11,0.06,0.02,7,,,
+değinmek,eylem,sıradan,0.07,0.20,0.10,7,0.64,0.48,0.81
+değişik,sıfat,sıradan,0.07,,0.08,7,,,
+diğer,sıfat,sıradan,0.15,0.39,0.22,7,0.79,0.72,0.88
+dolayı,ilgeç,sıradan,0.02,0.18,0.03,7,0.66,0.53,0.88
+dolayısıyla,belirteç,sıradan,0.02,0.14,0.09,7,,,
+dünya,ad,sıradan,0.20,0.25,0.31,7,0.70,0.62,0.81
+düşünce,ad,sıradan,0.24,0.41,0.28,7,,,
+esna,ad,sıradan,0.26,0.15,0.05,7,0.39,0.25,0.61
+fakat,bağlaç,sıradan,0.36,0.04,0.24,7,0.72,0.55,0.88
+faydalanmak,eylem,sıradan,0.15,,0.54,6,,,
+faydalı,sıfat,sıradan,0.11,,0.30,7,,,
+fazla,belirteç,sıradan,0.11,0.34,0.18,6,,,
+gelişme,ad,sıradan,0.12,0.27,0.04,7,,,
+gelişmek,eylem,sıradan,0.13,0.31,0.18,7,,,
+gerekli,sıfat,sıradan,0.15,0.19,0.19,7,,,
+hâlen,belirteç,sıradan,0.50,0.26,0.06,7,,,
+herhangi,sıfat,sıradan,0.10,0.21,0.14,7,,,
+husus,ad,sıradan,0.02,0.11,0.17,7,,,
+içeri,ad,sıradan,0.02,0.13,0.05,7,,,
+içermek,eylem,sıradan,0.49,0.06,0.43,7,,,
+ihtimal,ad,sıradan,0.10,0.16,0.40,7,,,
+ilgili,sıfat,sıradan,0.14,0.19,0.39,7,0.75,0.66,0.83
+inanmak,eylem,sıradan,0.05,0.36,0.32,7,0.48,0.31,0.78
+insan,ad,sıradan,0.12,0.24,0.13,7,,,
+isim,ad,sıradan,0.03,0.24,0.37,7,,,
+isimli,sıfat,sıradan,0.10,0.16,0.01,7,,,
+kelime,ad,sıradan,0.13,0.11,0.43,7,,,
+kısaca,belirteç,sıradan,0.06,,0.29,7,,,
+ki,bağlaç,sıradan,0.02,0.03,0.52,7,0.61,0.48,0.77
+konmak,eylem,sıradan,0.29,0.45,0.10,7,,,
+konu,ad,sıradan,0.23,0.29,0.18,7,,,
+maalesef,belirteç,sıradan,,0.27,0.27,6,,,
+mesela,belirteç,sıradan,,0.17,0.45,7,,,
+mümkün,sıfat,sıradan,0.14,0.10,0.33,7,,,
+netice,ad,sıradan,0.03,0.10,0.09,7,,,
+nitekim,belirteç,sıradan,0.06,,0.01,7,,,
+nitelendirmek,eylem,sıradan,0.06,0.34,,7,,,
+örnek,ad,sıradan,0.36,0.39,0.32,6,,,
+öyle,belirteç,sıradan,,0.05,0.33,7,,,
+pek,belirteç,sıradan,0.02,0.37,0.11,7,,,
+rağmen,ilgeç,sıradan,0.23,0.49,0.20,6,,,
+rastlamak,eylem,sıradan,0.15,,0.14,6,,,
+sebep,ad,sıradan,0.05,0.24,0.28,7,0.68,0.60,0.78
+sene,ad,sıradan,,0.21,0.09,6,,,
+sıkıntı,ad,sıradan,0.53,0.34,0.28,5,,,
+söz,ad,sıradan,0.21,0.27,0.09,7,,,
+şekil,ad,sıradan,0.37,0.32,0.33,6,,,
+tane,ad,sıradan,0.06,0.05,0.26,7,,,
+taraf,ad,sıradan,0.34,0.36,0.43,6,,,
+tarz,ad,sıradan,0.03,0.11,0.39,7,,,
+türlü,sıfat,sıradan,0.07,0.12,0.39,7,,,
+vakit,ad,sıradan,,0.42,0.37,6,,,
+varmak,eylem,sıradan,0.40,0.33,0.22,6,,,
+yarar,ad,sıradan,0.42,,0.08,7,,,
+yine,belirteç,sıradan,0.04,0.42,0.58,7,,,
+yok,sıfat,sıradan,0.12,0.04,0.58,7,,,
+zannetmek,eylem,sıradan,,0.16,0.04,7,,,
+zira,bağlaç,sıradan,0.14,0.13,0.04,7,,,
+arz etmek,eylem,kalıp,0.08,0.25,0.11,7,,,
+belli olmak,eylem,kalıp,,0.13,0.53,7,,,
+bilgi vermek,eylem,kalıp,0.05,0.63,0.69,7,,,
+bir araya gelmek,eylem,kalıp,0.71,0.27,0.12,7,,,
+dâhil olmak,eylem,kalıp,0.29,0.42,0.27,7,,,
+devam etmek,eylem,kalıp,0.51,0.72,0.44,7,,,
+devam ettirmek,eylem,kalıp,0.08,0.19,0.16,7,,,
+dikkate almak,eylem,kalıp,0.51,0.51,0.48,6,,,
+ele almak,eylem,kalıp,0.58,0.31,0.13,7,,,
+ele geçirmek,eylem,kalıp,0.17,0.33,0.36,7,,,
+göz önüne almak,eylem,kalıp,0.10,,0.02,7,,,
+gündeme gelmek,eylem,kalıp,0.08,0.42,,7,,,
+iddia etmek,eylem,kalıp,0.22,0.07,0.33,7,,,
+ilgili olmak,eylem,kalıp,0.05,0.22,0.19,7,,,
+kabul etmek,eylem,kalıp,0.21,0.20,0.78,7,,,
+kaleme almak,eylem,kalıp,0.29,0.20,,7,,,
+maruz kalmak,eylem,kalıp,0.45,0.11,,7,,,
+mümkün değil,eylem,kalıp,,0.44,0.11,7,,,
+mümkün olmak,eylem,kalıp,0.04,0.09,0.59,7,,,
+neden olmak,eylem,kalıp,0.02,0.70,0.42,7,,,
+ortaya çıkmak,eylem,kalıp,0.20,0.28,0.70,7,,,
+öne sürmek,eylem,kalıp,0.14,0.33,,7,,,
+önem vermek,eylem,kalıp,0.07,0.29,,7,,,
+örnek olmak,eylem,kalıp,0.63,,0.16,7,,,
+sahip olmak,eylem,kalıp,0.39,0.44,0.22,7,,,
+satın almak,eylem,kalıp,0.04,0.49,0.10,7,,,
+sebep olmak,eylem,kalıp,0.04,0.40,0.33,7,,,
+söz etmek,eylem,kalıp,0.10,0.48,0.15,7,,,
+söz konusu olmak,eylem,kalıp,0.05,0.14,0.16,7,,,
+talep etmek,eylem,kalıp,0.08,0.31,0.16,7,,,
+temin etmek,eylem,kalıp,0.13,0.97,0.14,7,,,
+terk etmek,eylem,kalıp,0.46,0.47,0.36,7,,,
+teşkil etmek,eylem,kalıp,0.15,0.23,0.17,7,,,
+üzerinde durmak,eylem,kalıp,0.13,0.22,0.08,7,,,
+var olmak,eylem,kalıp,0.09,0.22,0.20,7,,,
+yardım etmek,eylem,kalıp,,0.11,0.26,7,,,
+yerine getirmek,eylem,kalıp,0.41,0.07,0.25,7,,,
+zarar vermek,eylem,kalıp,0.10,0.37,0.48,7,,,
+artırmak,eylem,şişen,4.72,4.92,2.69,7,1.91,1.64,2.27
+azaltmak,eylem,şişen,2.17,2.61,3.42,7,,,
+belirleyici,sıfat,şişen,3.18,,,5,1.95,1.44,2.91
+biçim,ad,şişen,5.47,2.68,1.49,6,1.81,1.55,2.09
+bütüncül,sıfat,şişen,9.93,,,6,2.05,1.33,3.23
+deneyim,ad,şişen,5.88,,3.47,7,1.68,1.20,2.18
+derinlemesine,belirteç,şişen,5.72,,,7,1.92,1.44,2.88
+doğrudan,belirteç,şişen,1.76,2.14,4.94,7,,,
+dönüştürmek,eylem,şişen,1.98,1.44,2.26,5,1.51,1.11,2.17
+dönüşüm,ad,şişen,4.18,2.67,1.58,7,1.81,1.33,2.30
+düzenli,sıfat,şişen,11.65,6.12,2.39,7,,,
+erişilebilirlik,ad,şişen,10.33,,46.31,7,,,
+esnek,sıfat,şişen,5.45,,4.73,7,,,
+etkileşim,ad,şişen,4.77,,2.18,7,1.62,1.26,2.12
+güçlendirmek,eylem,şişen,10.69,4.07,,7,2.04,1.60,2.81
+iyileştirmek,eylem,şişen,2.27,,3.28,7,,,
+kalıcı,sıfat,şişen,4.08,4.87,4.28,7,2.02,1.31,3.35
+kapsayıcı,sıfat,şişen,12.05,,63.91,7,,,
+katman,ad,şişen,6.74,,2.57,6,,,
+katmanlı,sıfat,şişen,23.53,,,6,8.05,4.44,19.02
+kolaylaştırmak,eylem,şişen,3.35,,2.42,7,,,
+koşul,ad,şişen,1.73,4.61,3.54,7,,,
+kritik,sıfat,şişen,4.77,2.33,6.07,6,3.06,1.91,4.97
+mekanizma,ad,şişen,4.10,,2.61,5,1.99,1.47,2.70
+modern,sıfat,şişen,1.84,16.58,4.79,6,1.61,1.30,2.07
+odaklı,sıfat,şişen,5.97,,0.77,7,2.36,1.71,3.38
+potansiyel,ad,şişen,1.59,,,5,2.00,1.52,2.59
+sergilemek,eylem,şişen,2.75,4.06,,7,,,
+sınırlı,sıfat,şişen,6.81,2.43,1.15,7,2.02,1.55,2.60
+sistematik,sıfat,şişen,6.15,,,6,2.75,1.97,3.87
+sunmak,eylem,şişen,1.79,1.78,1.01,7,1.64,1.47,1.83
+süreklilik,ad,şişen,4.66,,,6,2.32,1.57,3.59
+temelli,sıfat,şişen,10.29,,,7,2.00,1.44,2.74
+vurgulamak,eylem,şişen,2.17,2.64,,6,3.20,2.54,4.06
+yalnızca,belirteç,şişen,8.63,3.93,13.97,7,3.34,2.77,4.10
+yapılandırmak,eylem,şişen,12.54,,6.24,7,,,
+yeniden,belirteç,şişen,2.35,2.40,4.26,7,1.63,1.34,2.00

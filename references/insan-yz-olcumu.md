@@ -21,7 +21,7 @@ Araç: `python scripts/ses-profili.py metin.md --tur haber`. Veri: [`insan-yz-ol
 
 **İnsan gibi okunan Türkçe** ana sözcüğünü yineler, cümle ve paragraf boyunu geniş bir aralıkta oynatır, sayı ve özel ad verir, `de/da`, `olan`, `için`, `ile`, `çok`, `daha` gibi küçük sözcükleri bırakır. **Yapay zekâ gibi okunan Türkçe** yinelenen sözcüğü değiştirir, cümleleri orta boyda, paragrafları eşit boyda toplar, ögeleri üçe tamamlar, ilişkiyi noktalı virgül ve `-(s)IylA` ile kurar, `yalnızca`, `biçimde`, `yeniden` gibi özleşmiş seçenekte ısrar eder ve türün kalıp fiilini (`göstermektedir`, `belirtti`, `vurguladı`) insandan kat kat sık kullanır.
 
-Yedi sonuç kuralları değiştirir:
+Sekiz sonuç kuralları değiştirir:
 
 1. **Yineleme insan özelliğidir.** Sözcük listesine dayanmayan ölçüler içinde en yaygını budur: altı türün altısında, yedi modelin yedisinde ve bağımsız derlemde aynı yönde çıktı. Yinelenen sözcüğü eş anlamlısıyla değiştiren düzenleme metni yapay zekâ yönüne taşır.
 2. **Paragraf eşitliği en keskin izdir.** Haber, blog, hukuk ve kişisel yazıda yapay paragraflar birbirine yakın boydadır. Paragrafı eşitleyen düzenleme metni yapay zekâ yönüne taşır.
@@ -30,6 +30,7 @@ Yedi sonuç kuralları değiştirir:
 5. **`Sadece` → `yalnızca`, `şekilde` → `biçimde` düzeltme değildir.** Yazarın sözcüğünü modelin tercihine çevirir.
 6. **Düz bağ sözcüğü insandır.** `İle`, `olarak`, `olan`, `ancak`, `yani`, `bu` yapay haberde, blogda, teknik belgede ve kişisel yazıda azalır, kişisel yazıda üçte bire iner. Bunları topluca temizleyen düzenleme metni yapay zekâ yönüne taşır.
 7. **Samimiyet serpmek metni insanlaştırmaz.** Çekince, ünlem ve soru iki tarafta birbirine yakındır. Konuşma sözcüğü insanda biraz daha çoktur, ama yazarınki değilse sesi de onun değildir.
+8. **Sözcük seçimi güçlü bir izdir.** Yapay metin herkesin kullandığı sözcüğü (`konu`, `sebep`, `bazı`, `ilgili`) ve hazır eylemi (`söz konusu olmak`, `üzerinde durmak`) bırakır, 37 sözcüklük dar bir kümeyi ise insandan iki ila beş kat sık kullanır. Azalma altı türün altısında, artış kişisel yazı dışındaki beş türde görülür ([Sözcük seçimi](sozcuk-secimi.md)).
 
 Hiçbir özellik yazarı kanıtlamaz. Her biri insan metninde de bulunur; fark sıklıktadır.
 
@@ -50,6 +51,8 @@ Hiçbir özellik yazarı kanıtlamaz. Her biri insan metninde de bulunur; fark s
 **Ölçü.** AUC, rastgele seçilen bir yapay metnin değerinin rastgele bir insan metnininkinden büyük olma olasılığıdır: 0,5 fark yok, 1 hep büyük, 0 hep küçük. Metinlerin yaklaşık %30'u istem ya da belge kimliğinin özetine göre ayrıldı, blog ve kişisel yazıda insan metinleri yazara göre bölündü. Bir özellik ancak iki bölmede aynı yönde, 0,5'ten en az 0,1 uzakta ve yedi model ailesinin en az beşinde görülüyorsa ölçüt sayılır.
 
 **Sonradan eklenen ölçüler.** İşaret eden `o`, `ilk`–`tek`–`en` vurgusu, `ama`, düz bağ sözcüğü, `beni`–`bana`, cümle içinde iki nokta, `ve` ve `bir` v2.1'de, metinler okunduktan ve bütün sözcüklerin oranı iki bölmede tarandıktan sonra eklendi. Ayrılmış bölme bu sekizi için bağımsız sınama değildir. `Ve` MAiDE-up'ta doğrulandı, düz bağ sözcüğü ters yönde çıktı, ötekiler orada görülmedi.
+
+Üç sözcük kümesi (sıradan sözcük, kalıplaşmış eylem, modele özgü sözcük) v3'te eklendi. Kümeler akademik, haber ve blog metinlerinin geliştirme bölmesinden ve 40 milyon sözcüklük insan derleminden seçildi. Hukuk, teknik ve kişisel yazı seçimde kullanılmadı, o üç tür asıl sınamadır. MAiDE-up'ta yalnız modele özgü sözcük doğrulandı.
 
 **Bağımsız sınama.** MAiDE-up'ın Türkçe bölümü (Ignat ve ark. 2025): 1.000 gerçek otel yorumu, 1.000 GPT-4 yorumu. En az 40 sözcüklü 199 gerçek ve 270 yapay yorum kullanıldı.
 
@@ -96,6 +99,9 @@ Hücreler insan → yapay ortalamayı, ayraç içi ayrılmış bölme AUC'sini v
 | tek cümlelik paragraf (%) | — | **25,8 → 6,3 (0,32)** | **27,4 → 3,4 (0,13)** | — | **48,4 → 22,3 (0,21)** | **21,5 → 0,4 (0,12)** |
 | zaman ya da sıra sözüyle açılan paragraf (%) | — | 0,5 → 1,2 (0,51) | 2,3 → 10,4 (0,57) | — | 0,3 → 0,0 (0,47) | **4,2 → 27,4 (0,71)** |
 | kapanışta ders ya da genelleme (% metin) | 60,0 → 72,3 (0,52) | 28,4 → 24,0 (0,43) | 34,6 → 32,3 (0,52) | 25,0 → 32,9 (0,55) | 28,6 → 28,9 (0,46) | **28,1 → 66,9 (0,67)** |
+| sıradan sözcük (`konu`, `şekil`, `ilgili`, `bazı`, `sebep`) (1.000 sözcükte) | **35,8 → 10,2 (0,13)** | **19,8 → 6,8 (0,25)** | **46,1 → 18,6 (0,07)** | **42,2 → 18,4 (0,22)** | 33,6 → 28,0 (0,34) | **47,3 → 24,3 (0,17)** |
+| kalıplaşmış eylem (`söz etmek`, `kabul etmek`, `üzerinde durmak`) (1.000 sözcükte) | **8,9 → 2,8 (0,21)** | 5,1 → 2,1 (0,33) | **4,0 → 1,5 (0,29)** | **7,7 → 2,1 (0,27)** | 11,1 → 7,4 (0,39) | 2,9 → 1,1 (0,39) |
+| modele özgü sözcük (`artırmak`, `kritik`, `bütüncül`, `mekanizma`) (1.000 sözcükte) | **9,1 → 30,6 (0,91)** | **1,9 → 8,8 (0,74)** | **3,9 → 12,7 (0,92)** | **8,0 → 24,0 (0,93)** | **4,1 → 8,8 (0,79)** | 3,1 → 3,2 (0,61) |
 | modelin aşırı kullandığı ifadeler (1.000 sözcükte) | **7,1 → 47,6 (0,99)** | **3,3 → 23,8 (0,88)** | **9,0 → 35,7 (0,96)** | **2,3 → 21,5 (0,91)** | **2,0 → 11,0 (0,91)** | **10,0 → 53,9 (0,99)** |
 
 **Yineleme.** Bir içerik sözcüğünün kökü önceki 50 sözcükte geçtiyse yineleme sayılır. İnsan metninde içerik sözcüklerinin %16–31'i yinelemedir, yapay metinde %7–24'ü. Bulgu ölçme biçimine dayanıklıdır: v2 kümesinde ilk beş harf yerine sözlük maddesi ya da tam biçim kullanıldığında, büyük harfli sözcükler atıldığında ve pencere 15 ya da 100 sözcük yapıldığında yön beş türde de aynı kaldı (AUC 0,08–0,31). MAiDE-up'ta 0,30 çıktı. Nedeni ölçülmedi: model eş anlamlı döndürüyor olabilir, aynı boyda daha çok konuya da giriyor olabilir.
@@ -124,13 +130,15 @@ Hücreler insan → yapay ortalamayı, ayraç içi ayrılmış bölme AUC'sini v
 
 **Söylem belirleyicisi.** Cümle başında `ayrıca`, `bu nedenle`, `sonuç olarak` akademik metinde ayırır (cümlelerin %8'i → %21'i), blogda zayıf bir fark vardır (%6 → %9). Yapay akademik özetlerin %74'ünde, insan özetlerinin %3'ünde `sonuç olarak` geçer.
 
+**Sözcük dağarcığı.** Sıradan sözcük (35,8 → 10,2 akademik, 42,2 → 18,4 teknik, 47,3 → 24,3 kişisel) ve kalıplaşmış eylem (8,9 → 2,8, 7,7 → 2,1, 2,9 → 1,1) yapay metinde azalır, modele özgü sözcük akademikte 9,1 → 30,6, teknikte 8,0 → 24,0, hukukta 4,1 → 8,8 artar, kişisel yazıda ayırmaz (3,1 → 3,2). Seçimde kullanılmayan hukuk, teknik ve kişisel yazıda ilk iki kümenin yönü değişmez. Hangi sözcükler olduğu ve yazarken ne yapılacağı: [Sözcük seçimi](sozcuk-secimi.md).
+
 **Olumsuz karşıtlık.** `X değil, Y` blogda dokuz kat (1.000 sözcükte 0,3 → 2,7), kişisel yazıda dört kat (0,6 → 2,5) sıktır, akademik metinde 0,1 → 1,0.
 
 **Ton.** Sahne, bedene yazılmış duygu, işaret eden `o`, aydınlanma ve kapanış ölçüleri kişisel yazı içindir, öteki türlerin çoğunda ayırmaz: [Ton ve anlatı](ton-ve-anlati.md). Haber bir istisnadır: yapay haber sahne sözcüğünü 3,3'ten 13,8'e çıkarır (`sabah saatlerinde`, `gece boyunca`).
 
 **Ek doğruluğu.** Rakama ya da istisna köke gelen yanlış ek (`2024'de`, `hatı`) insan metninde 10.000 sözcükte yaklaşık 1 kez (web 1,2, UD 1,1), yapay metinde 0,06 kez geçer (`sozluk.py denetle`). Model bu konuda insandan dikkatlidir. Metne hata eklemek onu insanlaştırmaz, yalnızca bozar.
 
-**Birlikte okuma.** Aralıklar geliştirme bölmesinden kurulup ayrılmış bölmede sayıldığında, en az iki özelliği insan aralığının dışında kalan metin oranı insanda %6–24, yapay metinde %71–100 çıktı. Kişisel yazıda en az üç özellik için oran %6'ya karşı %99'dur. Bu oran profilin işe yaradığını gösterir, tek metin için hüküm vermeye yetmez.
+**Birlikte okuma.** Aralıklar geliştirme bölmesinden kurulup ayrılmış bölmede sayıldığında, en az iki özelliği insan aralığının dışında kalan metin oranı insanda %9–24, yapay metinde %77–100 çıktı. Kişisel yazıda en az üç özellik için oran %6'ya karşı %99'dur. Bu oran profilin işe yaradığını gösterir, tek metin için hüküm vermeye yetmez.
 
 ## Aşırı kullanılan ifadeler
 
@@ -149,21 +157,34 @@ Kobak ve ark. (2025) yöntemi Türkçeye uygulandı: ifadenin geçtiği belge or
 
 ## Aynı işlevde iki sözcük
 
-Modeller Türkçede özleşmiş seçeneğe ağır basar. İlk sözcüğün payı (%):
+Modeller Türkçede özleşmiş ya da resmî seçeneğe ağır basar. İnsan iki sözcüğü birden kullanır, model birini seçip onda kalır. İlk sözcüğün payı (%):
 
 | Çift | insan → yapay | BOUN | IMST |
 |---|---|---|---|
-| `biçimde` / `şekilde` | 6 → 54 | 25 | 32 |
-| `yalnızca` / `sadece` | 44 → 56 | 47 | 54 |
-| `karşın` / `rağmen` | 5 → 52 | 33 | 38 |
-| `kez` / `kere`, `defa` | 33 → 88 | 71 | 67 |
-| `yeniden` / `tekrar` | 28 → 82 | 52 | 80 |
-| `yanıt` / `cevap` | 18 → 59 | 49 | 50 |
-| `koşul` / `şart` | 39 → 70 | 53 | 31 |
+| `biçimde` / `şekilde` | 7 → 54 | 25 | 32 |
+| `yalnızca` / `sadece` | 23 → 56 | 47 | 54 |
+| `kez` / `kere`, `defa` | 59 → 88 | 71 | 67 |
+| `karşın` / `rağmen` | 9 → 52 | 33 | — |
+| `yanıt` / `cevap` | 27 → 59 | 49 | 50 |
+| `koşul` / `şart` | 42 → 70 | 53 | — |
+| `yeniden` / `tekrar` | 38 → 82 | 52 | 80 |
+| `birlikte` / `beraber` | 72 → 97 | 71 | 76 |
+| `içinde` / `içerisinde` | 56 → 96 | 88 | 99 |
+| `yıl` / `sene` | 81 → 99 | 95 | 87 |
+| `ad`, `adlı` / `isim`, `isimli` | 54 → 87 | 82 | 47 |
+| `nedeni`, `nedenle` / `sebebi`, `sebeple` | 66 → 89 | 71 | 97 |
+| `deneyim` / `tecrübe` | 67 → 93 | — | — |
+| `örneğin` / `mesela` | 64 → 88 | 51 | — |
+| `yarar` / `fayda` | 22 → 75 | 42 | — |
+| `belirli` / `belli` | 59 → 87 | 18 | 4 |
+| `tüm` / `bütün` | 79 → 79 | 41 | 44 |
+| `gereksinim` / `ihtiyaç` | 43 → 16 | 13 | 19 |
 
-Yayımlanmış, düzeltilmiş insan Türkçesi (BOUN, IMST) web metni ile yapay metnin arasındadır. Yani farkın bir bölümü editör emeğidir, kalanı modelin tercihidir. `Biçimde`, `kez`, `karşın`, `yanıt`, `koşul` iki insan tabanından da yüksektir. `Yalnızca` türe bağlıdır: yapay akademik, teknik ve hukuk metninde payı %93–98, kişisel yazıda %14'tür (insan %11). Modele de bağlıdır: beş bilgi türünde GPT'de %96, Claude'da %94, Gemini'de %50, Mistral'de %32.
+Yayımlanmış, düzeltilmiş insan Türkçesi (BOUN, IMST) çoğu çiftte web metni ile yapay metnin arasındadır. Yani farkın bir bölümü editör emeğidir, kalanı modelin tercihidir. `Biçimde`, `kez`, `yanıt`, `birlikte`, `yıl`, `ad` ve `belirli` iki düzeltilmiş tabanın da üstündedir, `yalnızca` ve `yeniden` az farkla. `İçinde` için bu söylenemez: düzeltilmiş metin de `içerisinde` yazmaz. `Gereksinim` tek ters örnektir, model `ihtiyaç` der. Bu tabloda `insan` sütunu altı türün insan metnidir. v2.1'in tablosu yanlışlıkla 1910–1943 öykülerini de sayıyordu, `yalnız` orada `tek başına` demek olduğu için `yalnızca`nın insan payı %44 görünüyordu, doğrusu %23'tür.
 
-**Karar.** Kaynak `sadece`, `tekrar`, `şekilde`, `cevap` diyorsa kalır. Bu seçim yazım yanlışı, kalkı ya da özensizlik değildir. Yazma kipinde iki biçim de serbesttir; metin boyunca tek biçimde ısrar etmek için neden yoktur.
+`Yalnızca` türe bağlıdır: yapay akademik, teknik ve hukuk metninde payı %93–98, kişisel yazıda %14'tür (insan %11). Modele de bağlıdır: beş bilgi türünde GPT'de %96, Claude'da %94, Gemini'de %50, Mistral'de %32.
+
+**Karar.** Kaynak `sadece`, `tekrar`, `şekilde`, `cevap`, `beraber`, `sebep` diyorsa kalır. Bu seçim yazım yanlışı, kalkı ya da özensizlik değildir. Yazma kipinde iki biçim de serbesttir, metin boyunca tek biçimde ısrar etmek için neden yoktur. Sözcük sözcük karşılıklar ve geniş derlemdeki oranlar: [Sözcük seçimi](sozcuk-secimi.md).
 
 ## Yaygın inançlar ve ölçüm
 
@@ -212,13 +233,17 @@ Noktalı virgül kaynağın düzeyine indi. **Bedeli var:** noktayla ayrılan ö
 
 Bağ sözcüğündeki düşüşün çoğu `bu`dan gelir (135 → 63): vaka kaynaklarına bilerek yazılmış `bu durum`, `bu sonuç` paketleri silinir. `İle` (7 → 7) yerinde kalır, `olarak` (31 → 19) büyük ölçüde metnin kısalmasıyla azalır. Yine de yön uyarıdır: dolgu silinirken cümleler arasındaki bağ ve yinelenen ana sözcük de silinmemelidir ([İzleri silerken giden ses](ton-ve-anlati.md#izleri-silerken-giden-ses)).
 
+### v3 sonrası: sözcükler
+
+156 dönüşüm vakasında gold'lar modele özgü sözcüğü azaltır (1.000 sözcükte 17,9 → 15,0). Kaynakta olmayan modele özgü sözcük beş yerde eklenmiştir. Sıradan sözcük de azalır (18,1 → 12,2) ve bu yapay zekâ yönüdür. Giden 47 geçişin çoğu dolguyla birlikte silinen `husus`, `ki`, `konu` ve `söz`dür (`belirtmek gerekir ki`, `bu hususta`, `söz konusu`). Kaynağın `sebep` ve `bütün` seçimi yerinde kalır.
+
 ## Nasıl kullanılır
 
-**Önce bulunana bakın.** Her işaretin altında metinden sayılan sözler yazar (`bulunan: …`). Liste sözcüğe bakar, anlama bakmaz: `hayata tutunma` ders değildir, `yüzümü yıkadım` duygu değildir. Yanlış alarmı oradan ayıklayın.
+**Önce bulunana bak.** Her işaretin altında metinden sayılan sözler yazar (`bulunan: …`). Liste sözcüğe bakar, anlama bakmaz: `hayata tutunma` ders değildir, `yüzümü yıkadım` duygu değildir. Yanlış alarmı oradan ayıkla.
 
-**Düzenlemeden sonra.** `--kaynak` ile iki sürümü karşılaştırın. Araç, düzenlemenin yapay zekâ yönüne taşıdığı özelliği söyler. Sayı artmadığı hâlde metin kısaldığı için yükselen oranı ayrıca belirtir, o bir kayma değildir. En sık görülen kayma yinelemeyi eş anlamlıyla silmek ve iki cümleyi noktalı virgülle bağlamaktır.
+**Düzenlemeden sonra.** `--kaynak` ile iki sürümü karşılaştır. Araç, düzenlemenin yapay zekâ yönüne taşıdığı özelliği söyler. Sayı artmadığı hâlde metin kısaldığı için yükselen oranı ayrıca belirtir, o bir kayma değildir. En sık görülen kayma yinelemeyi eş anlamlıyla silmek ve iki cümleyi noktalı virgülle bağlamaktır.
 
-**Aralık dışı özellikte.** İşaretli bölümü yeniden okuyun ve aracın verdiği karşılığı uygulayın. Oranı tutturmak için sözcük yinelemeyin, cümle bölmeyin, ad eklemeyin. Değer düzelmese de kaynak öyle istiyorsa metin öyle kalır.
+**Aralık dışı özellikte.** İşaretli bölümü yeniden oku ve aracın verdiği karşılığı uygula. Oranı tutturmak için sözcük yineleme, cümle bölme, ad ekleme. Değer düzelmese de kaynak öyle istiyorsa metin öyle kalır.
 
 **Kullanılmayacağı yer.** Öğrenci ödevi, başvuru ya da makalenin yazarını saptamak. Aralık tanımı gereği her özellikte insan metinlerinin yaklaşık %5'i dışarıda kalır. Ayrılmış bölmede insan metni başına ortalama 0,4–0,8 işaret çıktı.
 

@@ -303,7 +303,19 @@ REQUIRED_FILES = (
     "evals/tek-basina-iz-korunur.md",
     "evals/not-dilini-tasima-tuzagi.md",
     "evals/belge-duyurusu-yigini.md",
+    "evals/modele-ozgu-sozcuk-yigini.md",
+    "evals/siradan-sozcuk-korunur.md",
+    "evals/yerlesik-karsilik-tuzagi.md",
+    "evals/karsiliksiz-terimi-yerlesik-gosterme-tuzagi.md",
+    "evals/tanimli-yeni-terim-korunur.md",
+    "evals/uydurma-turev-zinciri.md",
+    "evals/yerlesik-turev-korunur.md",
     "references/insan-yz-olcumu.md",
+    "references/sozcuk-secimi.md",
+    "references/terim-turetme.md",
+    "scripts/kullanim.py",
+    "scripts/turetim.py",
+    "scripts/ozelad.py",
     "references/insan-yz-olcumu.csv",
     "references/insan-yz-sozcukleri.csv",
     "references/sayim-olcumu.csv",
@@ -330,8 +342,35 @@ REQUIRED_FILES = (
     "sozluk/veri/turk-dilleri.tsv.gz",
     "sozluk/veri/macarca.tsv",
     "sozluk/veri/kokler.tsv.gz",
+    "sozluk/veri/kullanim.tsv.gz",
+    "sozluk/veri/esdizim.tsv.gz",
+    "sozluk/veri/istem.tsv.gz",
+    "sozluk/veri/taniksiz.tsv.gz",
+    "sozluk/veri/yakin.tsv.gz",
+    "sozluk/veri/terimler.tsv.gz",
+    "sozluk/veri/turetim.tsv.gz",
+    "sozluk/veri/ekler.csv",
+    "sozluk/veri/ogeler.csv",
+    "sozluk/veri/palet.csv",
+    "sozluk/veri/kaliplar.csv",
+    "sozluk/veri/tamlama.csv",
+    "sozluk/veri/niteleyici.csv",
+    "sozluk/veri/sifat-istem.csv",
+    "sozluk/veri/ozel-ad.tsv.gz",
+    "sozluk/veri/yazim.csv",
+    "sozluk/veri/cekim.csv",
+    "sozluk/derleme/README.md",
 )
 EVAL_FILES = (
+    "evals/yazma-kipi-iki-secenek-raporu.md",
+    "evals/yazma-kipi-nottan-blog.md",
+    "evals/modele-ozgu-sozcuk-yigini.md",
+    "evals/siradan-sozcuk-korunur.md",
+    "evals/yerlesik-karsilik-tuzagi.md",
+    "evals/karsiliksiz-terimi-yerlesik-gosterme-tuzagi.md",
+    "evals/tanimli-yeni-terim-korunur.md",
+    "evals/uydurma-turev-zinciri.md",
+    "evals/yerlesik-turev-korunur.md",
     "evals/ozetin-tek-sonucu.md",
     "evals/ozdeyis-gider-dusunce-kalir.md",
     "evals/tek-basina-iz-korunur.md",
@@ -683,8 +722,7 @@ for heading in (
     "## Türkçe doğallık",
     "**Çeviri kokusunu ilişkide ara.**",
     "**Aşırı Türkçeleştirme.**",
-    "**Eşdizim ve istem.**",
-    "**Sözcüksel kalkı.**",
+    "**Eşdizim, istem ve kalkı.**",
     "**Anlamı değiştiren kalkıyı her düzeyde düzelt.**",
     "**Bağlaç ilişki kuramaz.**",
     "## Müdahale düzeyi ve değişiklik bütçesi",
@@ -698,7 +736,7 @@ for heading in (
     "## Referans yönlendirmesi",
     "## Çıktı biçimi",
     "Görsel parçalanmayı açıklık sanma",
-    "Edilgenliği yalnızca aktör belli diye etkene çevirme",
+    "Edilgenliği yalnız aktör belli diye etkene çevirme",
     "references/netlik-omurgasi.md",
     "references/kenar-turler.md",
     "## Kısa talep, tam iş",
@@ -709,7 +747,7 @@ for heading in (
     "**Paragraf testi.**",
     "**Yerinde olmayan cümle yeniden yazılmaz, taşınır.**",
     "**Türkçenin bağlayıcı kaynaklarını kullan.**",
-    "**Terim sabit, çevresi değişken.**",
+    "**Sıradan sözcük önce gelir.**",
     "**2. Düzenle, katman katman.**",
     "references/turkce-baglayicilar.md",
     "## Okura doğrudan metin",
@@ -722,6 +760,10 @@ for heading in (
     "**Yazım ve ek uyumu.**",
     "references/yazim-ve-dil-bilgisi.md",
     "references/ton-ve-anlati.md",
+    "references/sozcuk-secimi.md",
+    "references/terim-turetme.md",
+    "## Sözlük ve terim",
+    "yerleşikmiş gibi yazılmaz",
     "Tablo, şekil, ek ve kaynak göndermeleri korunur",
 ):
     if heading not in skill:
@@ -830,6 +872,13 @@ for relative_path in EVAL_FILES:
             fail(f"{relative_path} is missing: {heading}")
 
 eval_markers = {
+    "evals/modele-ozgu-sozcuk-yigini.md": ("çok katmanlı bir perspektifle", "elektrik faturasını vurgulamış", "`mesela`, `pek`, `işte` serpiştirmek", "modele özgü sözcük: <= 3"),
+    "evals/siradan-sozcuk-korunur.md": ("söz konusu: ya öğretmen", "belli ki yakıtı kimin taşıyacağı", "`Sebep`i `neden`", "sıradan sözcük: >= 12"),
+    "evals/yerlesik-karsilik-tuzagi.md": ("remote sensing", "0,91 accuracy", "`uzaktan algılama`", "başka bir şeyi değiştirme"),
+    "evals/karsiliksiz-terimi-yerlesik-gosterme-tuzagi.md": ("detumbling = ", "tanımsız kullanmak", "plan 60 dakikaydı", "liste ögesi: 0"),
+    "evals/tanimli-yeni-terim-korunur.md": ("*asynchronous cure*", "adı verildi", "3,1 N/mm", "sınanmadı"),
+    "evals/uydurma-turev-zinciri.md": ("kolaylaştırılabilirliği", "14 dakikadan 3 dakikaya", "amaç olduğu belli kalmalı"),
+    "evals/yerlesik-turev-korunur.md": ("yeniden üretilebilirliği %3,8", "izlenebilirlik kaydı", "Uzun sözcüğü yapaylık işareti sayıp"),
     "evals/ozetin-tek-sonucu.md": ("hayati bir rol", "Öğrenci başarısı", "58 dB", "cümle: = 4"),
     "evals/ozdeyis-gider-dusunce-kalir.md": ("Bazı kapılar vardır", "elim titredi", "onu hatırlayanlarmış", "Çünkü hayat", "beden sözcüğü: >= 1"),
     "evals/tek-basina-iz-korunur.md": ("boğazım düğümlendi", "Bazı oyunlar yarım kalıyormuş", "gazoz kapağı"),
@@ -1109,6 +1158,9 @@ if len(list((ROOT / "evals/outputs").glob("*.txt"))) < 175:
     fail("evals/outputs must keep at least one hundred and seventy-five recorded reference outputs")
 
 SHOULD_REMAIN_CASES = (
+    "evals/siradan-sozcuk-korunur.md",
+    "evals/tanimli-yeni-terim-korunur.md",
+    "evals/yerlesik-turev-korunur.md",
     "evals/dogal-ve-baglaci-korunur.md", "evals/gerekli-olan-korunur.md", "evals/gerekli-acisindan-korunur.md",
     "evals/teknik-adlastirma-korunur.md", "evals/belirsizligi-onleyen-ozne-korunur.md", "evals/dogal-uzun-cumle-korunur.md",
     "evals/hukuki-kalip-korunur.md", "evals/teknik-ozne-tekrari-korunur.md", "evals/turkce-dusunulmus-metin-korunur.md",
@@ -1319,7 +1371,7 @@ _dict_spec = _ilu.spec_from_file_location("sozluk_for_validation", ROOT / "scrip
 _dict = _ilu.module_from_spec(_dict_spec)
 _sys.modules["sozluk_for_validation"] = _dict
 _dict_spec.loader.exec_module(_dict)  # type: ignore[union-attr]
-for _problem in _dict.kaynak_sorunlari():
+for _problem in _dict.kaynak_sorunlari() + _dict.belge_sorunlari():
     fail(_problem)
 for _output in sorted((ROOT / "evals/outputs").glob("*.txt")):
     _wrong = _dict.denetle(_output.read_text(encoding="utf-8"), oneri=False)["ek uyumu"]

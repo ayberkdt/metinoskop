@@ -1,0 +1,1 @@
+Sistemin kurulumunu kolaylaştırmak için kurulum betiği sadeleştirildi. Betiğin tamamlanma süresi 14 dakikadan 3 dakikaya indirildi.

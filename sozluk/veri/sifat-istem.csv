@@ -1,0 +1,179 @@
+sozcuk,tur,hal,sayi,toplam,ornekler
+dayalı,sıfat,yonelme,8229,8974,probleme dayalı; performansa dayalı; veriye dayalı; bulguya dayalı
+dönük,sıfat,yonelme,1617,1802,ihracata dönük; geleceğe dönük; uygulamaya dönük
+aykırı,sıfat,yonelme,1387,1666,hukuka aykırı; anayasaya aykırı; kurala aykırı; ahlaka aykırı
+bağlı,sıfat,yonelme,23715,32359,zamana bağlı; sıcaklığa bağlı; doza bağlı; koşula bağlı
+bağımlı,sıfat,yonelme,986,3775,doza bağımlı; zamana bağımlı; dışa bağımlı; insüline bağımlı
+duyarlı,sıfat,yonelme,787,2859,çevreye duyarlı; ışığa duyarlı; sıcaklığa duyarlı; antibiyotiğe duyarlı
+dirençli,sıfat,yonelme,414,1722,antibiyotiğe dirençli; kuraklığa dirençli; korozyona dirençli; strese dirençli
+dayanıklı,sıfat,yonelme,614,2578,depreme dayanıklı; suya dayanıklı; ısıya dayanıklı; aşınmaya dayanıklı
+dayanıksız,sıfat,yonelme,12,143,depreme dayanıksız; aşınmaya dayanıksız; ısıya dayanıksız
+toleranslı,sıfat,yonelme,48,157,tuza toleranslı; kuraklığa toleranslı; hasara toleranslı
+özgü,sıfat,yonelme,1794,3171,alana özgü; bölgeye özgü; ülkeye özgü; kişiye özgü
+uygun,sıfat,yonelme,10582,44746,amaca uygun; standarda uygun; kurala uygun; koşula uygun
+elverişli,sıfat,yonelme,265,802,tarıma elverişli; kullanıma elverişli; üretime elverişli
+müsait,sıfat,yonelme,93,275,kullanıma müsait; yerleşime müsait; gelişmeye müsait
+tâbi,sıfat,yonelme,3753,5217,işleme tâbi; vergiye tâbi; denetime tâbi; teste tâbi
+maruz,sıfat,yonelme,3779,5268,şiddete maruz; radyasyona maruz; eleştiriye maruz; yüke maruz
+mahsus,sıfat,yonelme,102,152,insana mahsus; zata mahsus
+mazhar,sıfat,yonelme,42,47,övgüye mazhar; ilgiye mazhar; güvene mazhar
+layık,sıfat,yonelme,213,340,ödüle layık; göreve layık; övgüye layık
+endeksli,sıfat,yonelme,49,79,dövize endeksli; enflasyona endeksli; dolara endeksli
+muktedir,sıfat,yonelme,33,56,yapmaya muktedir; yönetmeye muktedir
+koşut,sıfat,yonelme,141,254,gelişmeye koşut; değişime koşut; yaşa koşut
+paralel,sıfat,yonelme,2236,5642,gelişmeye paralel; eksene paralel; life paralel
+dik,sıfat,yonelme,401,1545,yüzeye dik; düzleme dik; kıyıya dik
+teğet,sıfat,yonelme,14,170,eğriye teğet; yüzeye teğet; yörüngeye teğet
+bitişik,sıfat,yonelme,57,228,duvara bitişik; yapıya bitişik; sınıra bitişik
+yapışık,sıfat,yonelme,24,70,yüzeye yapışık; duvara yapışık
+gömülü,sıfat,yonelme,121,708,zemine gömülü; toprağa gömülü; parafine gömülü
+takılı,sıfat,yonelme,107,392,prize takılı; şarja takılı; bilgisayara takılı
+doygun,sıfat,yonelme,84,214,suya doygun; gaza doygun; kirece doygun
+denk,sıfat,yonelme,839,1622,döneme denk; güne denk; yıla denk
+eşit,sıfat,yonelme,511,3669,sıfıra eşit; değere eşit; sayıya eşit
+eş değer,sıfat,yonelme,147,1480,petrole eş değer; enerjiye eş değer
+yakın,sıfat,yonelme,4298,13643,sınıra yakın; yüzeye yakın; sıfıra yakın
+mahkûm,sıfat,yonelme,182,366,yalnızlığa mahkûm; açlığa mahkûm; ölüme mahkûm
+saygılı,sıfat,yonelme,133,254,çevreye saygılı; doğaya saygılı; karara saygılı
+meyilli,sıfat,yonelme,46,89,düşmeye meyilli; artırmaya meyilli
+eğilimli,sıfat,yonelme,86,200,hastalığa eğilimli; suça eğilimli
+yatkın,sıfat,yonelme,162,324,akla yatkın; hataya yatkın; enfeksiyona yatkın
+düşkün,sıfat,yonelme,64,125,özgürlüğe düşkün; rahata düşkün; eğlenceye düşkün
+muhtaç,sıfat,yonelme,191,377,yardıma muhtaç; bakıma muhtaç; desteğe muhtaç
+mecbur,sıfat,yonelme,218,435,çalışmaya mecbur; gitmeye mecbur; söylemeye mecbur
+müdahil,sıfat,yonelme,83,170,davaya müdahil; olaya müdahil; soruna müdahil
+talip,ad,yonelme,107,220,iktidara talip; göreve talip; yönetime talip
+adapte,sıfat,yonelme,365,751,koşula adapte; sisteme adapte; hayata adapte
+entegre,sıfat,yonelme,446,1904,sisteme entegre; sürece entegre; ekonomiye entegre
+yenik,sıfat,yonelme,46,96,zamana yenik; heyecana yenik; meraka yenik
+sadık,sıfat,yonelme,188,421,metne sadık; plana sadık; ilkeye sadık
+içkin,sıfat,yonelme,43,98,topluma içkin; metne içkin; siyasete içkin
+alışkın,sıfat,yonelme,42,100,ortama alışkın; yönteme alışkın
+alışık,sıfat,yonelme,74,184,kullanmaya alışık; görmeye alışık
+dâhil,sıfat,yonelme,2326,6015,kapsama dâhil; programa dâhil; sürece dâhil
+aşina,sıfat,yonelme,63,171,kavrama aşina; konuya aşina; sese aşina
+mensup,sıfat,yonelme,537,1555,aileye mensup; sınıfa mensup; mezhebe mensup
+üye,ad,yonelme,891,7720,örgüte üye; birliğe üye; sendikaya üye
+kayıtlı,sıfat,yonelme,421,1206,odaya kayıtlı; nüfusa kayıtlı; sicile kayıtlı
+tepkili,sıfat,yonelme,14,41,karara tepkili; uygulamaya tepkili
+hazır,sıfat,yonelme,1441,4643,kullanıma hazır; göreve hazır; tüketime hazır
+hazırlıklı,sıfat,yonelme,87,268,depreme hazırlıklı; krize hazırlıklı; afete hazırlıklı
+istekli,sıfat,yonelme,109,339,öğrenmeye istekli; katılmaya istekli; çalışmaya istekli
+hevesli,sıfat,yonelme,23,79,öğrenmeye hevesli; konuşmaya hevesli
+razı,sıfat,yonelme,118,390,kadere razı; ödemeye razı
+meraklı,sıfat,yonelme,51,242,tarihe meraklı; edebiyata meraklı; sanata meraklı
+hayran,sıfat,yonelme,158,603,sese hayran; renge hayran
+kayıtsız,sıfat,yonelme,78,310,soruna kayıtsız; çağrıya kayıtsız; acıya kayıtsız
+münhasır,sıfat,yonelme,35,112,şahsa münhasır; bölgeye münhasır
+açık,sıfat,yonelme,1431,13502,halka açık; kamuya açık; yoruma açık; yeniliğe açık
+kapalı,sıfat,yonelme,265,4618,basına kapalı; trafiğe kapalı; yoruma kapalı
+zararlı,sıfat,yonelme,184,1743,sağlığa zararlı; çevreye zararlı; doğaya zararlı
+yararlı,sıfat,yonelme,165,2839,sağlığa yararlı; topluma yararlı; kamuya yararlı
+zıt,sıfat,yonelme,47,435,görüşe zıt; anlayışa zıt
+sahip,sıfat,yonelme,44237,57898,özelliğe sahip; öneme sahip; yapıya sahip
+hâkim,sıfat,yonelme,644,3751,konuya hâkim; dile hâkim; bölgeye hâkim
+borçlu,sıfat,yonelme,108,442,halka borçlu; millete borçlu
+minnettar,sıfat,yonelme,19,84,öğretmene minnettar; aileye minnettar
+âşık,sıfat,yonelme,88,708,kıza âşık; insana âşık
+kırgın,sıfat,yonelme,10,32,arkadaşa kırgın; millete kırgın
+hasret,sıfat,yonelme,11,84,bahara hasret; uykuya hasret; sese hasret
+nazır,sıfat,yonelme,8,40,denize nazır; boğaza nazır; göle nazır
+şahit,ad,yonelme,149,679,olaya şahit; çabaya şahit
+tanık,ad,yonelme,130,937,olaya tanık; değişime tanık
+engel,ad,yonelme,665,3119,gelişmeye engel; ilerlemeye engel
+kefil,ad,yonelme,15,64,borca kefil; kişiye kefil
+angaje,sıfat,yonelme,36,50,iktidara angaje; ideolojiye angaje
+göre,ilgeç,yonelme,106608,123824,sonuca göre; habere göre; yönteme göre
+yönelik,ilgeç,yonelme,25482,30690,amaca yönelik; geleceğe yönelik; çözüme yönelik
+ait,ilgeç,yonelme,23673,27498,döneme ait; sınıfa ait; türe ait
+karşı,ilgeç,yonelme,19111,27251,hastalığa karşı; riske karşı; saldırıya karşı
+ilişkin,ilgeç,yonelme,20367,24028,konuya ilişkin; sürece ilişkin; soruna ilişkin
+dair,ilgeç,yonelme,3773,7009,geleceğe dair; hayata dair; ilişkiye dair
+rağmen,ilgeç,yonelme,12346,16415,çabaya rağmen; gelişmeye rağmen
+karşın,ilgeç,yonelme,2327,4539,çabaya karşın; gelişmeye karşın
+doğru,ilgeç,yonelme,6287,20572,batıya doğru; kuzeye doğru; sona doğru
+kadar,ilgeç,yonelme,28475,66512,güne kadar; sona kadar; yıla kadar
+dek,ilgeç,yonelme,1135,2558,bugüne dek; sona dek; ölüme dek
+değin,ilgeç,yonelme,351,409,bugüne değin; güne değin; yıla değin
+nazaran,ilgeç,yonelme,1170,1323,eskiye nazaran; yönteme nazaran
+ilaveten,ilgeç,yonelme,282,877,analize ilaveten; parametreye ilaveten
+istinaden,ilgeç,yonelme,208,261,karara istinaden; maddeye istinaden; kanuna istinaden
+binaen,ilgeç,yonelme,102,113,ihtiyaca binaen; öneme binaen
+hitaben,ilgeç,yonelme,97,108,öğrenciye hitaben; halka hitaben
+bağımsız,sıfat,cikma,1773,8451,zamandan bağımsız; mekândan bağımsız; platformdan bağımsız; dilden bağımsız
+yoksun,sıfat,cikma,557,666,destekten yoksun; dayanaktan yoksun; özgürlükten yoksun
+mahrum,sıfat,cikma,155,221,haktan mahrum; imkândan mahrum; eğitimden mahrum
+muzdarip,sıfat,cikma,59,83,hastalıktan muzdarip; dertten muzdarip
+ibaret,sıfat,cikma,704,1007,bölümden ibaret; maddeden ibaret; sayfadan ibaret
+müteşekkil,sıfat,cikma,99,111,bölümden müteşekkil; beyitten müteşekkil
+muaf,sıfat,cikma,111,159,vergiden muaf; harçtan muaf; askerlikten muaf
+haberdar,sıfat,cikma,359,647,gelişmeden haberdar; olaydan haberdar; yenilikten haberdar
+habersiz,sıfat,cikma,133,232,durumdan habersiz; gelecekten habersiz
+sorumlu,sıfat,cikma,1386,4046,işten sorumlu; ekonomiden sorumlu; güvenlikten sorumlu
+hoşnut,sıfat,cikma,62,183,durumdan hoşnut; hizmetten hoşnut; işten hoşnut
+memnun,sıfat,cikma,1268,18652,hizmetten memnun; üründen memnun; sonuçtan memnun
+şikâyetçi,sıfat,cikma,185,499,durumdan şikâyetçi; sorundan şikâyetçi
+emin,sıfat,cikma,148,2597,kaliteden emin; başarıdan emin
+umutlu,sıfat,cikma,19,129,gelecekten umutlu; projeden umutlu
+ümitli,sıfat,cikma,16,59,gelecekten ümitli; sezondan ümitli
+uzak,sıfat,cikma,1310,3888,gözden uzak; merkezden uzak; kaygıdan uzak
+ayrı,sıfat,cikma,418,12185,aileden ayrı; eşten ayrı
+kopuk,sıfat,cikma,51,203,halktan kopuk; bağlamdan kopuk; hayattan kopuk
+farklı,sıfat,cikma,3680,66185,gruptan farklı; sıfırdan farklı
+farksız,sıfat,cikma,125,253,gölgeden farksız; sudan farksız
+üstün,sıfat,cikma,242,2744,rakipten üstün; yöntemden üstün
+zengin,sıfat,cikma,474,3524,trombositten zengin; proteinden zengin; vitaminden zengin
+fakir,sıfat,cikma,60,587,besinden fakir; demirden fakir; yağdan fakir
+dolayı,ilgeç,cikma,10326,13939,özellikten dolayı; nedenden dolayı
+ötürü,ilgeç,cikma,1110,1336,nedenden ötürü; hatadan ötürü
+itibaren,ilgeç,cikma,7313,7812,tarihten itibaren; günden itibaren; yıldan itibaren
+beri,ilgeç,cikma,4394,5364,günden beri; yıldan beri; çağdan beri
+sonra,ilgeç,cikma,16426,71258,işlemden sonra; savaştan sonra; ölümden sonra
+önce,ilgeç,cikma,7049,26421,uygulamadan önce; tarihten önce
+fazla,sıfat,cikma,5752,30561,yarıdan fazla; yüzden fazla
+yana,ilgeç,cikma,585,3503,barıştan yana; özgürlükten yana; çözümden yana
+dışarı,belirteç,cikma,79,123,evden dışarı; pencereden dışarı
+içeri,belirteç,cikma,64,760,kapıdan içeri; pencereden içeri
+ilgili,sıfat,vasita,43444,54507,konuyla ilgili; olayla ilgili; sağlıkla ilgili
+alakalı,sıfat,vasita,871,1080,konuyla alakalı; işle alakalı
+ilişkili,sıfat,vasita,4459,7156,hastalıkla ilişkili; stresle ilişkili; sağlıkla ilişkili
+ilintili,sıfat,vasita,162,300,konuyla ilintili; kavramla ilintili
+bağlantılı,sıfat,vasita,973,1938,konuyla bağlantılı; olayla bağlantılı
+bağıntılı,sıfat,vasita,38,95,eylemle bağıntılı; oranla bağıntılı
+irtibatlı,sıfat,vasita,85,137,örgütle irtibatlı; kişiyle irtibatlı
+uyumlu,sıfat,vasita,2176,4992,literatürle uyumlu; çevreyle uyumlu; doğayla uyumlu
+uyumsuz,sıfat,vasita,59,514,eşle uyumsuz; sistemle uyumsuz
+bağdaşık,sıfat,vasita,7,20,amaçla bağdaşık; anlamla bağdaşık
+barışık,sıfat,vasita,40,70,çevreyle barışık; doğayla barışık; toplumla barışık
+karakterize,sıfat,vasita,1702,2979,bulguyla karakterize; nöbetle karakterize
+çevrili,sıfat,vasita,188,202,denizle çevrili; duvarla çevrili; dağla çevrili
+kaplı,sıfat,vasita,312,1070,karla kaplı; ormanla kaplı; filmle kaplı
+dolu,sıfat,vasita,633,2138,örnekle dolu; sürprizle dolu; belirsizlikle dolu
+meşgul,sıfat,vasita,192,655,işle meşgul; oyunla meşgul
+enfekte,sıfat,vasita,185,512,virüsle enfekte; parazitle enfekte
+yaşıt,sıfat,vasita,23,50,insanlıkla yaşıt; tarihle yaşıt
+orantılı,sıfat,vasita,335,1426,güçle orantılı; sayıyla orantılı; büyüklükle orantılı
+tutarlı,sıfat,vasita,151,967,veriyle tutarlı; bulguyla tutarlı; hipotezle tutarlı
+sınırlı,sıfat,vasita,1123,4808,alanla sınırlı; süreyle sınırlı; konuyla sınırlı
+yükümlü,sıfat,vasita,41,432,görevle yükümlü; ispatla yükümlü
+özdeş,sıfat,vasita,54,243,eserle özdeş
+ilişkisiz,sıfat,vasita,39,306,yaşla ilişkisiz; cinsiyetle ilişkisiz
+karşılaştırılabilir,sıfat,vasita,54,119,değerle karşılaştırılabilir; sonuçla karşılaştırılabilir
+kıyaslanabilir,sıfat,vasita,28,46,değerle kıyaslanabilir; standartla kıyaslanabilir
+birlikte,ilgeç,vasita,20461,34435,aileyle birlikte; arkadaşla birlikte
+beraber,ilgeç,vasita,3732,8218,arkadaşla beraber; eşle beraber
+görevli,sıfat,bulunma,1269,3128,okulda görevli; hastanede görevli
+konuşlu,sıfat,bulunma,80,94,sınırda konuşlu; üste konuşlu
+yerleşik,sıfat,bulunma,188,636,bölgede yerleşik; merkezde yerleşik
+asılı,sıfat,bulunma,97,274,duvarda asılı; havada asılı
+tanımlı,sıfat,bulunma,244,619,aralıkta tanımlı; uzayda tanımlı
+çözünebilir,sıfat,bulunma,72,148,suda çözünebilir; asitte çözünebilir
+hemfikir,sıfat,bulunma,79,138,konuda hemfikir; görüşte hemfikir
+mutabık,sıfat,bulunma,90,159,konuda mutabık; hususta mutabık
+ısrarcı,sıfat,bulunma,55,99,kararda ısrarcı; konuda ısrarcı
+kararlı,sıfat,bulunma,241,2351,konuda kararlı
+başarılı,sıfat,bulunma,1519,13994,sınavda başarılı; derste başarılı
+uzman,sıfat,bulunma,508,5070,alanda uzman; konuda uzman
+deneyimli,sıfat,bulunma,66,599,alanda deneyimli; sektörde deneyimli
+etkili,sıfat,bulunma,5515,20273,süreçte etkili; oluşumda etkili
+saklı,sıfat,bulunma,103,536,bellekte saklı; dosyada saklı

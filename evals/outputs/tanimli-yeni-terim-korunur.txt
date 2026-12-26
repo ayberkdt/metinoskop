@@ -1,0 +1,1 @@
+Yapıştırıcının iki yüzeyde ayrı hızda kürlenmesine bu çalışmada eş olmayan kürlenme (İng. *asynchronous cure*) adı verildi. Eş olmayan kürlenme 12 örneğin 5'inde görüldü. Bu örneklerde soyulma dayanımı 3,1 N/mm, ötekilerde 4,6 N/mm ölçüldü. Farkın eş olmayan kürlenmeden geldiği sınanmadı.

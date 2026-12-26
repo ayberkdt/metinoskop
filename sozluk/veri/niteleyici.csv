@@ -1,0 +1,95 @@
+en,tr,ek,terim,sayi,ornek_en,ornek_tr,derlem
+based,tabanlı,,46,657,project based learning,proje tabanlı öğrenme,
+based,dayalı,(y)A,18,314,problem based learning,probleme dayalı öğrenme,
+based,temelli,,33,144,game based,oyun temelli,
+based,esaslı,,9,116,performance based,performans esaslı,
+based,bazlı,,3,57,competency based,yetkinlik bazlı,
+"aided, assisted, supported",destekli,,46,1785,computer aided,bilgisayar destekli,
+"aided, assisted, supported",yardımlı,,0,0,computer aided,bilgisayar yardımlı,6
+enhanced,destekli,,1,3,technology enhanced learning,teknoloji destekli öğrenme,
+dependent,bağlı,(y)A,4,235,time dependent,zamana bağlı,
+dependent,bağımlı,(y)A,0,0,insulin dependent,insüline bağımlı,22
+dependent,bağımlı,,13,91,temperature dependent,sıcaklık bağımlı,
+independent,bağımsız,DAn,3,16,speaker independent,konuşmacıdan bağımsız,
+independent,bağımsız,,1,8,platform independent,platform bağımsız,
+controlled,kontrollü,,25,305,patient controlled analgesia,hasta kontrollü analjezi,
+controlled,denetimli,,1,3,vector controlled,vektör denetimli,
+free,,sIz,11,48,progression free survival,progresyonsuz sağkalım,
+resistant,dayanıklı,(y)A,4,84,earthquake resistant,depreme dayanıklı,
+resistant,dirençli,(y)A,1,19,methicillin resistant,metisiline dirençli,
+resistant,dirençli,,4,42,methicillin resistant,metisilin dirençli,
+proof,dayanıklı,(y)A,0,0,fire proof,yangına dayanıklı,14
+proof,geçirmez,,0,0,water proof,su geçirmez,163
+tolerant,dayanıklı,(y)A,0,0,fault tolerant,hataya dayanıklı,5
+tolerant,toleranslı,,1,7,fault tolerant control,hata toleranslı kontrol,
+"sensitive, responsive",duyarlı,(y)A,6,33,temperature sensitive,sıcaklığa duyarlı,
+"sensitive, responsive",duyarlı,,6,30,environment sensitive,çevre duyarlı,
+susceptible,duyarlı,(y)A,0,0,disease susceptible,hastalığa duyarlı,6
+susceptible,yatkın,(y)A,0,0,infection susceptible,enfeksiyona yatkın,6
+prone,yatkın,(y)A,0,0,accident prone,kazaya yatkın,2
+prone,açık,(y)A,0,0,error prone,hataya açık,10
+aware,duyarlı,(y)A,0,0,context aware,bağlama duyarlı,6
+specific,özgü,(y)A,4,20,domain specific,alana özgü,
+specific,özel,(y)A,1,3,female specific ruling,kadınlara özel hüküm,
+specific,spesifik,,3,32,prostate specific antigen,prostat spesifik antijen,
+"related, associated",ilgili,(y)lA,3,9,health related information,sağlıkla ilgili bilgi,
+"related, associated",ilişkili,(y)lA,0,0,stress related,stresle ilişkili,23
+"related, associated",bağlı,(y)A,2,11,maternity related social assistance,analığa bağlı sosyal yardım,
+"related, associated",ilişkili,,2,16,ventilator associated pneumonia,ventilatör ilişkili pnömoni,
+linked,bağlı,(y)A,1,3,credit linked life insurance,krediye bağlı hayat sigortası,
+induced,bağlı,(y)A,2,15,noise induced hearing loss,gürültüye bağlı işitme kaybı,
+induced,kaynaklı,,3,9,technology induced unemployment concern,teknoloji kaynaklı işsizlik endişesi,
+mediated,aracılı,,2,22,flow mediated dilatation,akım aracılı dilatasyon,
+mediated,bağlı,(y)A,1,7,flow mediated dilatation,akıma bağlı dilatasyon,
+"derived, borne",kaynaklı,,2,19,bovine derived,sığır kaynaklı,
+"derived, borne",türevi,,1,5,petroleum derived fuel,petrol türevi yakıt,
+oriented,odaklı,,7,73,customer oriented,müşteri odaklı,
+oriented,yönelimli,,10,53,service oriented,servis yönelimli,
+oriented,yönelik,(y)A,0,0,result oriented,sonuca yönelik,17
+focused,odaklı,,4,18,solution focused,çözüm odaklı,
+"centered, centred",merkezli,,7,46,student centred,öğrenci merkezli,
+"centered, centred",odaklı,,3,9,citizen centered service,vatandaş odaklı hizmet,
+directed,yönelik,(y)A,0,0,goal directed,amaca yönelik,550
+driven,güdümlü,,5,20,model driven,model güdümlü,
+driven,dayalı,(y)A,1,3,data driven decision,veriye dayalı karar,
+guided,güdümlü,,0,0,laser guided,lazer güdümlü,11
+guided,eşliğinde,,1,6,trus guided,trus eşliğinde,
+weighted,ağırlıklı,,8,128,diffusion weighted,difüzyon ağırlıklı,
+dominated,egemen,,3,12,male dominated profession,erkek egemen meslek,
+intensive,yoğun,,0,0,labor intensive,emek yoğun,118
+friendly,dostu,,8,132,environmentally friendly,çevre dostu,
+efficient,etkin,,7,72,energy efficient,enerji etkin,
+efficient,verimli,,3,13,energy efficient,enerji verimli,
+compatible,uyumlu,(y)lA,0,0,environment compatible,çevreyle uyumlu,10
+compatible,uyumlu,,1,15,ibm compatible,ıbm uyumlu,
+invariant,değişmeyen,(y)lA,3,33,time invariant,zamanla değişmeyen,
+invariant,bağımsız,DAn,0,0,scale invariant,ölçekten bağımsız,10
+like,benzeri,,8,31,insulin like growth factor,insülin benzeri büyüme faktörü,
+shaped,biçimli,,1,6,heart shaped artifact,kalp biçimli buluntu,
+shaped,şekilli,,0,0,pear shaped,armut şekilli,1
+wide,çapında,,0,0,genome wide,genom çapında,6
+reinforced,takviyeli,,18,135,particle reinforced,partikül takviyeli,
+reinforced,donatılı,,3,12,steel fiber reinforced,çelik tel donatılı,
+coated,kaplı,,14,85,gold coated,altın kaplı,
+coated,kaplamalı,,2,8,tin coated,tin kaplamalı,
+"doped, added",katkılı,,9,39,erbium doped,erbiyum katkılı,
+loaded,yüklü,,0,0,drug loaded,ilaç yüklü,16
+covered,kaplı,(y)lA,1,10,snow covered area,karla kaplı alan,
+infected,enfekte,(y)lA,0,0,virus infected,virüsle enfekte,6
+hardened,dayanıklı,(y)A,0,0,radiation hardened,radyasyona dayanıklı,3
+filled,dolgulu,,0,0,particle filled,parçacık dolgulu,1
+modified,modifiye,,3,19,polymer modified,polimer modifiye,
+integrated,bütünleşik,,1,3,computer integrated manufacturing,bilgisayar bütünleşik imalat,
+integrated,tümleşik,,1,4,computer integrated manufacturing,bilgisayar tümleşik üretim,
+rich,zengin,DAn,1,26,platelet rich plasma,trombositten zengin plazma,
+rich,zengin,CA,1,8,hydrogen rich,hidrojence zengin,
+poor,fakir,DAn,0,0,platelet poor,trombositten fakir,6
+poor,fakir,CA,0,0,oxygen poor,oksijence fakir,3
+limited,sınırlı,,0,0,band limited,bant sınırlı,5
+constrained,kısıtlı,,2,15,resource constrained project,kaynak kısıtlı proje,
+averaged,ortalamalı,,0,0,time averaged,zaman ortalamalı,10
+powered,çalışan,(y)lA,0,0,battery powered,pille çalışan,17
+inspired,esinlenen,DAn,0,0,nature inspired,doğadan esinlenen,5
+inspired,esinli,DAn,0,0,nature inspired,doğadan esinli,2
+averse,kaçınan,DAn,0,0,risk averse,riskten kaçınan,4
+neutral,nötr,,0,0,carbon neutral,karbon nötr,0

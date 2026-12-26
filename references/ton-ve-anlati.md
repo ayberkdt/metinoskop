@@ -438,10 +438,21 @@ Kullanıcı birkaç not verip anı, gönderi ya da konuşma metni istediğinde i
 2. Olayla aç. Hava, sabah ve kahve notta yoksa metinde de yoktur.
 3. Duyguyu kullanıcı yazdıysa yaz. Yazmadıysa yaşantı uydurma.
 4. Dokuyu ilk taslakta kur: ana sözcüğü yinele, küçük işleri tek uzun cümlede bağla, önemsiz kısmı tek cümleyle geç, samimi olsun diye `ile`, `ancak`, `bu yüzden`den kaçma. İnsan yazısı bu dördünde ayrılır, paragraf dengesi dışındakiler düzenlemeyle sonradan gelmez.
-5. Notun bilgisini al, dilini bırak. Kısaltılmış öbeğe yüklem ver ve miktarı cümlenin içine koy, sona takılan sayı not gibi okunur.
-6. Not nerede bitiyorsa orada bitir.
-7. Blog yazısına olayı söyleyen kısa bir başlık koy, kullanıcı yalnız gövde istediyse koyma.
-8. Eksik ayrıntı metni engelliyorsa metinden sonra `---` ile tek soru sor. Notta açık olanı sorma.
+5. Notun bilgisini al, dilini bırak. Eksik eylemi, eki ve bağı aşağıdaki tablodaki gibi tamamla.
+6. Notların sırasını koru. En sevilen şey, söylenen söz ya da aksama hangi olayın yanındaysa orada anlatılır.
+7. Not nerede bitiyorsa orada bitir.
+8. Blog yazısına olayı söyleyen kısa bir başlık koy, kullanıcı yalnız gövde istediyse koyma.
+9. Eksik ayrıntı metni engelliyorsa metinden sonra `---` ile tek soru sor. Notta açık olanı sorma.
+
+| Notta | Metinde | Tamamlanan |
+|---|---|---|
+| `12 kutu, 3'ü kırık` | 12 kutudan 3'ü kırık çıktı. | sayının eylemi |
+| `resme ara vermedim, ayda 2 tuval` | Resme ara vermedim, ayda 2 tuval bitiriyorum. | sayının eylemi |
+| `yağmur başladı, içeri kaçtık` | Yağmur başlayınca içeri kaçtık. | iki olayın bağı |
+| `ilk gün 40 dk sürdü. sonra 25` | İlk gün 40 dakika sürdü, sonra süreyi 25'e indirdim. | önceki değer |
+| `usta baktı, kayış kopuk` | Usta baktı, kayış kopmuş. | duyulanın eki |
+
+Tamamlanan yalnız dil bilgisidir. Nedeni, duyguyu ve yargıyı not söylemediyse metin de söylemez.
 
 **Not**
 
@@ -492,6 +503,7 @@ AUC, rastgele bir yapay metnin değerinin rastgele bir insan metnininkinden büy
 | sahne ve duyu sözcüğü (1.000 sözcükte) | 4,8 | 32,8 | 0,91 / 0,93 | 7/7 | 17,0 |
 | içerik kökü yinelemesi (%) | 16,0 | 7,2 | 0,08 / 0,06 | 7/7 | 10,8 |
 | düz bağ sözcüğü (`ile`, `olarak`, `olan`, `ancak`, `yani`, `bu`) (1.000 sözcükte) | 32,3 | 11,0 | 0,14 / 0,11 | 7/7 | 20,1 |
+| sıradan sözcük (`konu`, `şekil`, `ilgili`, `bazı`, `sebep`) (1.000 sözcükte) | 47,3 | 24,3 | 0,17 / 0,17 | 7/7 | 46,1 |
 | işaret eden `o` (`o eski kasa`, `o an`) (1.000 sözcükte) | 2,6 | 13,4 | 0,84 / 0,91 | 7/7 | 2,4 |
 | özel ad (1.000 sözcükte) | 58,1 | 8,7 | 0,14 / 0,10 | 7/7 | 38,0 |
 | rakam (1.000 sözcükte) | 21,1 | 1,0 | 0,13 / 0,09 | 7/7 | 1,7 |

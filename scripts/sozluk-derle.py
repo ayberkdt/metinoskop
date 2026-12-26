@@ -64,6 +64,11 @@ def temiz(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip().replace("\t", " ")
 
 
+def anlam_ayir(text: str) -> str:
+    """Kaynakta alt satıra yazılmış çatı notu anlamla bitişir: `causative of atlamakto overcome` → `causative of atlamak: to overcome`."""
+    return re.sub(r"(?i)\b((?:causative|passive|reflexive|reciprocal|frequentative) of [a-zçğıöşüâîû ]*?m[ae]k)(?=(?:to|used|the|of|a|an) |[(\[])", r"\1: ", text)
+
+
 def stardict(path: Path):
     """(anahtar, html) çiftleri; `.idx` ve `.dict` aynı adla yan yana durur."""
     index = path.with_suffix(".idx").read_bytes()
@@ -86,6 +91,10 @@ BICIM_RE = re.compile(
     r"(?P<yazi>\[script needed\]|[" + ARAP + r"]+(?:(?:,? )[" + ARAP + r"]+)*|\*?[\w՚ʾʿ'’¹²³()/-]+(?: /[^/]+/)?)"
     r"(?:,? ?/(?P<ses>[^/]+)/)?"
     r"(?: \((?P<ic>[^()]*(?:\([^()]*\)[^()]*)*)\))?")
+
+
+# Yerini aldığı ya da ilgisiz olduğu söylenen sözcük ata biçim değildir: `Displaced Ottoman Turkish عنعنه (an'ane)`
+YERINE_RE = re.compile(r"\b(?:displac(?:ed|ing)|replac(?:ed|ing)|to (?:replace|displace)|unrelated to|not (?:from|related to))\b(?! *,)[^.;]*?(?:, but\b|[.;]|$)", re.I)
 
 
 def bicim_coz(etym: str) -> list[tuple[str, str, str, str]]:
@@ -143,7 +152,7 @@ def turkce(path: Path, zipf: dict[str, float]) -> tuple[list[list[str]], list[li
             continue
         madde = temiz(head.group(1))
         cekim = ", ".join(x for x in re.findall(r"-[\wçğıöşüâîû'’]+", temiz(head.group(2))))
-        anlam = [temiz(x) for x in re.findall(r"<li>(.*?)</li>", body, re.S)]
+        anlam = [anlam_ayir(temiz(x)) for x in re.findall(r"<li>(.*?)</li>", body, re.S)]
         anlam = [a for a in anlam if a]
         if not anlam:
             continue
@@ -159,10 +168,10 @@ def turkce(path: Path, zipf: dict[str, float]) -> tuple[list[list[str]], list[li
         seen.add(key)
         rows.append(row)
         if k:
-            for kod, yazi, roman, gloss in bicim_coz(temiz(k.group(1))):
+            for kod, yazi, roman, gloss in bicim_coz(YERINE_RE.sub(" ", temiz(k.group(1)))):
                 tarih.append([madde, kod, yazi, roman, gloss])
     rows.sort(key=lambda r: (tr_key(r[0]), r[1], r[3]))
-    tarih = sorted({tuple(t) for t in tarih}, key=lambda t: (tr_key(t[0]), t[1], t[3], t[2]))
+    tarih = sorted({tuple(t) for t in tarih}, key=lambda t: (tr_key(t[0]), t[1], t[3], t[2], t))
     return rows, [list(t) for t in tarih]
 
 
