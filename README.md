@@ -512,7 +512,7 @@ Her vaka korunması gereken olguları, kesinliği ve biçimi, ayrıca kaçınıl
 
 ## Sürümleme
 
-Proje anlamsal sürümlemeyi izler. Son sürüm etiketi `v0.4.1`'dir. Depo şu anda gayriresmî v2.1.1 durumundadır. v2 ölçümü ve sözlüğü, v2.1 ton, anlatı ve zaman eki katmanını getirdi. Kör karşılaştırmada v2.1'in üstünlüğü gösterilemedi, Claude Sonnet'te v0.4.1'in gerisinde kaldı ([sonuç](evals/README.md#v041-v2-öncesi-ve-v21)). v2.1.1 bu karşılaştırmanın gösterdiği dört davranışı düzeltir, etkisi henüz ölçülmedi. Yayımlanmamış değişiklikler [CHANGELOG.md](CHANGELOG.md) dosyasının `Unreleased` bölümünde birikir.
+Proje anlamsal sürümlemeyi izler. Son sürüm etiketi `v0.4.1`'dir. Depo şu anda gayriresmî v2.1.1 durumundadır. v2 ölçümü ve sözlüğü, v2.1 ton, anlatı ve zaman eki katmanını getirdi. İki kör karşılaştırma yapıldı. İlkinde v2.1, Claude Sonnet'te v0.4.1'in gerisinde kaldı, 16 yeni metinle yapılan ikincisinde bu fark yinelenmedi. İkincisinde v2.1.1'in v2.1'e de v0.4.1'e de üstünlüğü gösterilemedi, gerilediği de görülmedi ([sonuç](evals/README.md#v211-ve-yinelenen-ölçüm)). Açık kalan zayıflık nottan metin yazmaktır. Yayımlanmamış değişiklikler [CHANGELOG.md](CHANGELOG.md) dosyasının `Unreleased` bölümünde birikir.
 
 ## Katkı
 

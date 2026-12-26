@@ -11,6 +11,7 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) yaklaşımına, 
 **Ölçüldü**
 
 - v0.4.1, v2 öncesi (`fb5bcb3`) ve v2.1 kör karşılaştırıldı: Haiku ve Sonnet, sekiz yeni görev, 192 yanıt, hakem Opus. **v2.1'in üstünlüğü gösterilemedi.** v2 öncesine karşı 25–28, v0.4.1'e karşı 21–38 çift aldı, Sonnet'te v0.4.1'e 3–24 yenildi. Nedenler ve sınırlar: `evals/README.md` › v0.4.1, v2 öncesi ve v2.1.
+- v2.1.1, v2.1 ve v0.4.1 16 yeni metinde, yalnız Sonnet'le kör karşılaştırıldı: 96 yanıt. **v2.1.1'in üstünlüğü gösterilemedi**, v2.1'e karşı 16–11, v0.4.1'e karşı 16–13 çift aldı. İlk ölçümdeki 3–24'lük fark yinelenmedi (14–18). Blogda yazarın düşüncesini silme 8 yanıtta 6'dan 2'ye indi. Nottan yazma düzelmedi, v0.4.1'e 0–8 yenildi. Ayrıntı: `evals/README.md` › v2.1.1 ve yinelenen ölçüm.
 
 **Değişti**
 
@@ -19,7 +20,7 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) yaklaşımına, 
 - `SKILL.md`, çalışma yöntemi: *Kaynakla karşılaştır* adımı iki yönlü oldu. Eskiden yalnız çıktıda fazla olanı arıyordu, artık kaynaktan eksilen sonucu, duyguyu ve yargıyı da sorar.
 - `SKILL.md`, yazma: notun dili metne taşınmaz (`şiş yedik, 3 porsiyon` → `3 porsiyon şiş yedik`).
 - `SKILL.md`, çıktı: değişiklik gerekmeyen metin yeniden yazılmaz, bu bir iki cümleyle söylenir. Kayıtlı çıktı denetimi ve canlı regresyon bu yanıtı kaynağın kendisi sayar. A/B'nin 192 yanıtında 12 kısa yanıtın 12'si tanındı, yanlış tanınan çıkmadı.
-- Yeni kural bölümü eklenmedi, bütçe aynı (34.000 bayt). Yer, başka yerde yinelenen gerekçe cümlelerinden açıldı. **Bu düzeltmenin model çıktısına etkisi ölçülmedi.**
+- Yeni kural bölümü eklenmedi, bütçe aynı (34.000 bayt). Yer, başka yerde yinelenen gerekçe cümlelerinden açıldı. Model çıktısına etkisi sonradan ölçüldü (yukarıda, Ölçüldü).
 - `ton-ve-anlati.md`, `ton-ornekleri.md` ve `kenar-turler.md`: beş kısa örnek ile altı bütün yazının beşi, yazarın görüşünü, benzetmesini ve şakasını tutacak biçimde yeniden düzenlendi. İnsana yaklaşan altı ölçü yerinde kaldı.
 - Altı gold yazarın düşüncesini, çağrısını ya da atasözünü silen biçiminden döndü: `kapanis-dersi-ve-genelleme`, `esya-ozne-ve-sey-iskeleti`, `ogut-ve-seslenme-yigini`, `ulac-ve-aydinlanma-zinciri`, `dekor-ve-nostaljik-o`, `notlardan-ani-yazma-tuzagi`.
 - `ses-profili.py` iletileri sahne, beden, seslenme ve kapanışta silmeyi değil seyreltmeyi söyler.
