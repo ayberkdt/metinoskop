@@ -1,0 +1,3 @@
+"""İngilizce düzensiz çoğulların gövdesi → tekili."""
+import yol
+DUZEN={'crise':'crisis','hypothese':'hypothesis','synthese':'synthesis','axe':'axis','matrice':'matrix','indice':'index','viruse':'virus','gase':'gas','lense':'lens','len':'lens','bia':'bias','biase':'bias','appendice':'appendix','vertice':'vertex','fetuse':'fetus','metastase':'metastasis','sery':'series','specy':'species','subspecy':'subspecies','k-mean':'k-means','diabete':'diabetes','cary':'caries','pancrea':'pancreas','bioga':'biogas','chao':'chaos','fece':'feces','ascite':'ascites','testi':'testis','peni':'penis','pelvi':'pelvis'}

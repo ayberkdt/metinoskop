@@ -1,0 +1,29 @@
+# tablolarda bitişik görülen, yazım kılavuzunda ayrı yazılan birleşikler (elle okundu)
+adaçayı→ada_çayı alacakaranlık→alaca_karanlık altcins→alt_cins alttür→alt_tür altyazı→alt_yazı alçakgönüllü→alçak_gönüllü amcaoğlu→amca_oğlu aminoasit→amino_asit anadil→ana_dil
+anadili→ana_dili anakara→ana_kara anasınıfı→ana_sınıfı anavatan→ana_vatan anayol→ana_yol anayurt→ana_yurt antepfıstığı→antep_fıstığı arabağlantı→ara_bağlantı arakesit→ara_kesit
+arasöz→ara_söz arasıra→ara_sıra arkaplan→arka_plan artalan→art_alan ateşböceği→ateş_böceği atsineği→at_sineği atıksu→atık_su ayçekirdeği→ay_çekirdeği ayıbalığı→ayı_balığı
+azgelişmiş→az_gelişmiş azgelişmişlik→az_gelişmişlik açıköğretim→açık_öğretim balkabağı→bal_kabağı balmumu→bal_mumu baskıresim→baskı_resim başabaş→başa_baş başbaşa→baş_başa başkanvekili→başkan_vekili
+başörtüsü→baş_örtüsü besiyeri→besi_yeri beyazperde→beyaz_perde beçtavuğu→beç_tavuğu bilimkurgu→bilim_kurgu bilinçdışı→bilinç_dışı boyarmadde→boyar_madde boyunbağı→boyun_bağı buzdağı→buz_dağı
+böcekbilimci→böcek_bilimci dalgaboyu→dalga_boyu dalgıçkuşu→dalgıç_kuşu dayıoğlu→dayı_oğlu demiryolu→demir_yolu denizyolu→deniz_yolu devedikeni→deve_dikeni devekuşu→deve_kuşu devletlerarası→devletler_arası
+dilbilgisi→dil_bilgisi dilbilimci→dil_bilimci dindışı→din_dışı dişeti→diş_eti dişhekimi→diş_hekimi dişhekimliği→diş_hekimliği diştaşı→diş_taşı doğalgaz→doğal_gaz doğumgünü→doğum_günü
+dulavratotu→dulavrat_otu dölyatağı→döl_yatağı dışadönüklük→dışa_dönüklük dışavurum→dışa_vurum dışavurumcu→dışa_vurumcu dışavurumculuk→dışa_vurumculuk dışmerkezlik→dış_merkezlik elbirliği→el_birliği elele→el_ele
+etilalkol→etil_alkol etsuyu→et_suyu eşadlı→eş_adlı eşanlı→eş_anlı eşbaşkan→eş_başkan eşbiçimlilik→eş_biçimlilik eşcinsel→eş_cinsel eşcinsellik→eş_cinsellik eşdeğer→eş_değer
+eşdeğerlik→eş_değerlik eşeksenli→eş_eksenli eşgüdüm→eş_güdüm eşmerkezli→eş_merkezli eşzamanlı→eş_zamanlı fıstıkçamı→fıstık_çamı gazbeton→gaz_beton gazyağı→gaz_yağı geceyarısı→gece_yarısı
+gemiadamı→gemi_adamı geribesleme→geri_besleme geribildirim→geri_bildirim gökada→gök_ada gökbilimci→gök_bilimci göktaşı→gök_taşı gözbebeği→göz_bebeği gözbilimci→göz_bilimci gözkapağı→göz_kapağı
+güleryüz→güler_yüz güleryüzlü→güler_yüzlü günışığı→gün_ışığı haftasonu→hafta_sonu hamamböceği→hamam_böceği hammadde→ham_madde haremağası→harem_ağası havagazı→hava_gazı havayolu→hava_yolu
+hayalkırıklığı→hayal_kırıklığı ilkçağ→ilk_çağ ipekböceği→ipek_böceği iriyarı→iri_yarı iyiniyet→iyi_niyet iyiniyetli→iyi_niyetli izdüşümsel→iz_düşümsel izdüşümü→iz_düşümü içiçe→iç_içe
+içmesuyu→içme_suyu içsavaş→iç_savaş içtüzük→iç_tüzük işadamı→iş_adamı işbirlikli→iş_birlikli işbirlikçi→iş_birlikçi işbirliği→iş_birliği işbölümü→iş_bölümü işgücü→iş_gücü
+işgünü→iş_günü işkolu→iş_kolu işyeri→iş_yeri karadelik→kara_delik karapara→kara_para karayolu→kara_yolu karayosunu→kara_yosunu karbeyaz→kar_beyaz kayağantaş→kayağan_taş
+kayıtdışı→kayıt_dışı kiltaşı→kil_taşı kireçtaşı→kireç_taşı kişilerarası→kişiler_arası kumtaşı→kum_taşı kuruyemiş→kuru_yemiş kuşbakışı→kuş_bakışı köktendincilik→kökten_dincilik külrengi→kül_rengi
+kızböceği→kız_böceği kızkardeş→kız_kardeş lületaşı→lüle_taşı makaslıböcek→makaslı_böcek malvarlığı→mal_varlığı metinlerarasılık→metinler_arasılık mezartaşı→mezar_taşı muhabbetkuşu→muhabbet_kuşu mısırözü→mısır_özü
+okulöncesi→okul_öncesi olağandışı→olağan_dışı olağandışılık→olağan_dışılık ortadoğu→orta_doğu ortaçağ→orta_çağ oybirliği→oy_birliği oğulotu→oğul_otu parmakizi→parmak_izi peşpeşe→peş_peşe
+satınalma→satın_alma satınalmak→satın_almak satırbaşı→satır_başı saçmasapan→saçma_sapan sonek→son_ek sualtı→su_altı sulakalan→sulak_alan sözdizimi→söz_dizimi sözgelimi→söz_gelimi
+sözvarlığı→söz_varlığı sümüklüböcek→sümüklü_böcek süttozu→süt_tozu sıkıdenetim→sıkı_denetim sınırdışı→sınır_dışı sıradışı→sıra_dışı tamsayı→tam_sayı taşkömürü→taş_kömürü tekeşli→tek_eşli
+tektanrıcılık→tek_tanrıcılık toplumbilimci→toplum_bilimci uluorta→ulu_orta usavurma→usa_vurma veritabanı→veri_tabanı yabanmersini→yaban_mersini yakantop→yakan_top yakındoğu→yakın_doğu yalınkat→yalın_kat
+yanyana→yan_yana yanıbaşı→yanı_başı yaprakbiti→yaprak_biti yaprakdökümü→yaprak_dökümü yapıtaşı→yapı_taşı yarıiletken→yarı_iletken yarıkurak→yarı_kurak yarımküre→yarım_küre yasadışı→yasa_dışı
+yeniyetme→yeni_yetme yeniçağ→yeni_çağ yerbilimsel→yer_bilimsel yerdeğiştirme→yer_değiştirme yerfıstığı→yer_fıstığı yerkabuğu→yer_kabuğu yerçekimi→yer_çekimi yoğurtotu→yoğurt_otu yurtdışı→yurt_dışı
+yurtiçi→yurt_içi yüzyüze→yüz_yüze yüzölçümü→yüz_ölçümü yıldönümü→yıl_dönümü zamanaşımı→zaman_aşımı çakıltaşı→çakıl_taşı çevrimdışı→çevrim_dışı çevrimiçi→çevrim_içi çokanlamlılık→çok_anlamlılık
+çokluortam→çoklu_ortam çoksesli→çok_sesli çoktanrıcılık→çok_tanrıcılık çokuluslu→çok_uluslu çörekotu→çörek_otu ökseotu→ökse_otu önad→ön_ad önalım→ön_alım önbilgi→ön_bilgi
+önbüro→ön_büro önek→ön_ek önizleme→ön_izleme önkol→ön_kol önkoşul→ön_koşul önlisans→ön_lisans önsöz→ön_söz önyargı→ön_yargı önyargılı→ön_yargılı
+özdenetim→öz_denetim özdirenç→öz_direnç özeleştiri→öz_eleştiri özgeçmiş→öz_geçmiş özgüven→öz_güven özkaynak→öz_kaynak özsaygı→öz_saygı özyönetim→öz_yönetim ülkelerarası→ülkeler_arası
+üniversitelerarası→üniversiteler_arası üstsınıf→üst_sınıf üstüste→üst_üste şehirlerarası→şehirler_arası

@@ -1,0 +1,61 @@
+"""Elle okunmuş eleme kararları (Claude, 26 Aralık 2026). Biçim uyuyor, köken tutmuyor: `üzüm` ≠ `üz-` + `-(I)m`."""
+import yol
+def p(s): return set(s.split())
+# ek → yalnız ses olarak uyan sözcükler (tabanı ne olursa olsun reddedilir)
+YOK={
+'(I)m':p('adam aksam alkım asım ağnam bom cem cızlam dem esim ilim im kayıtım kom onum salkım sağlam susam sırım ulum umum üzüm yetim elem kakım kasım kısım'),
+'GI':p('eski kargı kaygı süngü polargı küskü ezgi dingi'),
+'(I)k':p('ahlak anık arak atak azık aşık bok dek dalak dazlak bilek enek erik esik evlek eşik gedik gülük gırtlak ilik incik karık kasık kaşık kok koruk kovuk manyak melek oluk porsuk sağlak sırık sık sulak susak taylak yarak yazık yek yüzük yıldırak çelik çilek çiğnek özek üveyik ışılak duşak bezik dişlek eslek kıkırdak güdük'),
+'(I)t':p('ahlat bilet bot bulut ciklet cet donut it kanat karat kasıt kayıt kot manyat verit yanıt ırgat özet ayıt ağıt onat'),
+'I':p('dikili dizili gömülü kurulu bükülü yamalı sokulu sili ayı azı ağı aşı deli deri geri gidi ini iri içeri kapı karı katı koyu koçu kuru kıyı salı sarı seri ski yağı yedi yeni yortu sini seki çalı çiti düğü tütü töskürü edi ötürü biti yarı arı'),
+'(y)Iş':p('alkış değiş iriş karış kayış kuruş yarış'),
+'(A)k':p('ahlak allak arak ayak banak basak bayak bilek bok cavlak dalak dazlak dek emek enek erik eserek eşek evlek gerek gerilek giderek gırtlak incik inek kazak kaşık kepek kocalak kok kokak koruk koçak kurak kıkırdak kızak manyak melek porsuk salak sağlak sinek siyek sokak susak sık sırık taylak taşak varak yanak yapak yarak yek yelek yolak yumak çapak çelek çilek çorak özek üşek şişek çiğnek ışılak yıldırak eslek duşak sulak dişlek cumbalak'),
+'ad-(I)n':p('aklan aksan alın artın ayın batın belen bezen burun buyurun bürün dalan derin değin dilinin diren düşün emin eğin in irin için kalın kapan kaplan kargın karın kayın koklan korun koyun koşun oyun salkın satın serin sırtlan sığın tepkin tozan ulan yakın yalan yaman yarın yelin yen çıkın ören özen benzen'),
+'çatı-(I)n':p('dokunmak düşünmek erinmek inmek konmak sınmak yenmek özenmek karınmak kalınmak aylanmak'),
+'(A)ç':p('anaç ağaç hamlaç iç kakaç kakıç koç kıraç saraç skeç yamaç kayaç öveç'),
+'(I)nç':p('dinç inç konç kakınç'),
+'(I)ntI':p('inti irinti kakıntı karıntı'),
+'GAn':p('kurgan yorgan yengen'),
+'GIn':p('dizgin kuskun kargın'),
+'GA':p('dalga karga sikke yenge yorga taranga'),
+'mAn':p('ataman batman değirmen dikmen germen gedmen karaman sekmen sarman umman'),
+'(A)nAk':p('bakanak inek kepenek çağanak'),
+'Am':p('bakam göğem item koşam kıyam salam susam verem çekem'),
+'GAç':p('yengeç kapkaç gelgeç'),'GIç':p('sorguç angıç'),'(I)v':p('dev kov'),
+'(A)y':p('direy alay boy kalay koy kıray saray'),'DI':p('beledi yedi'),
+'çatı-(I)l':p('delmek dizelmek ilmek kocalmak tırılmak yanılmak dağılmak yamalmak'),
+'(I)ş':p('andırışmak koşmak deşmek yakışmak uluşmak bitişmek soğuşmak'),
+'DIr':p('kaldırmak'),
+'t':p('itmek eğitmek fıkratmak sırıtmak somurtmak yutmak yetmek seyretmek kayıtmak kırıtmak çiletmek'),
+'(I)r':p('anırmak ayırmak belermek buyurmak dermek değirmek esirmek eğirmek irmek kanırmak kayırmak onarmak soğurmak tozarmak yermek yumurmak çağırmak'),
+'(A)r2':p('ağarmak bozarmak esermek içermek kızarmak sararmak tozarmak uyarmak yakarmak pusarmak göçermek çalarmak ölçermek'),
+'CI':p('bunaltıcı acı ahçı apacı bucu feci hacı inci itici keleci kovcu sakçı sancı zenci öcü ürpertici şeci'),
+'lAn':p('aylanmak dinlenmek sallanmak çullanmak mutlanmak'),
+'lA':p('agulamak alalamak ağlamak beklemek belemek bellemek bocalamak bozlamak bulamak dinlemek dolamak elemek eylemek inilemek inlemek ovalamak sallamak sağlamak ulamak yalamak çağlamak haylamak taylamak taslamak vaklamak zağlamak tasarlamak kavlamak'),
+'lI':p('asılı basılı çakılı çevrili çizili dikili dizili ekili gömülü kapalı kurulu örtülü örülü sarılı sayılı serili takılı yazılı yığılı bükülü gerili oyulu kazılı serpili havlı rahatlı değişikli andavallı beli belli celi deli dolu elli halı kurulu saklı sili ulu veli ölü bezeli'),
+'lIk':p('belik bellik büklük elik ellik helik höllük kalabalık keklik kelik melik oluk silik sülük temlik torluk çelik çulluk çığlık pulluk üstelik kıllık'),
+'sAl':p('futsal kesel mesel misel piksel baysal'),
+'lAş':p('yaklaşmak yulaşmak üleşmek'),'lAştIr':p('dolaştırmak eleştirmek'),'sIz':p('hırsız'),'mA':p('koma'),
+'CA':p('gelince ece gece hece ince uca amca anca belce bilekçe boyunca bunca derece karaca karınca kanca kepçe kurca lehçe paraca sivilce sıraca çekmece aldatmaca boğmaca kesmece dürmece uydurmaca güvence kelepçe dince'),
+'CIk':p('agucuk alacık cimcik daracık emcik incik kancık kolaycacık sucuk çecik gelincik'),
+'CIl':p('sicil tecil sürücül'),'DAş':p('gardaş çardaş adaş'),
+'sA':p('aksamak boğasamak ersemek kapsamak tavsamak uğursamak yelsemek tekesemek yeğnisemek'),
+'(I)msA':p('büyümsemek gücümsemek gülümsemek duyumsamak ayrımsamak'),
+'nCA':p('akça anca beğence boca bozca bunca dince düzce gelince ince kanca karaca karınca kepçe koca kopça kurca yonca'),
+'(y)AcAk':p('ekecek salacak'),'mACA':p('imece atmaca'),'mIş':p('yemiş yetmiş'),
+'eylem-sAl':p('baysal soysal'),'(y)AsI':p('boğası burası ivesi'),'tay':p('detay'),'gil':p('dingil şergil'),'zede':p('rezede'),
+}
+# kapalı ya da çok gürültülü ekler: yalnız bu listedekiler (köken kaydı olanlar ayrıca girer)
+YALNIZ={
+'sıfat-(I)l':p('ardıl bağıl dördül gizil görgül ısıl özgül yabanıl yıldızıl'),
+'(A)l':p('genzel önel öznel törel türel üstel yanal siyasal tözel düşüncel dönencel kültürel sektörel hormonal ekvatoral paradoksal konjonktürel strüktürel natürel normal sendikal enfrastrüktürel'),
+'(X)r':p('açar akar benzer döner geçer göçer görünür kayar okur olur sever tutar uçar uyur yeter yüzer çalar çeker çizer tersinir bağdaşır yaraşır eder duyar batar'),
+'(y)An':p('anımsatan bileşen büken bütünleyen dolaşan eriten geren kıran koparan tamlayan tekrarlayan çarpan çağlayan çelen emen geçen gelen uyuyan uzgören yükselen varan kapan ışıldayan'),
+'eylem-A':p('benzemek boşamak harcamak yaşamak tünemek'),
+'eylem-(A)l':p('alçalmak azalmak eksilmek gencelmek küçülmek kısalmak sağalmak sertelmek seyrelmek sivrilmek ufalmak yoğalmak yumrulmak yükselmek şenelmek kocalmak'),
+'(A)r':p('bozarmak başarmak'),'mAk':set(),'(I)lI':p('asılı basılı çakılı çevrili çizili dikili dizili ekili gömülü kapalı kurulu örtülü örülü sarılı sayılı serili takılı yazılı yığılı bükülü gerili katılı oyulu yapıştırılı asılı kazılı serpili'),'ki':p('beriki deminki'),'sI':p('billursu buğdaysı camsı mantarsı ağsı'),'DA':set(),
+}
+# birden çok taban uyunca seçilmeyecek taban
+TABAN_YOK={('kazım','kazı-'),('taşım','taş-'),('sorum','soru-'),('erinç','er-'),('erinç','eri-'),('özenç','öze-'),('edinç','et-'),('edinti','et-'),('özenti','öze-'),('dolam','dol-'),('donam','don-'),('düzem','düz-'),('onam','on-'),('dolay','dol-'),('konak','ko-'),('yunak','yu-'),('kurut','kur-'),
+ ('kurutmak','kur-'),('sürütmek','sür-'),('eritmek','er-'),('cıvıtmak','cıv-'),('taşırmak','taşı-'),('üşürmek','üşü-'),('erişmek','eri-'),('karışmak','karı-'),('soruşmak','soru-'),('kakışmak','kakı-'),('kurulmak','kuru-'),('sürülmek','sürü-'),('taşınmak','taş-'),('kavraç','kavur-'),('azıcık','azı'),
+ ('bardacık','barda'),('azımsamak','azı'),('çoğumsamak','çoğu'),('siyasal','siya'),('kılık','kılı-'),('bürük','bür-')}

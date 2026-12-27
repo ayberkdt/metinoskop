@@ -350,7 +350,7 @@ Karar: etiketi sil, cümleyi içeriğiyle kur. Etiket bir ayrımı duyuruyorsa a
 
 **Sonra**
 
-> Önbellek sık okunan veriyi saklar; tampon ise veriyi iki bileşen arasında aktarırken yalnızca geçici olarak tutar.
+> Önbellek sık okunan veriyi saklar; tampon ise veriyi iki bileşen arasında aktarırken geçici olarak tutar.
 
 İlk iki cümle bilgi taşımıyordu: biri ayrımın varlığını duyuruyor, öteki ayrımı imgeyle anıyordu. Üçüncüsü ayrımın kendisiydi.
 

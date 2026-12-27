@@ -1,0 +1,1 @@
+Uydu görüntülerinden uzaktan algılama yöntemleriyle ekili alan çıkarıldı. Model eğitim verisinde aşırı öğrenme (overfitting) göstermedi, test kümesinde 0,91 doğruluk verdi. Geçerleme (validation) için 2023 sezonunun görüntüleri kullanıldı.

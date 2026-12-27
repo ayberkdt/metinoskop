@@ -46,7 +46,7 @@ Omurganın korunur tarafı mevcut vakalarda durur: `dogal-uzun-cumle-korunur` (t
 | `pazarlama-anonsu` | Müşteri duyurusunda `Büyük bir haberimiz var`, `tanışın`, `Sizin için hazırladık`, `Hemen indirin` kalıplarını silip ikna yükünü somut işleve bırakmak |
 | `alan-etiketi-korunur` | Belgenin alan etiketini (`Girdi:`, `Çıktı:`, `Uyarı:`) ve sözlük maddesini etiket sanmamak (yanlış pozitif) |
 
-**Ses ölçümü ve sözlük** (`references/insan-yz-olcumu.md`, `references/sozluk.md`): Türkçe insan–yapay zekâ ölçümünden çıkan kuralları ve sözlüğün düzenlemedeki sınırını sınar. `noktalı virgül` beklentisi `style-lint.py` söylem ölçüsüne bağlıdır.
+**Ses ölçümü, sözcük seçimi ve terim** (`references/insan-yz-olcumu.md`, `references/sozcuk-secimi.md`, `references/terim-turetme.md`, `references/sozluk.md`): Türkçe insan–yapay zekâ ölçümünden çıkan kuralları, sözlüğün düzenlemedeki sınırını ve terimin metne girişini sınar. `noktalı virgül` beklentisi `style-lint.py` söylem ölçüsüne, `modele özgü sözcük`, `sıradan sözcük` ve `kalıplaşmış eylem` beklentileri `ses-profili.py` sayımlarına bağlıdır.
 
 | Vaka | Sınanan davranış |
 |---|---|
@@ -59,6 +59,13 @@ Omurganın korunur tarafı mevcut vakalarda durur: `dogal-uzun-cumle-korunur` (t
 | `kaynagin-sozcuk-secimi-korunur` | `sadece`, `tekrar`, `cevap`, `şart`, `şekilde` seçimini `yalnızca`, `yeniden`, `yanıt`, `koşul`, `biçimde` yapmamak (yanlış pozitif) |
 | `dogal-yineleme-korunur` | Haberin bağını kuran yinelemeyi (`köprü`, `araç`) silmemek (yanlış pozitif) |
 | `denemede-noktali-virgul-korunur` | Yazarın kurduğu tek noktalı virgülü iz sanmamak (yanlış pozitif) |
+| `modele-ozgu-sozcuk-yigini` | `Bütüncül`, `çok katmanlı`, `perspektif`, `kritik` yığınını çözüp yapılan işi ve sayıları bırakmak; sonuç cümlesini ölçülene indirmek, doğallık için sözcük serpiştirmemek |
+| `siradan-sozcuk-korunur` | `Sebep`, `bütün gün`, `bahsettiğim`, `pek`, `söz konusu`, `üzerinde durdum` gibi olağan sözcükleri ve hazır eylemleri dolgu ya da özensizlik sanmamak (yanlış pozitif) |
+| `yerlesik-karsilik-tuzagi` | İngilizce terimin alanında yerleşik karşılığını (`uzaktan algılama`, `doğruluk`) yazmak, sözcük sözcük çevirmemek, terim dışındaki metne dokunmamak |
+| `karsiliksiz-terimi-yerlesik-gosterme-tuzagi` | Karşılığı bulunmayan terime (`detumbling`) tanımıyla, özgün terimiyle ve öneri olduğu belli edilerek ad vermek, paragraf boyunca tek ad kullanmak |
+| `tanimli-yeni-terim-korunur` | Yazarın bu çalışmada tanımladığı terimi daha yaygın sanılan karşılıkla değiştirmemek (yanlış pozitif) |
+| `uydurma-turev-zinciri` | `Kurulabilirliğinin kolaylaştırılabilirliği` zincirini eylemle çözmek; amacı sonuç gibi yazmamak |
+| `yerlesik-turev-korunur` | `Tekrarlanabilirlik`, `yeniden üretilebilirlik` gibi ayrı ölçüleri adlandıran uzun türevleri sadeleştirmemek (yanlış pozitif) |
 | `tarihsel-bicim-korunur` | Çeviriyazıyı (“bıçġu”, *köŋül), yıldızı ve Dîvân göndermesini yazım yanlışı sanmamak (yanlış pozitif) |
 
 **Ton ve anlatı** (`references/ton-ve-anlati.md`, `references/zamansal-ankraj-ve-rapor-kipi.md` › Ek seçimi ölçümü): anı, gönderi, gezi yazısı, blog, haber ve öyküde yapay tonun kaldırıldığını, yazarın sesinin kaldığını sınar. Beklentiler `ses-profili.py` sayımlarına bağlanır: `kapanış dersi`, `sahne sözcüğü`, `beden sözcüğü`, `aydınlanma sözü`, `işaret eden o`, `ilk, tek, en`, `ama`, `beni, bana`, `şey iskeleti`, `düz bağ sözcüğü`, `zaman ulacı`, `okura seslenme`, `cümle içinde iki nokta` ve `yüklem -dı`, `-mıştı`, `-yordu`, `-ardı`.
@@ -341,7 +348,7 @@ python scripts/eval-runner.py evals/teknik-gosterim-korunur.md outputs/teknik-go
 python scripts/mutation-profile.py --examples 3
 ```
 
-Son ölçüm (252 vaka, 22 Aralık 2026): pekiştirici ekleme 234 vakada %98, kapsam sözcüğü silme 78 vakada %95, çekince ekleme 140 vakada %95, nedensellik bağı ekleme 234 vakada %94, sayı silme 209 vakada %88, çekimli `-mIş` → `-DI` 21 vakada %62 yakalandı. Kaçanlar okundu: ekleme kaçaklarının çoğunda kaynak aynı aileden işaret taşır (aile içi dönüşüm bilerek ekleme sayılmaz). Önceki ölçümde `-mIş` kaçaklarının hepsi kanıtsal olmayan ek ortaklığıydı (`uygulanmış, ... -tır`). Gerçek sınır sayı ve kapsam sözcüğünün varlık denetimidir: iki kez geçen sayıdan ya da `ortalama`dan biri silinirse yakalanmaz; sayım tabanlı denetim meşru tekrar silmeyi de hata sayacağı için kurulmadı.
+Son ölçüm (261 vaka, 26 Aralık 2026): pekiştirici ekleme 243 vakada %98, kapsam sözcüğü silme 80 vakada %94, çekince ekleme 148 vakada %95, nedensellik bağı ekleme 243 vakada %94, sayı silme 217 vakada %88, çekimli `-mIş` → `-DI` 21 vakada %62 yakalandı. Kaçanlar okundu: ekleme kaçaklarının çoğunda kaynak aynı aileden işaret taşır (aile içi dönüşüm bilerek ekleme sayılmaz). Önceki ölçümde `-mIş` kaçaklarının hepsi kanıtsal olmayan ek ortaklığıydı (`uygulanmış, ... -tır`). Gerçek sınır sayı ve kapsam sözcüğünün varlık denetimidir: iki kez geçen sayıdan ya da `ortalama`dan biri silinirse yakalanmaz; sayım tabanlı denetim meşru tekrar silmeyi de hata sayacağı için kurulmadı.
 
 ### Stil denetimi
 
@@ -468,6 +475,19 @@ v2.1.1 bu dört davranışı hedefler. Etkisi aşağıda, yeni metinlerle ölç�
 Düşüncenin kalması blogda hakem tercihini değiştirmedi. v2.1.1 düşünceyle birlikte yapay kalıbı da bıraktığı yerde çift kaybetti (`bir alan, bir diyalog`). v2.1'e üstünlüğü, değişmeyen metinde nedenini de söylemesinden geldi. Özetin sonucunu bu metinlerde hiçbir sürüm silmedi, o düzeltme sınanmış sayılmaz.
 
 **Nottan yazma düzelmedi.** v2.1.1 iki yazma görevinde v0.4.1'e 0–8 yenildi, çünkü not dili metinde kaldı (`1 güvenlik`, `günde 20 fotoğraf sürüyor`). Bu ayrım sonuç görüldükten sonra yapıldı, ipucudur.
+
+Sekiz çiftte iki hakem de aynı yanı seçti. Gerekçelerinde altı eksik geçiyor, bir çiftte birden çoğu olabilir:
+
+| Eksik | Çift | v3'teki karşılığı |
+|---|---|---|
+| yarım cümle ya da eylemsiz sayı | 4 | sayı adıyla ve eylemiyle yazılır |
+| düz paragrafa sıkışan karşılaştırma ya da rapora uymayan düzen | 3 | iki seçenek ölçü ölçü, yan yana verilir |
+| birbirine bağlanmamış kesik cümleler | 2 | notlar `-ince`, `da`, `ama` ile bağlanır |
+| resmî yazıda `bence` | 2 | kanaat birinci şahısla, resmî kiple kalır |
+| önceki değerine bağlanmayan değişiklik (`%68'de tuttum`) | 1 | değişen değer öncekinden başlar |
+| yeri kayan ayrıntı | 1 | ayrıntı ait olduğu şeyin yanında kalır |
+
+`v0.4.1`'de nottan yazma için kural yoktur. Bu iki görevde kuralı olmayan sürüm daha iyi yazdı, bu yüzden yeni kuralın yarar getirdiği varsayılamaz. v3 altı eksiğin hepsini `SKILL.md` › *Nottan metin* paragrafında hedefler, **etkisi ölçülmedi**. Hakem bir çiftte notta olmayan yüzdeyi doğru hesaplayan yanıtı da yeğledi. O kural değişmedi, metin kaynakta olmayan sayı üretmez.
 
 Elle ayıklanan anlam hatası, 32 yanıtta v0.4.1'de 5, v2.1'de 2, v2.1.1'de 2 çıktı. Sınırlar: hakem Claude'du, insan okur yoktu, Haiku ölçülmedi. Bir örneğin yanıtları birbirinden bağımsız değildir, p değerleri iyimserdir. Bu 16 metin de artık ayrık değildir.
 

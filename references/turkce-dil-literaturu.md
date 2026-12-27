@@ -82,6 +82,7 @@ Veritabanı kural kitabı değildir. Bir bulgu Metinoskop kuralına ancak ilgili
 - [İlgeçler ve kabuk adlar](#ilgeçler-ve-kabuk-adlar)
 - [Kayıt ve tür değişkenliği](#kayıt-ve-tür-değişkenliği)
 - [Teknik yazım, terim ve kullanım metinleri](#teknik-yazım-terim-ve-kullanım-metinleri)
+- [Terim oluşturma ve yapım ekinin işlekliği](#terim-oluşturma-ve-yapım-ekinin-işlekliği)
 - [Yabancı terim, kısaltma ve kod değiştirme](#yabancı-terim-kısaltma-ve-kod-değiştirme)
 - [Depo ölçümü: özgün ve çevrilmiş ağaç bankaları](#depo-ölçümü-özgün-ve-çevrilmiş-ağaç-bankaları)
 - [Sözlük ve tarihsel söz varlığı](#sözlük-ve-tarihsel-söz-varlığı)
@@ -736,6 +737,14 @@ Türk markalarının ev aleti kılavuzlarında emir, gereklilik ve olasılık ki
 
 **Metinoskop'a etkisi.** Kılavuz ve talimatta emir kipi, uyarıdaki gereklilik, edilgen ve eksilti tür normudur; zorunlu bilgi ögeleri (güvenlik, kullanım, bakım) silinmez ya da birleştirilmez (`kenar-turler.md` › Arayüz, yerelleştirme ve kullanım kılavuzu). Terim uyumu akıcılıktan ayrı bir ölçüttür: doğallaştırma için sözlükteki ya da kurumun terim bankasındaki karşılık eş anlamlıyla değiştirilmez (`netlik-omurgasi.md` › Bir terim, bir anlam). STE100'den yalnız yazım ilkelerinin alınması, Türkçe kontrollü dil kanıtı olmadığı için doğrudur. Okunabilirlik formülleri düzenleme kararı vermez; hasta metni ile uzman metni (kullanma talimatı ile kısa ürün bilgisi) ayrı okur değişkeleridir ve biri ötekinin düzeyine indirilmez.
 
+## Terim oluşturma ve yapım ekinin işlekliği
+
+Kayıtlar: `karaman-2009-terim-olusturma`, `sas-2020-bilisim-terim`, `zulfikar-1991`, `yazici-2019-terim-olusturma`, `erdem-2016`, `ay-2019-turetkenlik`, `yildiz-2014-tez-derlemi`.
+
+Terim oluşturma bilinçli ve kurala bağlı bir etkinliktir, dil içi ve çeviri odaklı yolları vardır (Karaman 2009), olağan sözcük yapımından ayrılır (Yazıcı 2019). Bilişimde yeni sözcük az türetilmiştir: 4.366 terimin %78,6'sı yalnız anlam aktarmasıyla, %0,5'i yalnız türetmeyle kurulmuştur (Şaş 2020). Bir ekin bugün işleyip işlemediğini türetilmiş sözcük sayısından çok tek kullanımlık yeni türetmeler gösterir (Erdem 2016). Zülfikar'ın (1991) kitabı alanın temel kaynağıdır, içeriği özetlenmedi.
+
+**Metinoskop'a etkisi.** `terim-turetme.md` bu sırayı izler: var olan sözcüğe anlam yükleme, tamlama, türetme, alıntı. Ek dizinindeki işleklik sütunu Erdem'in ölçütüne yakındır: ekin hiçbir sözlükte bulunmayan kaç sözcük kurduğu 40 milyon sözcüklük derlemde sayıldı. Terim tablosu Yıldız, Tantuğ ve Diri'nin koşut tez derleminden ve DergiPark anahtar sözcüklerinden gelir ([`sozluk/README.md`](../sozluk/README.md#terim-tablosu-nasıl-kuruldu)).
+
 ## Yabancı terim, kısaltma ve kod değiştirme
 
 Kayıtlar: `aslan-2004-tip-kisaltma`, `bicak-yakinci-aslan-2005`, `dogan-aslan-yakinci-2025`, `sahin-2022-komut-satiri`, `uysal-2014-akademide-ingilizce`, `sevinc-2019-tip-dili`, `sevinc-karacagil-2009`, `cankur-2002-tip-egitiminde-dil-1`, `cankur-2002-tip-egitiminde-dil-2`, `kavakli-2003-latince-terminoloji`, `cikmaz-mesut-2008`, `benzer-2011-tanitmalik`, `koprulu-2017-prospektus`, `arslan-durukan-2019`, `ozay-kose-gul-2016`, `saglam-2002-anglisizm`, `yirmibesoglu-eryigit-2018`, `tok-2019-uluslararasi-kisaltma`, `balyemez-2012-kilavuz-kisaltma`, `atasoy-2023-imla`, `karaca-2019-kisaltma-yapma`, `kemiksiz-2017-kisaltma-bilgisi`.
@@ -880,7 +889,6 @@ Literatürden çıkan ama henüz Metinoskop kuralı olmayan öneriler. Her biri 
 | Aday | Dayanak | Gereken vaka | Risk |
 |---|---|---|---|
 | Gold'larda `bir`, zarf-fiil ve söylem belirleyicisinin özgün Türkçe tabanının altına inmesini aşırı düzeltme olarak incele | deponun ölçümü: `bir` gold'larda 100 sözcükte 0,82, özgün kümelerde 1,79–3,44; zarf-fiil 59'a karşı 106–190 ([Depo ölçümü](#depo-ölçümü-özgün-ve-çevrilmiş-ağaç-bankaları)) | `bir`i ve zarf-fiili silen gold'ların model çıktısıyla yeniden denetimi; korunur: sayı, belirsizlik ve söyleme giren öge olarak `bir`, yüklem önü zarf-fiil | tanımlık kalkısı ve kuyruk düzeltmesini geri almak |
-| Nottan yazarken not dilini tam cümleye çevir, resmî raporda kişisel kanıyı rapora uygun kiple ver | v2.1.1 ölçümünün sonucu: nottan rapor ve blogda v0.4.1'e 0–8 ([evals/README.md](../evals/README.md#v211-ve-yinelenen-ölçüm)) | dönüşüm: `1 güvenlik`, `günde 20 fotoğraf sürüyor` gibi yarım kalan notlar; önceki 24 görevde geçmeyen metinlerle kör A/B | notta olmayan bağın ya da kesinliğin eklenmesi, yazarın `bence`sinin öznesiz kalması |
 | `-DIysA` → `-sAydI` (ve `-mAlI` → `-mAlIydI`) dönüşümünü kaynakta olmayan karşıolgusal sezdirim eklemesi olarak denetle | `soykan-2021-tez`, `denizer-2023` | dönüşüm: `tamamlandıysa` → `tamamlansaydı`; korunur: kaynaktaki karşıolgusal koşul | `-sAydI`'nın dilek ve kibarlık okumaları; geniş yüklem örüntüsü yanlış pozitif üretebilir |
 | `-DIr` eklenmesini ya da silinmesini kanıt statüsü değişikliği olarak denetle | `erguvanli-taylan-2018`, `sansa-tura-1986`, `ozdemir-2023-dir`, `demir-2007-tanim-cumleleri` (tanım cümlesinin kurucu ögesi), `ozezen-2010-dir` (pekiştirme-olasılık), `baydar-2012-dir` (pekiştirme, kesinlik, olasılık), `aykurt-buchwalter-2026` (kesinlik ya da belirsizlik) | dönüşüm: tanım cümlesinde `-DIr` silen düzenleme; korunur: `-mAktAdIr` sadeleştirmesi | kaynaklar `-DIr`'ın anlamında ayrışıyor (kesinlik ya da varsayım); etkinin yönü adlandırılamadığı için aday tek yönlü pekiştirici ya da çekince ailesine bağlanamaz, yalnız işaretlenebilir; `yıllardır`, `çoktandır` gibi zaman zarflarındaki `-DIr` yüklemleştirmez (Torun 2006) ve biçimsel sayımda yanlış pozitif üretir; `-mAktAdIr` sadeleştirmesini yanlış alarm sayma |
 | Cansız öznenin yüklemden sonra geldiği devrik cümlede sayı uyumu | `uygun-felser-2023` | dönüşüm ve korunur vakası | konuma bağlı uyum yargısı belirsiz |

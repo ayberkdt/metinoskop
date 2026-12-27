@@ -6,6 +6,40 @@ Bir raporu insanileştirmek onu konuşma diline çevirmek, edebîleştirmek veya
 
 Bu rehberi rapor, inceleme notu, durum değerlendirmesi, araştırma özeti, yönetici özeti veya bulgu–öneri belgesi düzenlerken kullan. Kaynakta bulunmayan bilgiyle boşluk doldurma.
 
+## Nottan rapor
+
+Kullanıcı not verip rapor, bilgilendirme yazısı ya da durum notu istediğinde metni sen kurarsın. Notun yarım bıraktığı cümle raporda da yarım görünür.
+
+1. **Cümleyi tamamla.** Sayı adıyla ve eylemiyle, tarih olayıyla yazılır: `karar 8 Mart` → `Karar 8 Mart'ta verilecek`.
+2. **Karşılaştırmayı göster.** İki seçenek birkaç ölçüde karşılaştırılıyorsa her ölçüye bir madde ver, iki değeri yan yana yaz. Tek ölçü için cümle yeter. Karşılaştırma dışındaki notlar düzyazıda kalır.
+3. **Sayıyı toplamıyla yaz.** `90 fidandan 7'si` iki grubu karşılaştırılabilir kılar. Notta olmayan yüzdeyi hesaplama.
+4. **Belirsizliği yerinde bırak.** Nedeni bilinmeyen aksama kendi maddesinde ya da cümlesinde `belli değil` der, başka soruna karışmaz.
+5. **Kanaati resmî kiple ver.** `Bence erken` → `Erken olduğunu düşünüyorum`. Kişi kalır, söz yazının diline uyar. Öznesiz edilgen kanaatin sahibini siler.
+
+**Not**
+
+> - yeni yemek firması, 4 hafta deneme, yalnız merkez bina
+> - kişi başı 142 TL, eskisi 128
+> - öğle kuyruğu 6 dk, eskisi 15
+> - şikâyet 11, eski firmada aynı ay 19
+> - 2 gün yemek geç geldi, trafik mi mutfak mı belli değil
+> - bence fiyat farkına değer
+> - teklif 1 Mart'a kadar geçerli
+
+**Rapor**
+
+> Konu: Yeni yemek firması denemesi
+>
+> Yeni yemek firmasını merkez binada 4 hafta denedik.
+>
+> - Kişi başı ücret: 142 TL, eski firmada 128 TL
+> - Öğle kuyruğu: 6 dakika, eski firmada 15 dakika
+> - Şikâyet: 11, eski firmada aynı ay 19
+>
+> Yemek 2 gün geç geldi, gecikmenin trafikten mi mutfaktan mı kaynaklandığı belli değil. Yeni firmanın fiyat farkına değdiğini düşünüyorum. Teklif 1 Mart'a kadar geçerli.
+
+Kısa rapora notta olmayan öneri, özet ya da sonuç bölümü eklenmez. Anı ve blog için aynı iş: [Yazma kipi](ton-ve-anlati.md#yazma-kipi-nottan-anlatıya). Eval: `yazma-kipi-notlardan-rapor`, `yazma-kipi-iki-secenek-raporu`, `not-dilini-tasima-tuzagi`.
+
 ## Önce raporun haritasını çıkar
 
 Her başlık ve paragrafın baskın işlevini sessizce belirle:

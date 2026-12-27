@@ -68,7 +68,7 @@ Anı, kişisel blog, gezi yazısı, olay anlatan gönderi ve konuşma metni. Öl
 5. **Cümle.** Her cümleyi açan `-DIğIndA`, her olayı döndüren `ama`, her adımı büyüten `ilk`, `tek`, `en` seyrekleşir. Özne eşya ya da olaysa anlatıcı özneye döner (`Tuşların sesi beni şaşırttı` → `Tuşların sesine şaşırdım`).
 6. **Ses.** Ad, tarih, fiyat, ara söz, gülücük, yarım şaka ve düz yargı kalır. Yazarın `ancak`, `ile`, `olarak`, `çok`, `yani` sözcükleri de kalır, daha samimi ya da daha akıcı sanılan karşılığına çevrilmez ([Sarıldığı ve bıraktığı sözler](ton-ve-anlati.md#sarıldığı-ve-bıraktığı-sözler)). Metne samimiyet sözcüğü (`yani`, `işte`, `valla`) eklenmez.
 
-Yazma kipinde malzeme kullanıcının notudur. Notta olmayan hava, duygu, tanık ve ders yazılmaz, notun kısaltması cümleye tamamlanır, not nerede bitiyorsa metin orada biter ([Yazma kipi](ton-ve-anlati.md#yazma-kipi-nottan-anlatıya)). Eval: `ozdeyis-gider-dusunce-kalir`, `tek-basina-iz-korunur`, `kapanis-dersi-ve-genelleme`, `dekor-ve-nostaljik-o`, `bedene-yazilmis-duygu-yigini`, `notlardan-ani-yazma-tuzagi`, `esya-ozne-ve-sey-iskeleti`, `ani-ara-soz-ve-yargi-korunur`, `samimi-yazida-bag-sozcugu-korunur`.
+Yazma kipinde malzeme kullanıcının notudur. Notta olmayan hava, duygu, tanık ve ders yazılmaz, notun kısaltması cümleye tamamlanır, not nerede bitiyorsa metin orada biter ([Yazma kipi](ton-ve-anlati.md#yazma-kipi-nottan-anlatıya)). Eval: `ozdeyis-gider-dusunce-kalir`, `tek-basina-iz-korunur`, `kapanis-dersi-ve-genelleme`, `dekor-ve-nostaljik-o`, `bedene-yazilmis-duygu-yigini`, `notlardan-ani-yazma-tuzagi`, `yazma-kipi-nottan-blog`, `esya-ozne-ve-sey-iskeleti`, `ani-ara-soz-ve-yargi-korunur`, `samimi-yazida-bag-sozcugu-korunur`.
 
 ## Eleştiri ve tanıtım yazısı
 

@@ -1,0 +1,58 @@
+id,konum,anlam,yollar,uyari,rx,alinti,tr
+"-able, -ible",son,"yapılabilir, -e elverişli","eylem + `-(y)Abilir`; geçişliyse edilgen taban: `oku-n-abilir`; yerleşmişse `-GAn`, `-lI`","olumsuzunda `-(y)AmAz` ya da `-mAz` doğaldır: `durdurulamaz`, `değişmez`",(able|ible)$,abl$,[ae]bilir$|[ae]m[ae]z$|m[ae]z$|k[ae]n$|g[ae]n$|l[ıiuü]$
+"-ability, -ibility",son,"yapılabilme özelliği, derecesi",`-(y)Abilirlik`; `-GAnlIk`; `-lIlIk`; `X-(y)A elverişlilik`,"ölçülebilir bir büyüklükse `-lIk` türevi, hukukta `elverişlilik` yerleşiktir",(ability|ibility)$,(ite|tibilite)$,l[ıiuü]k$
+"-ity, -ness, -hood, -ship",son,"nitelik, durum","`-lIk`: `kararlı-lık`, `iletken-lik`, `çocuk-luk`","sıfattan özellik adı, addan durum ya da ilişki adı çıkar",(ity|ness|hood|ship)$,(ite|te)$,l[ıiuü]k$
+"-ization, -isation",son,o duruma gelme ya da getirme,"kendiliğinden oluyorsa `-lAşmA`, biri yapıyorsa `-lAştIrmA`","İngilizcesi ikisini ayırmaz, Türkçede özneye bakıp seçilir",(ization|isation)$,(izasyon|asyon)$,l[ae]şm[ae]$|l[ae]şt[ıiuü]rm[ae]$|l[ae]nm[ae]$
+"-ize, -ify",son,o duruma getirmek,"`-lAştIrmak`, `-lAmak`; geçişsizse `-lAşmak`",`etmek` ile kurulan biçim (`optimize etmek`) konuşma ve yazılım dilinde yaygındır,(?<!r)(ize|ise|ify)$,(ize|ise|ifiye) etmek$,l[ae]şt[ıiuü]rm[ae]k$|l[ae]ş?m[ae]k$|l[ae]nm[ae]k$
+"-tion, -sion, -ment, -ance, -ence",son,"işlem, sonuç ya da durum","işlem `-mA`, sonuç ya da birim `-(I)m`, oluş `-(y)Iş`, durum `-lIk`",aynı İngilizce sözcük işlemi de sonucu da adlandırır: `measurement` → `ölçme` ya da `ölçüm`,(?<!iza)(?<!isa)(tion|sion|ment|ance|ence)$,(syon|zyon|man|ans)$,m[ae]$|[ıiuüae]m$|[ıiuü]ş$|l[ıiuü]k$|g[ıiuü]$|k[ıiuü]$|nt[ıiuü]$
+"-al, -ic, -ical, -ary",son,-le ilgili,"`-sAl`, `-(A)l`; çoğu yerde ad tamlaması yeter: `yörünge ögeleri`","sıfat gereksizse tamlama kurulur, `-sAl` yığılması çeviri kokusu verir",(?<!t)(al|ic|ical|ary)$,(ik|el|al|er)$,s[ae]l$|(?<!s)[ae]l$|î$|l[ıiuü]$
+"-er, -or",son,"yapan kişi, aygıt ya da etken","`-(y)IcI`; meslekte `-CI`, `-mAn`; ölçü aletinde `-ölçer`","aygıt adında `-(y)IcI`, kişi adında `-CI` beklenir",(?<!met)(er|or)$,(er|ör|or|ar)$,[ıiuü]c[ıiuü]$|[cç][ıiuü]$|m[ae]n$|[ae]n$|[ae]r$|[ıiuü]r$
+"-ant, -ent",son,"yapan, etkin olan","`-(y)IcI`, `-(y)An`, `-GAn`",kimyada etken madde adı çoğunlukla alıntıdır,(ant|ent)$(?<!ment),(an|ant|ent)$,[ıiuü]c[ıiuü]$|[ae]n$|[ıiuü]k$
+-ive,son,"eğilimli, yapıcı","`-(y)IcI`, `-GAn`, `-sAl`","`adaptive` → `uyarlanır`, `uyarlamalı`: öznenin kendisi mi değişiyor, değiştiriliyor mu ayrılır",ive$,if$,[ıiuü]c[ıiuü]$|k[ae]n$|g[ae]n$|s[ae]l$|l[ıiuü]$
+"-ous, -ful",son,"taşıyan, -lı",`-lI`,ölçü bildiriyorsa sayı ya da `yüksek` ile yazılır,(ous|ful)$,(öz|us)$,l[ıiuü]$|c[ıiuü]$
+"-less, -free",son,"yoksun, içermeyen",`-sIz`,`sugar-free` → `şekersiz`: `içermeyen` yalnız sınır değeri bildiren metinde gerekir,(less|free)$,^$,s[ıiuü]z$
+"-like, -oid",son,"benzer, andıran","`-sI`, `-(I)msI`, `X biçimli`, `X benzeri`","tanımlı bir biçim ya da sınıf ise `-sI`, gevşek benzerlik ise `benzeri`",(?<!^)(like|oid)$,(oid|oit)$,s[ıiuü]$|benzer|gibi|biçim
+-ism,son,"öğreti, akım, eğilim",`-CIlIk`: `gerçek-çilik`; yerleşmiş alıntı `-izm`,"akımın kendi adıysa alıntı kalabilir, `-CIlIk` tutumu da anlatır",ism$,izm$,[cç][ıiuü]l[ıiuü]k$|l[ıiuü]k$
+-ist,son,"yandaş, uzman","`-CI`; uzmanlıkta `-bilimci`, `uzmanı`","meslek adında alan geleneğine bakılır (`psikolog`, `istatistikçi`)",(?<!^)ist$,ist$|olog$,[cç][ıiuü]$
+"-logy, -logical",son,bilim dalı,"`-bilim`, `bilimi`; sıfatı `-bilimsel`","çoğu alan alıntı biçimi kullanır (`biyoloji`), yeni dalda `-bilim` daha saydamdır",(logy|logies)$,loji$,bilim(i|leri)?$|bilgisi$
+"-graphy, -gram",son,"yazım, çizim, kayıt","`yazım`, `çizim`, `-çizer`, `görüntüleme`",tıpta ve coğrafyada alıntı yerleşiktir,(graphy|gram)$,(grafi|grafya|gram)$,yaz|çiz|görüntü
+"-meter, -metry",son,"ölçü aleti, ölçme","`-ölçer`: `basınçölçer`; ölçme işi `ölçümü`, `-ölçüm`","ölçülen büyüklük öne gelir ve bitişik yazılır; `parametre`, `çap` bu kalıptan değildir",(?<!para)(?<!dia)(?<!peri)(meter|metry)$,(metre|metri)$,ölç
+"-scope, -scopy",son,"gözleme aracı, gözleme","`-gözler`, `görüntüleme`","alıntı biçim yerleşiktir (`teleskop`), yeni terimde işlev adlandırılır",(?<!^)(scope|scopy)$,(skop|skopi)$,gözle|görü
+"-gon, -hedron",son,"kenar, yüz sayısı","`-gen`, `-kenar`, `yüzlü`","sayı öne gelir: `altıgen`, `dört yüzlü`",(gon|hedron)$,(gon|edron)$,gen$|yüzlü|kenar
+"-gen, -genic, -genesis",son,"oluşturan, oluşum","`X yapıcı`, `X oluşturan`, `X oluşumu`",tıpta ve kimyada alıntı yerleşiktir,(genic|genesis)$,(jen|jenik|jenez)$,oluş|yap
+"-phobia, -phobe",son,"korku, düşmanlık","`X korkusu`, `X düşmanlığı`, `X karşıtlığı`","ruh bilimi tanısı `korku`, toplumsal tutum `düşmanlık` ister",phobi[ac]$,fobi$,kork|düşman|karşıt
+"-philia, -phile, -philic",son,"sevme, eğilim","`-sever`, `-CIl`: `su-cul`","kimyada `su seven`, `sucul` ile `hidrofil` yan yana yaşar",phil(e|ia|ic)$,fil(i|ik)?$,sever|seven|c[ıiuü]l$
+-cide,son,"öldürme, kıyım","`-kırım`, `X öldürücü`","`soykırım` yerleşiktir, ilaçta `öldürücü` ya da alıntı kullanılır",cide$,(sit|sid)$,kır[ıi]m|öldür
+-ware,son,bilişim ürünü,"`-lIm`: `yazı-lım`, `dona-nım`","kalıp kapalıdır, yeni üründe `yazılımı` ile tamlama kurulur: `casus yazılım`",ware$,^$,l[ıi]m[ıi]?$|yazılım
+"anti-, counter-, contra-",ön,karşı,"`X karşıtı`, `X karşıtlığı`, `karşı X`; ilaçta `X giderici`, `X önleyici`","tutum `karşıtlık`, eylem `karşı X`, madde `önleyici` ister",^(anti|counter|contra),^(anti|kontra),karşı|önle|gider|mücadele
+"auto-, self-",ön,kendi kendine,"`öz X`, `kendi kendine X-mA`, `özdevinimli`","ruh biliminde `öz` ve `benlik` ayrı kavramlardır: `öz yeterlik`, `benlik saygısı`",^(auto|self),^(oto|self),^öz|^kendi|benlik
+"bi-, di-, dual-",ön,"iki, çift","`iki X-lI`, `çift X-lI`","sayı bildiriyorsa `iki`, eşleşme bildiriyorsa `çift`",^(bi|di|dual)(?!o|st|sc|g|f|b|t),^(bi|di|dual),^iki|^çift
+"co-, con-, syn-",ön,birlikte,"`eş X`, `birlikte X`, `ortak X`","istatistikte `eş` (`eşbütünleşme`), hukukta `birlikte`, `müşterek`",^(co-|coint|coop|cooc|syn),^(ko|sen),^eş|birlik|ortak|müşterek
+"cross-, trans-",ön,"çapraz, öte, aşan","`çapraz X`, `X ötesi`, `X aşırı`","yön değiştirme `çapraz`, sınır aşma `ötesi` ister",^(cross|trans),^(trans|kros),çapraz|öte|aşırı|aş
+"de-, dis-",ön,"tersine çevirme, yoksun bırakma","`X-sIzlAştIrmA`, `X giderme`, `X-dAn arındırma`",`de-` işlemi geri alır: hangi durumun kalktığı adlandırılır,^(de|dis)[a-z]+(tion|ing)$,^(de|dis|dez),s[ıiuü]zla[şn]|gider|arın|çöz|yok
+"eco-, bio-, geo-",ön,"çevre, canlı, yer","`eko-`, `biyo-`, `jeo-` alıntı kalır; `çevre`, `canlı`, `yer` ile tamlama kurulur","kurulu alan adında alıntı, yeni kavramda tamlama: `yer çekimi`, `çevre eleştirisi`",^(eco|bio|geo)(?!n),^(eko|biyo|bio|jeo|coğraf),çevre|canlı|^yer
+"endo-, intra-, in-",ön,"iç, içinde","`iç X`, `X içi`","`iç` türü, `içi` yeri anlatır: `iç girişimcilik`, `sınıf içi`",^(endo|intra),^(endo|intra),^iç|içi
+"equi-, iso-, homo-",ön,"eş, aynı","`eş X`, `eş X-lI`, `X-dAş`","ölçü eşitliği `eş`, ortak nitelik `-dAş` ister: `eş basınç`, `türdeş`",^(equi|iso|homo)(?!l),^(eki|izo|homo),^eş|d[ae]ş|t[ae]ş|aynı
+"ex-, exo-, extra-",ön,"dış, dışında","`dış X`, `X dışı`","`dış` türü, `dışı` kapsam dışını anlatır",^(exo|extra),^(ekzo|egzo|ekstra),dış
+hetero-,ön,"farklı, ayrı","`ayrı X`, `farklı X-lI`, `ayrışık`",istatistikte `değişen varyans` yerleşiktir,^hetero,^hetero,ayr|farklı|değiş
+"hydro-, thermo-, photo-, electro-",ön,"su, ısı, ışık, elektrik","`su X-I`, `ısı X-I`, `ışık X-I`, `elektrik X-I`; birleşikte `ısıl`, `ışıl`","`ısı` enerji, `sıcaklık` derecedir: `thermometer` → `sıcaklıkölçer`",^(hydro|thermo|photo|electro),^(hidro|termo|foto|elektro),^su|ısı|ışı|sıcak
+"hyper-, super-, over-, ultra-",ön,"aşırı, üstün","`aşırı X`, `üst X`; ölçüde `yüksek X`","`aşırı` olumsuz çağrıştırır, düzey için `üst` seçilir",^(hyper|super|over|ultra)(?!vi),^(hiper|süper|ultra|over),aşırı|üst|fazla|yüksek
+"sub-, under-",ön,"alt, az","`alt X`, `X altı`, `az X`, `eksik X`","bölüm `alt`, yetersizlik `eksik`, `az` ister",^(sub|under)(?!j|s|t|th|r),^(hipo|sub),^alt|altı|^az|eksik|yetersiz
+hypo-,ön,"az, düşük",tıpta alıntı kalır: `hipoksi`; gündelik kavramda `düşük X`,tıp terimi hekim olmayan okura açıklanır,^hypo(?!t),^(hipo|sub),^alt|altı|^az|eksik|yetersiz
+"in-, un-, non-",ön,"değil, olmayan","`-sIz`, `-mAz`, `X olmayan`, `X dışı`","nitelik `-sIz`, eylem `-mAz`, sınıf dışılık `X dışı` ister",^(un[^i]|non-?|in(?=ad|ap|co|de(?!x)|ef|eq|ex|jus|sec|sen|sta|val|var)),^(non|in),s[ıiuü]z|m[ae]z|olmayan|dışı|gayri|değil
+inter-,ön,arasında,`X-lAr arası`; özellik adı `X-lAr arasılık`,"çoğul ad ister: `disiplinler arası`; hazır biçim `etkileşim`, `arayüz`",^inter(?!n[ae]t|nsh|est|pr|vi|v|com),^(enter|inter),aras[ıi]|ara|karşılıklı|kesiş|etkileş
+"macro-, mega-",ön,büyük ölçekli,"`makro X`, `büyük ölçekli X`",iktisatta ve malzeme biliminde `makro` yerleşiktir,^(macro|mega),^(makro|mega),büyük|iri
+"mal-, mis-, dys-",ön,"kötü, yanlış, bozuk","`yanlış X-mA`, `kötü X`, `X bozukluğu`","tıpta `bozukluk`, kullanımda `kötüye kullanma` yerleşiktir",^(mal(?=[a-z]*(tion|ment|ice))|mis(?!s|o)|dys),^(mal|dis),yanlış|yanılgı|kötü|bozuk
+meta-,ön,"üst, ötesi","`üst X`: `üstbiliş`, `üstveri`; `X ötesi`",istatistikte `meta-analiz` yerleşiktir,^meta(?!l|p|m),^meta,^üst|öte
+"micro-, mini-, nano-",ön,"küçük, milyonda bir, milyarda bir","`mikro X`, `mini X`, `nano X`; `küçük X`, `X-CIk`","ölçek bildiriyorsa alıntı kalır, boyut anlatıyorsa `küçük` ya da `-CIk` yeter",^(micro|mini|nano)(?!st|mu|ma),^(mikro|mini|nano),küçük|c[ıi]k$
+"mono-, uni-",ön,tek,"`tek X-lI`, `tek X`","`tek yönlü`, `tek değişkenli`",^(mono|uni(?=var|dir|lat|form|po|mod)),^(mono|üni),^tek|^bir
+multi-,ön,çok,`çok X-lI`; özellik adı `çok X-lIlIk`,"kimyada `poli-` kalır, sayılabilen ögede `çok` yeter: `çok katmanlı`",^multi,^(multi|mülti|poli),^çok
+poly-,ön,çok,alıntı kalır: `polimer`; geometride ve gündelik kavramda `çok X`,kimya ve tıpta Türkçeleştirilmez,^poly,^(multi|mülti|poli),^çok
+"neo-, new",ön,yeni,`yeni X`,"akım adında `neo-` ile `yeni` yan yana yaşar, belgede biri seçilir",^neo(?!n|p|d),^neo,^yeni
+"para-, peri-, circum-",ön,"yan, çevre","`yan X`, `X çevresi`",`yan metin` gibi yerleşik karşılık varsa kullanılır,^(para(?=t|m[ei]|l|n)|peri|circum),^(para|peri),^yan|çevre|koşut
+post-,ön,sonra,`X sonrası`; akım adında `post-`,"zaman `sonrası`, düşünce akımı `post-` ister",^post(?!e|c|p|al|ur|u),^post,sonra
+"pre-, fore-",ön,"önce, ön","`ön X`, `X öncesi`","hazırlık `ön`, zaman `öncesi` ister: `ön eğitim`, `okul öncesi`",^(pre(?=-|s?chool|train|proc|condit|dict|natal|term|hist|school)|fore),^pre,^ön|önce|kestir|öngör|tahmin
+re-,ön,"yeniden, geri","`yeniden X-mA`, `geri X-mA`","yinelenen iş `yeniden`, ters yönlü hareket `geri` ister",^re-?(cycl|prod|use|cov|cons|gener|habil|distrib|sampl|proj|scal|train|allo|plac|turn|bound|locat|fram),^re,yeniden|geri|tekrar|onar
+"semi-, quasi-, pseudo-",ön,"yarı, sanki, sözde","`yarı X`, `sanki X`, `sözde X`","`yarı` ölçü, `sözde` gerçek olmayanı anlatır",^(semi(?!n|o)|quasi|pseudo),^(semi|kuazi|psödo),^yarı|sanki|sözde|sahte
+"tele-, remote",ön,"uzak, uzaktan","`uzaktan X-mA`, `uzak X`","işlem `uzaktan`, yer `uzak` ister: `uzaktan algılama`",^(tele(?!vis|t)|remote),^tele,uzak
+"tri-, quadr-, n-",ön,"üç, dört, n","`üç X-lI`, `dört X-lI`, `n X-lI`",sayıdan sonra ad tekil kalır,^(tri(?=lat|ang|ax|vari|dim|part)|quadr),^(tri|kuadr),^üç|^dört|kare

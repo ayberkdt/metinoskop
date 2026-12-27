@@ -56,6 +56,7 @@ def load(name: str, filename: str):
 
 
 lint = load("style_lint", "style-lint.py")
+kullanim = load("sozluk", "sozluk.py").katman("kullanim")  # sözcük paleti: sozluk/veri/palet.csv
 
 W = re.compile(r"\w+(?:['’]\w+)?")
 KOD = re.compile(r"```.*?```|`[^`]*`", re.S)
@@ -144,10 +145,15 @@ TON_OZELLIKLERI = ("kapanis_dersi", "sahne", "beden", "ad_duygu", "isaret_o", "t
 # Kişisel blog istemlerinden konusu yazılım, sunucu ya da araç olanlar: sahne ve duygunun istemden gelmediğini sınar.
 TEKNIK_ISTEMLER = frozenset(f"blog-{i:02d}" for i in (4, 6, 7, 10, 12, 17, 20, 22, 24, 28, 30, 31, 38, 39, 43, 44, 46, 47, 49))
 GECMIS_EKLER = ("-DI", "-mIştI", "-Iyordu", "-ArdI", "-AcAktI")
-# Aynı işlevde iki seçenek: modellerin ağır bastığı biçim, karşısındaki biçim.
+# Aynı işlevde iki seçenek: modellerin ağır bastığı biçim, karşısındaki biçim. `Neden` sorusu ve `adım` sayılmaz.
 CIFTLER = (("biçimde", r"\w+ (?:bir )?biçimde", "şekilde", r"\w+ (?:bir )?şekilde"), ("yalnızca", r"yalnızca|yalnız", "sadece", r"sadece"),
            ("kez", r"kez", "kere, defa", r"kere|defa"), ("karşın", r"karşın", "rağmen", r"rağmen"), ("yanıt", r"yanıt\w*", "cevap", r"cevap\w*|cevab\w*"),
-           ("koşul", r"koşul\w*", "şart", r"şart\w*"), ("yeniden", r"yeniden", "tekrar", r"tekrar(?!la)\w*"))
+           ("koşul", r"koşul\w*", "şart", r"şart\w*"), ("yeniden", r"yeniden", "tekrar", r"tekrar(?!la)\w*"),
+           ("birlikte", r"birlikte", "beraber", r"beraber\w*"), ("içinde", r"içinde\w*", "içerisinde", r"içerisinde\w*"), ("yıl", r"yıl\w*", "sene", r"sene\w*"),
+           ("ad, adlı", r"ad(?:ı|ını|ının|ıyla|lı|ları\w*)", "isim, isimli", r"isi?m(?:i|ini|inin|iyle|li|leri\w*)?"),
+           ("nedeni, nedenle", r"neden(?:i\w*|ler\w*|le|den)", "sebebi, sebeple", r"sebe(?:p|b)\w*"), ("deneyim", r"deneyim\w*", "tecrübe", r"tecrübe\w*"),
+           ("örneğin", r"örneğin", "mesela", r"mesel[aâ]"), ("yarar", r"yarar(?:ı\w*|ları\w*|lı\w*)", "fayda", r"fayda(?:s\w*|lar\w*|lı\w*)?"),
+           ("belirli", r"belirli", "belli", r"belli"), ("tüm", r"tüm", "bütün", r"bütün"), ("gereksinim", r"gereksinim\w*", "ihtiyaç", r"ihtiya[çc]\w*"))
 
 # id: (ad, birim, yapay zekâ yönü, ne yapılır, ne yapılmaz, kural)
 OZELLIKLER: dict[str, tuple[str, str, int, str, str, str]] = {
@@ -192,6 +198,12 @@ OZELLIKLER: dict[str, tuple[str, str, int, str, str, str]] = {
     "tek_cumle_paragraf": ("tek cümlelik paragraf", "%", -1, "Kendi başına duran bilgiyi eşit boylu paragrafa tamamlama.", "Vurgu için cümleyi tek başına bırakma.", "ton-ve-anlati.md › Eşit paragraflar"),
     "zaman_acilisi": ("zaman ya da sıra sözüyle açılan paragraf", "%", 1, "`Başta … Zamanla … Şimdi` sırasını kaldır; paragrafı konusuyla aç.", "Gerçek zaman bilgisini silme.", "ton-ve-anlati.md › Zaman şeridi"),
     "kapanis_dersi": ("kapanışta ders ya da genelleme", "% metin", 1, "Olaydan çıkan düşünceyi sarmalayıcısız bırak, her yazıya uyan özdeyişi çıkar.", "Yazarın duygusunu, yargısını ve tek düşüncesini silme.", "ton-ve-anlati.md › Kapanış dersi"),
+    "siradan_sozcuk": ("sıradan sözcük (`konu`, `şekil`, `ilgili`, `bazı`, `sebep`)", "1.000 sözcükte", -1, "İki sözcük aynı işi görüyorsa herkesin kullandığını yaz: `bahsetmek`, `gerekli`, `bütün`.", "Oranı yükseltmek için sözcük serpiştirme.",
+                       "sozcuk-secimi.md › Sıradan sözcük önce gelir"),
+    "kalip_eylem": ("kalıplaşmış eylem (`söz etmek`, `kabul etmek`, `üzerinde durmak`)", "1.000 sözcükte", -1, "Türkçenin hazır eylemini kullan: `söz konusu`, `ortaya çıkmak`, `dikkate almak` dolgu değildir.", "Yalın fiilin yettiği yere kalıp ekleme.",
+                    "sozcuk-secimi.md › Kalıplaşmış eylem"),
+    "sisen_sozcuk": ("modele özgü sözcük (`artırmak`, `kritik`, `bütüncül`, `mekanizma`)", "1.000 sözcükte", 1, "Yığılmışsa neyin, ne kadar, nasıl değiştiğini söyle ya da sözcüğü çıkar.", "Kaynağın terimini ve yazarın seçimini değiştirme.",
+                     "sozcuk-secimi.md › Modele özgü sözcük"),
     "asiri_ifade": ("modelin aşırı kullandığı ifadeler", "1.000 sözcükte", 1, "Birikmişse işlevine bak; bulguyu kendi fiiliyle söyle.", "Tek sözcüğü yasaklama ya da eş anlamlısıyla değiştirme.",
                     "insan-yz-olcumu.md › Aşırı kullanılan ifadeler"),
 }
@@ -412,6 +424,7 @@ def ozellikler(text: str, kayit: str) -> dict[str, float]:
     kok = [w[:5] for w in words]
     icerik = [i for i, w in enumerate(words) if w not in ISLEV and len(w) > 3 and not w[0].isdigit()]
     turler = collections.Counter(str(lint.tense_class(lint.Sentence(1, 1, s))) for s in sents)
+    palet = kullanim.palet(text)
     return {
         "kok_yineleme": 100 * sum(kok[i] in kok[max(0, i - 50):i] for i in icerik) / max(1, len(icerik)),
         "uzunluk_sapmasi": statistics.pstdev(lengths) if len(lengths) > 1 else 0.0,
@@ -445,6 +458,9 @@ def ozellikler(text: str, kayit: str) -> dict[str, float]:
         "aydinlanma": len(AYDINLANMA_RE.findall(low)) * k,
         "yazili_sayi": len(YAZILI_SAYI_RE.findall(low)) * k,
         "parantez": text.count("(") * k,
+        "siradan_sozcuk": sum(palet["siradanlar"].values()) * k,
+        "sisen_sozcuk": sum(palet["sisenler"].values()) * k,
+        "kalip_eylem": sum(palet["kaliplar"].values()) * k,
     }
 
 
@@ -465,6 +481,7 @@ def yerler(text: str, kayit: str) -> dict[str, list[str]]:
     found["iki_nokta"] = [" ".join(low[:m.start()].split()[-2:]) + ":" for m in IKI_NOKTA_RE.finditer(low)]
     found["zaman_ulaci"] = [w for w in words if ZAMAN_ULACI_RE.fullmatch(w) and w not in ULAC_DEGIL]
     found["iyla"] = [w for w in words if re.match(r"\w+[ıiuü]yl[ae]$", w)]
+    found["sisen_sozcuk"] = list(kullanim.palet(text)["sisenler"].elements())
     found["soylem_acilisi"] = acilis(cumleler(text), SOYLEM_RE)
     found["baglac_acilisi"] = acilis(cumleler(text), BAGLAC_ACILISI_RE)
     found["zaman_acilisi"] = acilis(paragraflar(text)[1:], ZAMAN_ACILISI_RE)
@@ -482,6 +499,8 @@ def sayimlar(text: str) -> collections.Counter[str]:
     n = max(1, len(W.findall(lint.tr_lower(KOD.sub(" ", text)))))
     v = ozellikler(text, "kisisel")
     found = collections.Counter({f: round(v[f] * n / 1000) for f in ("sahne", "beden", "ad_duygu", "aydinlanma", "isaret_o", "tekleme", "ama", "zaman_ulaci", "seslenme", "iki_nokta", "ve", "bir", "bag_sozcugu", "anlatici_nesne")})
+    p = kullanim.palet(text)
+    found.update({"siradan_sozcuk": sum(p["siradanlar"].values()), "kalip_eylem": sum(p["kaliplar"].values()), "sisen_sozcuk": sum(p["sisenler"].values())})  # type: ignore[attr-defined]
     found["kapanis_dersi"] = int(bool(yapi(text)["kapanis_dersi"]))
     found["sey_iskeleti"] = len(re.findall(rf"(?<!\w)(?:{SEY_ISKELETI})(?!\w)", lint.tr_lower(KOD.sub(" ", text))))
     found.update(yuklem_eki(c) for c in cumleler(KOD.sub(" ", text)))
@@ -816,7 +835,7 @@ def olc(derlem: Path, blog: Path | None = None, yaz: bool = True) -> int:
         for kayit in (*KAYITLAR, None):
             shares = []
             for taraf in ("insan", "yz"):
-                low = "\n".join(lint.tr_lower(KOD.sub(" ", r["text"])) for r in rows if r["taraf"] == taraf and kayit in (None, r["kayit"]))
+                low = "\n".join(lint.tr_lower(KOD.sub(" ", r["text"])) for r in rows if r["taraf"] == taraf and r["kayit"] in ((kayit,) if kayit else KAYITLAR))
                 x, z = (len(re.findall(rf"(?<!\w)(?:{p})(?!\w)", low)) for p in (a, b))
                 shares.append(f"%{100 * x / (x + z):.0f}" if x + z >= 10 else "—")
             cells.append("→".join(shares))

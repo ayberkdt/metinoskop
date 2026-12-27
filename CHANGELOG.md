@@ -6,6 +6,59 @@ Biçim [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) yaklaşımına, 
 
 ## [Unreleased]
 
+### Gayriresmî v3: sözcük seçimi, kullanım derlemi ve terim türetme
+
+**Ölçüldü**
+
+- **Sözcük dağılımı.** 30 Kasım 2022'den önce yazılmış 40,1 milyon sözcüklük insan metni sayıldı. Model yanlış sözcük seçmiyor, hep aynı rafa uzanıyor: akademik metinde sıradan sözcükler 1.000 sözcükte 35,8'den 10,2'ye, kalıplaşmış eylemler 8,9'dan 2,8'e düşüyor, modele özgü 37 sözcük 9,1'den 30,6'ya çıkıyor. Haber ve blogda yön aynı.
+- **Terim türetme.** Tablodaki gerçek terimler saklanıp motora soruldu: türemiş terim ilk beş adayda %74, iki sözcüklü tamlama ilk üçte %72, üç sözcüklü %75 oranında çıktı. `Based`, `free`, `resistant` gibi niteleyici taşıyan 560 terimde hâl eki kuralı ve kuruluş tablosu eklenince ilk üçün oranı iki sözcüklüde %42'den %61'e, üç sözcüklüde %63'ten %75'e yükseldi.
+- **Terim tablosu.** İlk biçimi okununca düzenli yanlışlar çıktı, en tehlikelisi olumsuzluğu düşmüş karşılıktı (`inappropriate` → `uygun`, `nonlinear` → `doğrusal`). Tablo dört yanlış türü için tarandı, 2.062 karşılık düzeldi ya da çıktı, 484'ünün büyük harfi düzeldi. Taramadan sonra okunan rastgele 360 satırın 13'ü hatalı ya da eksikti. Okuyan Claude'dur, insan değil.
+- **Sözcük çiftleri.** İlk sayımda `bak` çıktısında görünen öbeklerin %17,8'i hatalıydı (`mahkeme kararlamak`, `peşte koşmak`). Sayım düzeltildi. Hangi tablodan geldiği gizlenen 208'er öbek okununca hata payı %6,7 çıktı (Fisher p < 0,001). Öbekleri işaretleyen Claude'dur, insan değil.
+- **Yazım denetimi.** Bitişik yazılmış soru eki ve bağlaç kuralı 13,5 milyon sözcüklük insan metninde 1.350 yeri işaretledi, %98'i gerçek yanlıştı. Ayrı yazılmış bitişiklerde (`bir çok`) rastgele okunan 100 bulgunun 99'u gerçekti.
+- **Özel adın eki.** Kesmeden sonra gelen 467 bin ek sayıldı, 4.742 ad ve kısaltmanın hangi eki aldığı çıktı. Denetim 37,7 milyon sözcüklük insan metninde 2.088 yanlış ek (`AB'ne`, `Gaziantep'deki`) ve 2.979 unutulmuş kesme (`Türkiyenin`) buldu. Rastgele okunan 110 ek bulgusunun 108'i doğruydu.
+- **Bu sürümün model çıktısına etkisi ölçülmedi.** Kör karşılaştırma yapılana kadar üstünlük iddiası yoktur.
+
+**Eklendi**
+
+- **Sözcük seçimi kılavuzu.** `references/sozcuk-secimi.md`: insanın iki sözcüğü karıştırdığı, modelin birini seçtiği ikililer, modele özgü sözcükler ve ne sorulacağı, kalıplaşmış eylemler, adın eylemi, sıfatın adı, yakın anlamlılar, İngilizceden düşünürken ilk gelen karşılığın yanındakiler. Bütün sayılar derlemden.
+- **Terim türetme kılavuzu.** `references/terim-turetme.md`: beş adım, Türkçe terimin gerçekte nasıl kurulduğu, alandan alana değişen karşılıklar, ek ve kavram tablosu, yabancı ögelerin yolu, sınama soruları, çözülmüş örnekler, yeni terimin metne girişi.
+- **Kullanım katmanı.** `scripts/kullanim.py`: `kullanim`, `esdizim`, `istem`, `fark`. 26.420 sözcüğün yedi türdeki sıklığı, 133.108 sözcük çifti, 1.739 eylemin istediği hâl. Çift metinde geçtiği biçimle durur: `hoşuna gitmek`, `bir araya gelmek`, `mahkemede yargılanmak`. `esdizim dikkat almak` sorulunca öteki çatıyla geçtiğini söyler (`dikkate alınmak` 7.928).
+- **Terim ve türetim katmanı.** `scripts/turetim.py`: `terim`, `turet`, `aile`, `yapi`, `ekler`, `oge`. 131.809 İngilizce–Türkçe terim karşılığı (kaç tez cümlesinde, hangi alanda), 17.206 türemiş sözcüğün tabanı ve eki, 74 yapım eki, 57 yabancı öge, 323 ek zinciri. Karşılık yoksa terim tanıklı parçalardan kurulur, baş sözcüğün ve içteki tamlamanın iyelik eki sayımdan gelir.
+- **Çekim katmanı.** `ek` ile `bak` artık eylemi de çeker (`gidiyor, gider, gitmez, giden, gidip`), adılı düzensiz biçimiyle verir (`bunu, buna`), çekim almayan sözcüğü söyler (`için: ilgeç, çekim eki almaz`) ve iki biçimi de yaşayan sözcükte ikisini sayılarıyla gösterir (`bloğu` 816, `bloku` 118). Kural 3.763 eylemin 75.260 biçiminde ve derlemde en az on kez geçen ad köklerinde sınandı. Kurala uymayan 179 madde dayanağıyla `sozluk/veri/cekim.csv`'dedir.
+- **Özel ad ve kısaltma çekimi.** `ek Google` → `Google'ı, Google'ın`, `ek TÜBİTAK` → `TÜBİTAK'ta`, `ek Boğaziçi` → `Boğaziçi'nde`, `ek "Türk Dil Kurumu"` → `Türk Dil Kurumunun`, `ek Türkçe` → `Türkçenin`. Ek okunuşa uyar, okunuş `sozluk/veri/ozel-ad.tsv.gz`de insan metninden bilinir, tabloda olmayan adda kestirildiği yazılır. `denetle` yanlış eki ve unutulmuş kesmeyi gösterir (`TDK'nun` → `TDK'nin`, `Türkiyenin` → `Türkiye'nin`). Kod: `scripts/ozelad.py`.
+- **Sıfatın istemi.** `istem` 178 sıfat, ad ve ilgeci de bilir: `bağımsız` -DAn, `dayanıklı` -A, `uyumlu` -lA (`sozluk/veri/sifat-istem.csv`).
+- **Ardıl niteleyiciler.** `oge based`, `oge free`: 62 İngilizce niteleyicinin 94 Türkçe kuruluşu, sayısı ve örneğiyle (`sozluk/veri/niteleyici.csv`). Tamlama kurucu bunu kullanır: `heat resistant steel` → `ısıya dayanıklı çelik`, `lead free solder` → `kurşunsuz lehim`, `risk averse investor` → `riskten kaçınan yatırımcı`. Tezlerin yalın bıraktığı tümleç için hâl ekli biçim ayrıca yazılır (`ilaç dirençli` → `ilaca dirençli`).
+- **Yazım katmanı.** `sozluk/veri/yazim.csv`: 977 ikinci yazım, sık yanlış ve TDK yazımı (`metod` → `metot`, `hammadde` → `ham madde`, `yanısıra` → `yanı sıra`). `denetle` çekimli biçimi tanır ve doğrusunu ekiyle verir (`metodlarını` → `metotlarını`, `yeralan` → `yer alan`). Ayrı yazılmış bitişiği (`bir çok`, `hiç bir`, `alt yapı`) ve bitişik yazılmış soru ekiyle bağlacı da (`olurmu`, `yaparmısın`, `olsada`) bulur. `bak` doğrusunu ve derlemdeki iki sayıyı verir. Terim tablosu TDK yazımıyla durur, yaygın yazım başkaysa çıktı bunu söyler. Türkçe Sözlük'ün 2023'te değiştirdiği yazımlar (`ünvan`, `kayyım`) işlendi.
+- **Özel ad ve kısaltma.** 6.758 terim metindeki büyük harfiyle durur: `Avrupa Birliği`, `Monte Carlo simülasyonu`, `FTIR`.
+- **Uzay ve havacılık.** 240 terim elle yazıldı, 196'sının tanığı derlemde bulundu, tanığı olmayan 20 yerleşik terim çıktıda böyle işaretlendi.
+- `bak` artık sözcüğün terim olarak karşılıklarını da verir. Genel sözlükte bulunmayan `adsorpsiyon` eskiden "bulunamadı" diyordu.
+- `denetle` sözcük paletini yazar: sıradan, kalıplaşmış ve modele özgü sözcüklerin payı, insan aralığıyla.
+- `ses-profili.py`: üç palet ölçüsü, özellik sayısı 39.
+- Dokuz vaka: `modele-ozgu-sozcuk-yigini`, `uydurma-turev-zinciri`, `yerlesik-karsilik-tuzagi`, `karsiliksiz-terimi-yerlesik-gosterme-tuzagi`, `yazma-kipi-iki-secenek-raporu`, `yazma-kipi-nottan-blog` ve korunur tarafta `siradan-sozcuk-korunur`, `tanimli-yeni-terim-korunur`, `yerlesik-turev-korunur`. Toplam 261.
+- `sozluk/derleme/`: tabloları kuran betikler, sırası ve elle verilen kararlar. Derlem metinleri depoda değildir.
+- Tarayıcı sürümü bütün yeni katmanları taşır. `web --sina` onu Python ile 14 bin sorguda karşılaştırır.
+
+**Değişti**
+
+- **Nottan yazma.** `SKILL.md` › *Nottan metin* baştan yazıldı: sayı adını ve eylemini alır, kesik notlar bağlanır, değişen değer öncekinden başlar, ayrıntı ve belirsizlik yerinde kalır, iki seçenek ölçü ölçü yan yana gelir, resmî yazıda kanaat `… olduğunu düşünüyorum` olur. `rapor-yazimi.md` › *Nottan rapor* ve `ton-ve-anlati.md` tamamlama tablosu eklendi. v2.1.1'in v0.4.1'e 0–8 yenildiği yeri hedefler. Hakem gerekçelerinin dökümü `evals/README.md`'de, etkisi ölçülmedi.
+- `SKILL.md`: *Sıradan sözcük önce gelir* kuralı ve terim yolu eklendi. Dosyanın kendisi de `yalnızca`, `doğrudan`, `yeniden` yığınından arındı. Bütçe aynı (34.000 bayt).
+- `sozcuk-birlesimleri.md`: derlemde tanığı bulunan iki birleşim "doğal değil" listesinden çıktı. Bir "Sonra" örneğinin içinde kalmış yönerge cümlesi düzeltildi.
+- **Köken satırı Türkçeleşti.** `bak` ile `koken` artık `Coined by`, `verbal noun of`, `causative suffix`, `cognate to` gibi kalıpları ve 80 dil adını daha Türkçe yazar (`türeten: Türk Dil Kurumu (1935)`, `mastar ← eylem`, `ettirgenlik eki`). İngilizce kalıntısı olan köken 20.454 maddede 4.080'den 1.559'a indi, kalanı kaynağın düz yazı notudur. Tırnaktaki anlama dokunulmaz, eskiden onun içindeki `from` da ok oluyordu.
+- Literatür veri tabanı 1.289 kayda çıktı.
+
+**Düzeltildi**
+
+- `terim` şapkalı İngilizce yazımı arayamıyordu: `Behçet's disease` ve `Möbius strip` artık bulunur. `esdizim AİHM` kısaltmayı küçük harfle ve yanlış ekle gösteriyordu, `türkiye` için `tür` maddesini açıyordu.
+- `ekle`, ayrı yazılan ve iyelik eki almış tamlamayı yanlış çekiyordu. `İş birliği` → `iş birliğini`, `veri tabanı` → `veri tabanında`. Çok sözcüklü adda son sözcük kendi ses kuralıyla çekilir (`ham petrolü`).
+- `zeytinyağı` ilgi ve belirtme hâlinde çift n alıyordu (`zeytinyağınnda`).
+- Sözlük eski yazımları gösteriyordu (`silâh`, `korelâsyon`), bugünkü yazım gelir.
+- `ek` adılı ve eylemi ad gibi çekiyordu: `bu` → `buyu`, `kendi` → `kendiyi`, `sonraki` → `sonrakiyi`, `gitmek` → `gitmeği`. İlgece ve bağlaca hâl eki getiriyordu (`için` → `içini`, `çünkü` → `çünküyü`). Doğrusu `bunu`, `kendini`, `sonrakini`, `gitmeyi`.
+- `ek` özel adı cins adı gibi çekiyordu: `Zonguldak` → `zonguldağı`, `Facebook` → `facebooğu`, `TDK` → `tdki`, `Boğaziçi` → `boğaziçiyi`.
+- `ritim` → `ritmi`, `avuç` → `avucu`, `işbaşı` → `işbaşında`, `epizot` → `epizodu` ve benzerleri kök dizininde yanlış ya da eksikti.
+- On bir maddede yerini aldığı sözcük ata biçim diye duruyordu (`gelenek` için Osmanlıca `an'ane`, `etki` için `tesir`). `sozluk-derle.py` artık bu cümleyi ayırır, çıktısı da çalıştırmadan çalıştırmaya değişmez.
+- `istiklal` → `istiklali`, `set` → `seti`, `kağıda` çözümlenir. 39 anlam, sonundaki nottan ayrıldı.
+- İnsan–yapay karşılaştırmasındaki ikili tablosu 1910–1943 öykülerini de sayıyordu, `yalnızca` payı %44 değil %23.
+
 ### Gayriresmî v2.1.1: fazla budama
 
 **Ölçüldü**

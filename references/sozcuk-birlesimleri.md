@@ -46,9 +46,13 @@ Cevaplar "hayır" birikiyorsa öbek olası Türkçedir, doğal Türkçe değildi
 
 ## Eşdizim denetimi
 
-Anlaşılır ama deyimsel olmayan birleşimler yüksek risklidir: `karar gerçekleştirmek`, `cevap sağlamak`, `yüksek risk sergilemek`, `güçlü iyileşme yapmak`, `sonuç meydana getirmek`, `başarı gerçekleştirmek`, `fayda üretmek`, `soruna cevap sağlamak`, `etki gerçekleştirmek`. Bu örnekler liste değil, ailenin tanıtımıdır.
+Anlaşılır ama deyimsel olmayan birleşimler yüksek risklidir: `karar gerçekleştirmek`, `cevap sağlamak`, `yüksek risk sergilemek`, `güçlü iyileşme yapmak`, `fayda üretmek`, `soruna cevap sağlamak`, `etki gerçekleştirmek`. Bu örnekler liste değil, ailenin tanıtımıdır.
 
 Her birinde sor: bu ad normalde bu fiille kullanılır mı; daha alışılmış bir Türkçe eşdizim var mı; mevcut biçim İngilizce sözcük aktarımından mı geliyor; tuhaf birleşim aslında teknik terim mi? Anlam değişmiyorsa alışılmış eşleşmeyi seç.
+
+**Kuşkuluysan derleme sor.** `python scripts/sozluk.py esdizim cevap sağlamak` iki sözcüğün insan metninde kaç kez yan yana geldiğini söyler, gelmiyorsa adın alışılmış eylemlerini sıralar. `Karar gerçekleştirmek` 40 milyon sözcükte yok, `cevap sağlamak` rastgele dizilse 71 kez beklenirken 3 kez geçiyor. Kulağa tuhaf gelen her çift hata değildir: `başarı gerçekleştirmek` 99, `iyileştirme sağlamak` 91 kez yazılmış, `sonuç meydana getirmek` tezlerde seyrek ama var. Böyle bir çift kaynaktaysa kalır.
+
+Bu hata türü yapay metni insandan ayırmaz. Ad + eylem çiftlerinin derlemde hiç görülmeyen payı yapay akademik metinde %4,7, insan metninde %3,9–4,3'tür. Yapay duyulan metinde önce hangi sözcüğün seçildiğine bak ([Sözcük seçimi](sozcuk-secimi.md)).
 
 Sözlük kaydı tek başına ölçüt değildir: Türkçe Sözlük'te ad + eylem eşdizimleri tutarsız kaydedilmiştir, kimi hiç yer almaz, kimi serbest birleşim gibi işlenir (Doğan 2015). Birleşimin sözlükte bulunmaması onu kalkı yapmaz; belirteç–eylem birleşimleri için derlem tabanlı ayrı bir sözlük vardır (Özkan 2011). Genel derlem sıklığı da türden bağımsız değildir; kurmaca ve haber alt derlemlerinin sıklık profilleri ayrıdır (Aksan ve Yaldır 2012).
 
@@ -57,8 +61,6 @@ Sözlük kaydı tek başına ölçüt değildir: Türkçe Sözlük'te ad + eylem
 | karar gerçekleştirmek | karar vermek, karar almak |
 | soruna cevap sağlamak | soruna cevap vermek, sorunu çözmek |
 | yüksek risk sergilemek | yüksek risk taşımak |
-| sonuç meydana getirmek | sonuç doğurmak, sonuç vermek |
-| başarı gerçekleştirmek | başarmak, başarı elde etmek |
 | fayda üretmek | fayda sağlamak, yarar sağlamak |
 | etki gerçekleştirmek | etkilemek, etki etmek |
 
@@ -68,9 +70,9 @@ Sözlük kaydı tek başına ölçüt değildir: Türkçe Sözlük'te ad + eylem
 
 **Sonra**
 
-> Yeni protokol hata bildirimlerine daha hızlı cevap veriyor. Bakım ekibinin ne kadar iyileştiği kaynakta ölçülmemişse ikinci iddia daralır ya da çıkar.
+> Yeni protokol hata bildirimlerine daha hızlı cevap veriyor, bakım ekibinde de belirgin bir iyileşme sağlıyor.
 
-Kaynak bakım ekibindeki iyileşmeyi ölçmüşse ("bakım süresi %20 kısaldı") ölçümü yaz; ölçmemişse "güçlü iyileşme" hem eşdizim hem kanıt sorunudur.
+`Cevap verilir`, `iyileşme sağlanır`. İddianın gücü aynı kaldı. Neyin iyileştiği kaynakta yazmadığı için metne eklenmedi, kullanıcıya sorulur. Kaynak ölçüm veriyorsa ("bakım süresi %20 kısaldı") `belirgin bir iyileşme` yerine ölçüm yazılır.
 
 ## Eşdizim ile klişeyi ayır
 
@@ -96,6 +98,8 @@ Aktarım kaynaklı sık sorunlar:
 | X'e bağımlı olmak (İngilizce "dependent on") | bağlama göre X'e bağlı olmak |
 | X ile ilgilenmek ("deal with" anlamında) | X'i ele almak, X'le uğraşmak |
 | X'i sağlamak ("ensure that" anlamında) | X'in ... olmasını sağlamak |
+
+`python scripts/sozluk.py istem odaklanmak` fiilin aldığı hâlleri oranıyla verir: `odaklanmak` yönelme, `yararlanmak` çıkma, `ilgilenmek` vasıta ister.
 
 Körü körüne yeniden yazma; anlam ayrımlarını koru. "X ile ilişkili olmak" doğru olabilir, "X'e bağlı olmak" başka bir ilişki (bağımlılık) anlatır; ikisi eş anlamlı değildir. Sık fiillerin hâl çerçevesi listesi ve iki yüklemin paylaştığı ögenin uyumu için [Yazım ve dil bilgisi › Fiil–hâl çerçevesi listesi](yazim-ve-dil-bilgisi.md#fiilhâl-çerçevesi-listesi) bölümüne bak.
 
@@ -168,7 +172,7 @@ Tablo çıkarımdır: `hakkında`, `ilişkin`, `üzerine`, `konusunda`, `ile ilg
 
 Ad gerçek bir teknik nesne ya da süreçse sadeleştirme: "yük testi gerçekleştirmek" bir prosedürü adlandırır; "risk değerlendirmesi yapmak" resmî bir süreçtir; "denetim yürütmek" kurumsal terimdir. Hafif fiil adın etrafında bir süreç kurmuyor, yalnızca fiilin yerini tutuyorsa sadeleştir.
 
-Olay yapısını ve konusal rolü hafif fiil ile ad birlikte belirler (Özge, Ünal ve Bayırlı 2022); hafif fiili değiştirmek bu yüzden eşdizim kararıdır. `yap-` ile `et-` serbestçe değişmez: miras konuşurları ve yeni dönenler `yap-` eşdiziminden kaçınıp `et-`'te aşırı düzeltilmiş biçim kurar (Treffers-Daller vd. 2016). Görünür adlaştırıcısı olmayan yabancı kökenli olay adı (`davet`, `analiz`, `kontrol`) + `et-` gerçek eylemdir, dolgu değildir (Tat 2022); `değerlendirme gerçekleştirmek` → `değerlendirme yapmak` → `değerlendirmek` zincirinin her adımı ayrı karardır. Basın dilinde ad + eylem birleşimi olağandır (Düşünceli ve Uslu 2017) ve biçim-sözdizimi bilgisi hafif fiil yapısını tek başına ayırt etmez (Karakaş ve Şimşek 2026): denetim lemma listesiyle değil birleşim listesiyle yapılır.
+Olay yapısını ve konusal rolü hafif fiil ile ad birlikte belirler (Özge, Ünal ve Bayırlı 2022); hafif fiili değiştirmek bu yüzden eşdizim kararıdır. `yap-` ile `et-` serbestçe değişmez: miras konuşurları ve yeni dönenler `yap-` eşdiziminden kaçınıp `et-`'te aşırı düzeltilmiş biçim kurar (Treffers-Daller vd. 2016). Görünür adlaştırıcısı olmayan yabancı kökenli olay adı (`davet`, `analiz`, `kontrol`) + `et-` gerçek eylemdir, dolgu değildir (Tat 2022); `değerlendirme gerçekleştirmek` → `değerlendirme yapmak` → `değerlendirmek` zincirinin her adımı ayrı karardır. Basın dilinde ad + eylem birleşimi olağandır (Düşünceli ve Uslu 2017) ve biçim ve söz dizimi bilgisi hafif fiil yapısını tek başına ayırt etmez (Karakaş ve Şimşek 2026): denetim lemma listesiyle değil birleşim listesiyle yapılır.
 
 ## Yüklem kesinliği
 
@@ -214,7 +218,7 @@ Dört `göstermektedir` dört farklı ilişkiydi: listeleme, çizim, sonuçtan �
 | güçlü maliyet | yüksek maliyet |
 | derin etki | büyük etki, kalıcı etki (kaynağa göre) |
 | yoğun fayda | büyük fayda |
-| kritik başarı | önemli başarı, belirleyici başarı |
+| kritik başarı | önemli başarı, belirleyici başarı (`kritik başarı faktörü` terimdir) |
 | ciddi iyileşme | belirgin iyileşme, ölçülmüş oranın kendisi |
 
 "Yüksek verimlilik artışı" iki okuma taşır (yüksek verimlilikte artış / verimlilikte yüksek artış); belirsizse kaynağın kurduğu okumayı seç, kuramıyorsan belirsizlik kuralı geçerlidir.
@@ -273,7 +277,7 @@ Yineleme ile kötü yineleme farklıdır. Teknik kimlik önemliyse, karşıtlık
 
 ## Teknik terim
 
-Teknik bir öbeği düzenlemeden önce belirle: yerleşik Türkçe teknik terim mi, kabul görmüş İngilizce ödünç sözcük mü, projeye özgü terim mi, belgede tanımlanmış terim mi? Alanda doğru olan terimi "Türkçeyi iyileştirmek" için değiştirme. Emin değilsen koru.
+Teknik bir öbeği düzenlemeden önce belirle: yerleşik Türkçe teknik terim mi, kabul görmüş İngilizce ödünç sözcük mü, projeye özgü terim mi, belgede tanımlanmış terim mi? Alanda doğru olan terimi "Türkçeyi iyileştirmek" için değiştirme. Emin değilsen koru. `python scripts/sozluk.py terim <terim>` Türkiye'deki araştırmacıların ne yazdığını alanıyla gösterir. Kullanıcı karşılık isterse ya da yeni terim gerekiyorsa [Terim türetme](terim-turetme.md) dosyasındaki sıra izlenir.
 
 Kabul görmüş ödünç sözcükler (`pipeline`, `baseline`, `benchmark`, `framework`, `parametre`, `runtime`, `surrogate`) alanın diliyse kalır; "iş hattı", "temel çizgi", "kıyas ölçütü" kullanıcı istemedikçe dayatılmaz. Belgede tanımlanmış terim ("bundan sonra 'ayırıcı' olarak anılacaktır") belgenin sözleşmesidir. Kurumsal karşılık önerisi de tek başına gerekçe değildir: TDK'nin 1995–1998'de resmîleştirdiği iktisat terimleri yerine gazete yazarları ödünçleme terimleri kullanmayı sürdürmüştür (Karabacak 2009), tutunmamış karşılıklar okuru zorlar (Kurtulmuş 2025). TDK önerilerinin bir bölümü benimsenmiş, bir bölümü benimsenmemiştir (Turunç 2007); öğretmen adayları bilişim terimlerinin Türkçe karşılıklarını yeterince bilmez ve önerileri izlemez (Akçay ve Özcan 2012; Delican 2021), gençler teknolojik alıntıyı yeğler (Çakır 2016). Yerleşik alıntıyı kurumsal karşılıkla değiştirmek son okurun anlamasını da zorlayabilir. Mühendislikte terim kararı genel sözlükten değil alan sözlüğünden (TÜBA Türkçe Bilim Terimleri Sözlüğü) gelir; terimdeki eş anlamlılık standartlaştırma sorunudur, üslup tercihi değildir (Yurdakul 2017).
 
@@ -293,7 +297,7 @@ Sözcük sözcük doğru. Ama Türkçe aynı ilişkiyi çoğu bağlamda doğruda
 
 **Dört ayrı şey.** Bir ifade *dil bilgisel* (kurallara uygun), *anlaşılır* (okur çözer), *yerleşik* (birleşim kullanımda gerçekten var) ve *deyimsel* (uzmanların olağan tercihi) olabilir. Metinoskop ilk ikisiyle yetinmez.
 
-**Kanıt sırası.** Kararı tek ölçüt vermez: (1) alanın kendi Türkçe kullanımı — ders kitapları, standartlar, yönetmelikler, alan dergileri; (2) dengeli Türkçe derlemleri; (3) anadili sezgisi, özellikle iki yakın aday arasında; (4) olası İngilizce kaynağın geri kurulabilirliği. Sonuncusu yalnızca ihtimali yükseltir. Bir birleşimin derlemde seyrek olması onu yanlış yapmaz: yeni terminoloji seyrek olur.
+**Kanıt sırası.** Kararı tek ölçüt vermez: (1) alanın kendi Türkçe kullanımı — ders kitapları, standartlar, yönetmelikler, alan dergileri; (2) Türkçe derlemler (`sozluk.py esdizim`, tür tür okunur); (3) ana dili sezgisi, özellikle iki yakın aday arasında; (4) olası İngilizce kaynağın geri kurulabilirliği. Sonuncusu yalnızca ihtimali yükseltir. Bir birleşimin derlemde seyrek olması onu yanlış yapmaz: yeni terminoloji seyrek olur.
 
 **Üç sınıf.** Her şüpheli birleşim bir sınıfa girer.
 
